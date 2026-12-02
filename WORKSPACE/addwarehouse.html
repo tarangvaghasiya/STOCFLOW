@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Add / Edit Warehouse — StockFlow ERP</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script src="../assets/js/tailwind-config.js"></script>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Red+Hat+Mono:wght@400;500&amp;family=Red+Hat+Text:wght@500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet"/>
+<link href="../assets/css/workspace/addwarehouse.css" rel="stylesheet"/>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+<div class="min-h-[1024px] flex bg-surface" data-stitch-vh="min-h-[1024px]===min-h-screen">
+<!-- Left Sidebar Navigation (240px) -->
+<aside class="w-[240px] shrink-0 bg-sidebar text-on-sidebar min-h-[1024px] flex flex-col justify-between border-r border-border" data-stitch-vh="min-h-[1024px]===min-h-screen">
+<div class="flex flex-col">
+<div class="px-gutter-lg py-5 flex items-center gap-gutter-md border-b border-sidebar-active">
+<div class="w-8 h-8 rounded bg-primary flex items-center justify-center shrink-0">
+<svg aria-hidden="true" fill="none" height="18" viewbox="0 0 24 24" width="18">
+<path d="M4 7L12 3L20 7V17L12 21L4 17V7Z" stroke="#FFFFFF" stroke-linejoin="round" stroke-width="2"></path>
+<path d="M12 12L20 7M12 12V21M12 12L4 7" stroke="#FFFFFF" stroke-linejoin="round" stroke-width="2"></path>
+</svg>
+</div>
+<div class="flex flex-col">
+<span class="font-headline text-title-md text-on-sidebar leading-none" data-design-text-token="title-md">StockFlow</span>
+<span class="font-label text-label-md text-sidebar-muted" data-design-text-token="label-md">ERP Workspace</span>
+</div>
+</div>
+<nav aria-label="Primary Navigation" class="px-gutter-md py-gutter-lg flex flex-col gap-gutter-xl">
+<div class="flex flex-col gap-gutter-xs">
+<p class="px-gutter-md font-label text-label-sm text-sidebar-muted uppercase tracking-wider" data-design-text-token="label-sm">Workspace</p>
+<a class="flex items-center gap-gutter-md px-gutter-md py-2 rounded text-sidebar-muted hover:bg-sidebar-active hover:text-on-sidebar" href="../index.html">
+<span aria-hidden="true" class="material-symbols-outlined text-[18px]">home</span>
+<span class="font-label text-label-lg" data-design-text-token="label-lg">Home</span>
+</a>
+<a class="flex items-center gap-gutter-md px-gutter-md py-2 rounded text-sidebar-muted hover:bg-sidebar-active hover:text-on-sidebar" href="product.html">
+<span aria-hidden="true" class="material-symbols-outlined text-[18px]">inventory_2</span>
+<span class="font-label text-label-lg" data-design-text-token="label-lg">Products</span>
+</a>
+<a class="flex items-center gap-gutter-md px-gutter-md py-2 rounded text-sidebar-muted hover:bg-sidebar-active hover:text-on-sidebar" href="categories.html">
+<span aria-hidden="true" class="material-symbols-outlined text-[18px]">category</span>
+<span class="font-label text-label-lg" data-design-text-token="label-lg">Categories</span>
+</a>
+<a aria-current="page" class="flex items-center gap-gutter-md px-gutter-md py-2 rounded bg-sidebar-active text-on-sidebar border border-primary/40" href="warehouse.html">
+<span aria-hidden="true" class="material-symbols-outlined text-[18px] text-primary" style="font-variation-settings: 'FILL' 1;">warehouse</span>
+<span class="font-label text-label-lg" data-design-text-token="label-lg">Warehouses</span>
+</a>
+</div>
+<a class="flex items-center gap-gutter-md px-gutter-md py-2 rounded text-sidebar-muted hover:bg-sidebar-active hover:text-on-sidebar transition-colors duration-state-change" href="../OPERATIONS/purchases.html"><span class="material-symbols-outlined text-[18px]">shopping_bag</span><span class="font-label text-label-lg">Purchases</span></a><a class="flex items-center gap-gutter-md px-gutter-md py-2 rounded text-sidebar-muted hover:bg-sidebar-active hover:text-on-sidebar transition-colors duration-state-change" href="../OPERATIONS/sales.html"><span class="material-symbols-outlined text-[18px]">receipt_long</span><span class="font-label text-label-lg">Sales Orders</span></a><a class="flex items-center gap-gutter-md px-gutter-md py-2 rounded text-sidebar-muted hover:bg-sidebar-active hover:text-on-sidebar transition-colors duration-state-change" href="suppliers.html"><span class="material-symbols-outlined text-[18px]">local_shipping</span><span class="font-label text-label-lg">Suppliers</span></a><a class="flex items-center gap-gutter-md px-gutter-md py-2 rounded text-sidebar-muted hover:bg-sidebar-active hover:text-on-sidebar transition-colors duration-state-change" href="customer.html"><span class="material-symbols-outlined text-[18px]">group</span><span class="font-label text-label-lg">Customers</span></a><a class="flex items-center gap-gutter-md px-gutter-md py-2 rounded text-sidebar-muted hover:bg-sidebar-active hover:text-on-sidebar transition-colors duration-state-change" href="../FINANCE/invoices.html"><span class="material-symbols-outlined text-[18px]">description</span><span class="font-label text-label-lg">Invoices</span></a><a class="flex items-center gap-gutter-md px-gutter-md py-2 rounded text-sidebar-muted hover:bg-sidebar-active hover:text-on-sidebar transition-colors duration-state-change" href="../FINANCE/payment.html"><span class="material-symbols-outlined text-[18px]">payments</span><span class="font-label text-label-lg">Payments</span></a><a class="flex items-center gap-gutter-md px-gutter-md py-2 rounded text-sidebar-muted hover:bg-sidebar-active hover:text-on-sidebar transition-colors duration-state-change" href="../FINANCE/reports.html"><span class="material-symbols-outlined text-[18px]">bar_chart</span><span class="font-label text-label-lg">Reports</span></a><a class="flex items-center gap-gutter-md px-gutter-md py-2 rounded text-sidebar-muted hover:bg-sidebar-active hover:text-on-sidebar transition-colors duration-state-change" href="../ai-assistant.html"><span class="material-symbols-outlined text-[18px]">smart_toy</span><span class="font-label text-label-lg">AI Assistant</span></a><a class="flex items-center gap-gutter-md px-gutter-md py-2 rounded text-sidebar-muted hover:bg-sidebar-active hover:text-on-sidebar transition-colors duration-state-change" href="../PRESONAL SPACE/mytask.html"><span class="material-symbols-outlined text-[18px]">check_box</span><span class="font-label text-label-lg">My Tasks</span></a><a class="flex items-center gap-gutter-md px-gutter-md py-2 rounded text-sidebar-muted hover:bg-sidebar-active hover:text-on-sidebar transition-colors duration-state-change" href="../SETTINGS/settings.html"><span class="material-symbols-outlined text-[18px]">settings</span><span class="font-label text-label-lg">Settings</span></a></nav>
+</div>
+<div class="px-gutter-md py-gutter-lg border-t border-sidebar-active flex flex-col gap-gutter-sm">
+<div class="flex items-center gap-gutter-md px-gutter-md py-2 rounded bg-sidebar-active/60">
+<div class="w-8 h-8 rounded-full bg-primary text-on-primary flex items-center justify-center font-label text-label-md shrink-0">
+<span data-design-text-token="label-md">TS</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-label text-label-lg text-on-sidebar truncate" data-design-text-token="label-lg">Tarang</span>
+<span class="font-body text-body-sm text-sidebar-muted truncate" data-design-text-token="body-sm">Administrator</span>
+</div>
+</div>
+</div>
+</aside>
+<!-- Main Area -->
+<div class="flex-1 min-w-0 flex flex-col">
+<header class="sticky top-0 z-20 bg-surface-card border-b border-border px-page-margin py-gutter-lg">
+<div class="max-w-[1440px] mx-auto flex flex-wrap items-center justify-between gap-gutter-lg">
+<div class="flex flex-col gap-gutter-xs">
+<nav aria-label="Breadcrumb" class="flex items-center gap-gutter-xs font-label text-label-md text-text-muted">
+<a class="hover:text-on-surface" data-design-text-token="label-md" href="../index.html">Home</a>
+<span aria-hidden="true">/</span>
+<a class="hover:text-on-surface" data-design-text-token="label-md" href="warehouse.html">Warehouses</a>
+<span aria-hidden="true">/</span>
+<span class="text-on-surface" data-design-text-token="label-md" id="wh-form-crumb">Add Warehouse</span>
+</nav>
+<h1 class="font-headline text-headline-lg text-on-surface" data-design-text-token="headline-lg" id="wh-form-title">Add Warehouse</h1>
+<p class="font-body text-body-md text-text-muted" data-design-text-token="body-md">Configure warehouse location, management, and storage capacity.</p>
+</div>
+<div class="flex items-center gap-gutter-sm shrink-0">
+<div class="flex items-center bg-surface border border-border rounded p-0.5">
+<button class="px-gutter-md py-1.5 rounded bg-surface-card text-on-surface-card font-label text-label-md border border-border" id="wh-mode-add" type="button">
+<span data-design-text-token="label-md">Add Mode</span>
+</button>
+<button class="px-gutter-md py-1.5 rounded text-text-muted font-label text-label-md hover:text-on-surface" id="wh-mode-edit" type="button">
+<span data-design-text-token="label-md">Edit Mode (WH-AMD-01)</span>
+</button>
+</div>
+</div>
+</div>
+</header>
+<main class="flex-1 px-page-margin py-gutter-xl">
+<form class="max-w-4xl mx-auto flex flex-col gap-gutter-xl" id="wh-form" novalidate="">
+<!-- GENERAL INFORMATION -->
+<section class="bg-surface-card border border-border rounded-lg p-gutter-xl flex flex-col gap-gutter-lg">
+<header class="border-b border-border pb-gutter-md">
+<h2 class="font-label text-label-sm text-text-muted uppercase tracking-wider" data-design-text-token="label-sm">General Information</h2>
+</header>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg">
+<label class="flex flex-col gap-gutter-xs">
+<span class="font-label text-label-md text-on-surface-card" data-design-text-token="label-md">Warehouse Name *</span>
+<input class="px-gutter-md py-2 bg-surface text-on-surface border border-border rounded font-body text-body-md focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary" id="wf-name" placeholder="e.g. Main Warehouse" type="text"/>
+</label>
+<label class="flex flex-col gap-gutter-xs">
+<span class="font-label text-label-md text-on-surface-card" data-design-text-token="label-md">Warehouse Code *</span>
+<input class="px-gutter-md py-2 bg-surface text-on-surface border border-border rounded font-mono text-mono-sm focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary" id="wf-code" placeholder="e.g. WH-AMD-01" type="text"/>
+</label>
+<label class="md:col-span-2 flex flex-col gap-gutter-xs">
+<span class="font-label text-label-md text-on-surface-card" data-design-text-token="label-md">Warehouse Description</span>
+<textarea class="px-gutter-md py-2 bg-surface text-on-surface border border-border rounded font-body text-body-md focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary" id="wf-desc" placeholder="Primary distribution hub for electronics and peripherals..." rows="2"></textarea>
+</label>
+</div>
+</section>
+<!-- LOCATION -->
+<section class="bg-surface-card border border-border rounded-lg p-gutter-xl flex flex-col gap-gutter-lg">
+<header class="border-b border-border pb-gutter-md">
+<h2 class="font-label text-label-sm text-text-muted uppercase tracking-wider" data-design-text-token="label-sm">Location</h2>
+</header>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter-lg">
+<label class="lg:col-span-2 flex flex-col gap-gutter-xs">
+<span class="font-label text-label-md text-on-surface-card" data-design-text-token="label-md">Address</span>
+<input class="px-gutter-md py-2 bg-surface text-on-surface border border-border rounded font-body text-body-md focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary" id="wf-address" placeholder="Plot 42, Sanand GIDC Phase II" type="text"/>
+</label>
+<label class="flex flex-col gap-gutter-xs">
+<span class="font-label text-label-md text-on-surface-card" data-design-text-token="label-md">City</span>
+<input class="px-gutter-md py-2 bg-surface text-on-surface border border-border rounded font-body text-body-md focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary" id="wf-city" placeholder="Ahmedabad" type="text"/>
+</label>
+<label class="flex flex-col gap-gutter-xs">
+<span class="font-label text-label-md text-on-surface-card" data-design-text-token="label-md">State</span>
+<input class="px-gutter-md py-2 bg-surface text-on-surface border border-border rounded font-body text-body-md focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary" id="wf-state" placeholder="Gujarat" type="text"/>
+</label>
+<label class="flex flex-col gap-gutter-xs">
+<span class="font-label text-label-md text-on-surface-card" data-design-text-token="label-md">Postal Code</span>
+<input class="px-gutter-md py-2 bg-surface text-on-surface border border-border rounded font-mono text-mono-sm focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary" id="wf-pin" placeholder="382110" type="text"/>
+</label>
+</div>
+</section>
+<!-- MANAGEMENT & CAPACITY -->
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-gutter-lg">
+<section class="bg-surface-card border border-border rounded-lg p-gutter-xl flex flex-col gap-gutter-lg">
+<header class="border-b border-border pb-gutter-md">
+<h2 class="font-label text-label-sm text-text-muted uppercase tracking-wider" data-design-text-token="label-sm">Management</h2>
+</header>
+<div class="flex flex-col gap-gutter-md">
+<label class="flex flex-col gap-gutter-xs">
+<span class="font-label text-label-md text-on-surface-card" data-design-text-token="label-md">Warehouse Manager</span>
+<input class="px-gutter-md py-2 bg-surface text-on-surface border border-border rounded font-body text-body-md focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary" id="wf-mgr" placeholder="Rohan Patel" type="text"/>
+</label>
+<label class="flex flex-col gap-gutter-xs">
+<span class="font-label text-label-md text-on-surface-card" data-design-text-token="label-md">Contact Number</span>
+<input class="px-gutter-md py-2 bg-surface text-on-surface border border-border rounded font-mono text-mono-sm focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary" id="wf-phone" placeholder="+91 98250 11234" type="tel"/>
+</label>
+</div>
+</section>
+<section class="bg-surface-card border border-border rounded-lg p-gutter-xl flex flex-col gap-gutter-lg">
+<header class="border-b border-border pb-gutter-md">
+<h2 class="font-label text-label-sm text-text-muted uppercase tracking-wider" data-design-text-token="label-sm">Capacity &amp; Settings</h2>
+</header>
+<div class="grid grid-cols-2 gap-gutter-md">
+<label class="flex flex-col gap-gutter-xs">
+<span class="font-label text-label-md text-on-surface-card" data-design-text-token="label-md">Max Capacity (units)</span>
+<input class="px-gutter-md py-2 bg-surface text-on-surface border border-border rounded font-mono text-mono-sm tabular-nums focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary" id="wf-maxcap" type="number" value="3800"/>
+</label>
+<label class="flex flex-col gap-gutter-xs">
+<span class="font-label text-label-md text-on-surface-card" data-design-text-token="label-md">Current Capacity</span>
+<input class="px-gutter-md py-2 bg-surface text-on-surface border border-border rounded font-mono text-mono-sm tabular-nums focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary" id="wf-curcap" type="number" value="3120"/>
+</label>
+</div>
+<span class="hidden font-body text-body-sm text-status-warning" data-design-text-token="body-sm" id="err-cap">Current capacity cannot exceed maximum storage capacity.</span>
+<div class="flex items-center gap-gutter-lg pt-1">
+<span class="font-label text-label-md text-on-surface-card" data-design-text-token="label-md">Status:</span>
+<label class="inline-flex items-center gap-gutter-sm cursor-pointer">
+<input checked="" class="text-primary focus:ring-primary" name="wh-status" type="radio" value="Active"/>
+<span class="font-body text-body-md text-on-surface-card" data-design-text-token="body-md">Active</span>
+</label>
+<label class="inline-flex items-center gap-gutter-sm cursor-pointer">
+<input class="text-primary focus:ring-primary" name="wh-status" type="radio" value="Inactive"/>
+<span class="font-body text-body-md text-on-surface-card" data-design-text-token="body-md">Inactive</span>
+</label>
+</div>
+</section>
+</div>
+<div class="flex items-center justify-between gap-gutter-md">
+<span class="font-label text-label-md text-primary" data-design-text-token="label-md" id="wf-feedback"></span>
+<div class="flex items-center gap-gutter-sm">
+<a class="px-gutter-lg py-2.5 bg-surface-card text-on-surface-card border border-border rounded font-label text-label-lg hover:bg-surface-subtle" href="warehouse.html">
+<span data-design-text-token="label-lg">Cancel</span>
+</a>
+<button class="px-gutter-lg py-2.5 bg-primary text-on-primary border border-primary rounded font-label text-label-lg hover:opacity-95" type="submit">
+<span data-design-text-token="label-lg">Save Warehouse</span>
+</button>
+</div>
+</div>
+</form>
+</main>
+</div>
+</div>
+<!-- Page JavaScript moved to assets/js/workspace/addwarehouse.js -->
+<script defer="" src="../assets/js/workspace/addwarehouse.js"></script>
+</body></html>

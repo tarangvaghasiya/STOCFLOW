@@ -1,0 +1,683 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Settings — StockFlow ERP</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script src="../assets/js/tailwind-config.js"></script>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Red+Hat+Mono:wght@400;500&amp;family=Red+Hat+Text:wght@500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet"/>
+<link href="../assets/css/settings/settings.css" rel="stylesheet"/>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+<div class="min-h-[1024px] flex bg-surface" data-stitch-vh="min-h-[1024px]===min-h-screen">
+<!-- Left Sidebar Navigation (240px) -->
+<aside class="w-[240px] shrink-0 bg-sidebar text-on-sidebar min-h-[1024px] flex flex-col justify-between border-r border-border" data-stitch-vh="min-h-[1024px]===min-h-screen">
+<div class="flex flex-col">
+<div class="px-gutter-lg py-5 flex items-center gap-gutter-md border-b border-sidebar-active">
+<div class="w-8 h-8 rounded bg-primary flex items-center justify-center shrink-0">
+<svg aria-hidden="true" fill="none" height="18" viewbox="0 0 24 24" width="18"><path d="M4 7L12 3L20 7V17L12 21L4 17V7Z" stroke="#FFFFFF" stroke-linejoin="round" stroke-width="2"></path><path d="M12 12L20 7M12 12V21M12 12L4 7" stroke="#FFFFFF" stroke-linejoin="round" stroke-width="2"></path></svg>
+</div>
+<div class="flex flex-col"><span class="font-headline text-title-md text-on-sidebar leading-none" data-design-text-token="title-md">StockFlow</span><span class="font-label text-label-md text-sidebar-muted" data-design-text-token="label-md">ERP Workspace</span></div>
+</div>
+<nav aria-label="Primary Navigation" class="px-gutter-md py-gutter-lg flex flex-col gap-gutter-xl">
+<div class="flex flex-col gap-gutter-xs">
+<p class="px-gutter-md font-label text-label-sm text-sidebar-muted uppercase tracking-wider" data-design-text-token="label-sm">Workspace</p>
+<a class="flex items-center gap-gutter-md px-gutter-md py-2 rounded text-sidebar-muted hover:bg-sidebar-active hover:text-on-sidebar transition-colors duration-state-change" href="../index.html"><span aria-hidden="true" class="material-symbols-outlined text-[18px]">home</span><span class="font-label text-label-lg" data-design-text-token="label-lg">Home</span></a>
+<a class="flex items-center gap-gutter-md px-gutter-md py-2 rounded text-sidebar-muted hover:bg-sidebar-active hover:text-on-sidebar transition-colors duration-state-change" href="../WORKSPACE/product.html"><span aria-hidden="true" class="material-symbols-outlined text-[18px]">inventory_2</span><span class="font-label text-label-lg" data-design-text-token="label-lg">Products</span></a>
+<a class="flex items-center gap-gutter-md px-gutter-md py-2 rounded text-sidebar-muted hover:bg-sidebar-active hover:text-on-sidebar transition-colors duration-state-change" href="../WORKSPACE/categories.html"><span aria-hidden="true" class="material-symbols-outlined text-[18px]">category</span><span class="font-label text-label-lg" data-design-text-token="label-lg">Categories</span></a>
+<a class="flex items-center gap-gutter-md px-gutter-md py-2 rounded text-sidebar-muted hover:bg-sidebar-active hover:text-on-sidebar transition-colors duration-state-change" href="../WORKSPACE/warehouse.html"><span aria-hidden="true" class="material-symbols-outlined text-[18px]">warehouse</span><span class="font-label text-label-lg" data-design-text-token="label-lg">Warehouses</span></a>
+</div>
+<div class="flex flex-col gap-gutter-xs">
+<p class="px-gutter-md font-label text-label-sm text-sidebar-muted uppercase tracking-wider" data-design-text-token="label-sm">Operations</p>
+<a class="flex items-center gap-gutter-md px-gutter-md py-2 rounded text-sidebar-muted hover:bg-sidebar-active hover:text-on-sidebar transition-colors duration-state-change" href="../OPERATIONS/purchases.html"><span aria-hidden="true" class="material-symbols-outlined text-[18px]">shopping_bag</span><span class="font-label text-label-lg" data-design-text-token="label-lg">Purchases</span></a>
+<a class="flex items-center gap-gutter-md px-gutter-md py-2 rounded text-sidebar-muted hover:bg-sidebar-active hover:text-on-sidebar transition-colors duration-state-change" href="../OPERATIONS/sales.html"><span aria-hidden="true" class="material-symbols-outlined text-[18px]">receipt_long</span><span class="font-label text-label-lg" data-design-text-token="label-lg">Sales Orders</span></a>
+<a class="flex items-center gap-gutter-md px-gutter-md py-2 rounded text-sidebar-muted hover:bg-sidebar-active hover:text-on-sidebar transition-colors duration-state-change" href="../WORKSPACE/suppliers.html"><span aria-hidden="true" class="material-symbols-outlined text-[18px]">local_shipping</span><span class="font-label text-label-lg" data-design-text-token="label-lg">Suppliers</span></a>
+<a class="flex items-center gap-gutter-md px-gutter-md py-2 rounded text-sidebar-muted hover:bg-sidebar-active hover:text-on-sidebar transition-colors duration-state-change" href="../WORKSPACE/customer.html"><span aria-hidden="true" class="material-symbols-outlined text-[18px]">group</span><span class="font-label text-label-lg" data-design-text-token="label-lg">Customers</span></a>
+</div>
+<div class="flex flex-col gap-gutter-xs">
+<p class="px-gutter-md font-label text-label-sm text-sidebar-muted uppercase tracking-wider" data-design-text-token="label-sm">Finance</p>
+<a class="flex items-center gap-gutter-md px-gutter-md py-2 rounded text-sidebar-muted hover:bg-sidebar-active hover:text-on-sidebar transition-colors duration-state-change" href="../FINANCE/invoices.html"><span aria-hidden="true" class="material-symbols-outlined text-[18px]">description</span><span class="font-label text-label-lg" data-design-text-token="label-lg">Invoices</span></a>
+<a class="flex items-center gap-gutter-md px-gutter-md py-2 rounded text-sidebar-muted hover:bg-sidebar-active hover:text-on-sidebar transition-colors duration-state-change" href="../FINANCE/payment.html"><span aria-hidden="true" class="material-symbols-outlined text-[18px]">payments</span><span class="font-label text-label-lg" data-design-text-token="label-lg">Payments</span></a>
+<a class="flex items-center gap-gutter-md px-gutter-md py-2 rounded text-sidebar-muted hover:bg-sidebar-active hover:text-on-sidebar transition-colors duration-state-change" href="../FINANCE/reports.html"><span aria-hidden="true" class="material-symbols-outlined text-[18px]">bar_chart</span><span class="font-label text-label-lg" data-design-text-token="label-lg">Reports</span></a>
+</div>
+<div class="flex flex-col gap-gutter-xs">
+<p class="px-gutter-md font-label text-label-sm text-sidebar-muted uppercase tracking-wider" data-design-text-token="label-sm">Personal Space</p>
+<a class="flex items-center gap-gutter-md px-gutter-md py-2 rounded text-sidebar-muted hover:bg-sidebar-active hover:text-on-sidebar transition-colors duration-state-change" href="../ai-assistant.html"><span aria-hidden="true" class="material-symbols-outlined text-[18px]">smart_toy</span><span class="font-label text-label-lg" data-design-text-token="label-lg">AI Assistant</span></a>
+<a class="flex items-center gap-gutter-md px-gutter-md py-2 rounded text-sidebar-muted hover:bg-sidebar-active hover:text-on-sidebar transition-colors duration-state-change" href="../PRESONAL SPACE/mytask.html"><span aria-hidden="true" class="material-symbols-outlined text-[18px]">check_box</span><span class="font-label text-label-lg" data-design-text-token="label-lg">My Tasks</span></a>
+</div>
+</nav>
+</div>
+<div class="px-gutter-md py-gutter-lg border-t border-sidebar-active flex flex-col gap-gutter-sm">
+<a aria-current="page" class="flex items-center gap-gutter-md px-gutter-md py-2 rounded bg-sidebar-active text-on-sidebar border border-primary/40" href="settings.html"><span aria-hidden="true" class="material-symbols-outlined text-[18px] text-primary" style="font-variation-settings: 'FILL' 1;">settings</span><span class="font-label text-label-lg" data-design-text-token="label-lg">Settings</span></a>
+<div class="flex items-center gap-gutter-md px-gutter-md py-2 rounded bg-sidebar-active/60">
+<div class="w-8 h-8 rounded-full bg-primary text-on-primary flex items-center justify-center font-label text-label-md shrink-0"><span data-design-text-token="label-md">TS</span></div>
+<div class="flex flex-col min-w-0"><span class="font-label text-label-lg text-on-sidebar truncate" data-design-text-token="label-lg">Tarang</span><span class="font-body text-body-sm text-sidebar-muted truncate" data-design-text-token="body-sm">Administrator</span></div>
+</div>
+</div>
+</aside>
+<!-- Main Area -->
+<div class="flex-1 min-w-0 flex flex-col">
+<header class="sticky top-0 z-20 bg-surface-card border-b border-border px-page-margin py-gutter-lg">
+<div class="max-w-[1440px] mx-auto flex flex-wrap items-center justify-between gap-gutter-lg">
+<div class="flex flex-col gap-gutter-xs">
+<nav aria-label="Breadcrumb" class="flex items-center gap-gutter-xs font-label text-label-md text-text-muted">
+<a class="hover:text-on-surface" data-design-text-token="label-md" href="../index.html">Home</a>
+<span aria-hidden="true">/</span>
+<span class="text-on-surface" data-design-text-token="label-md">Settings</span>
+</nav>
+<h1 class="font-headline text-headline-lg text-on-surface" data-design-text-token="headline-lg">Settings</h1>
+<p class="font-body text-body-md text-text-muted text-pretty" data-design-text-token="body-md">Manage your account and application preferences.</p>
+</div>
+<div aria-live="polite" class="hidden px-gutter-md py-gutter-sm rounded border border-primary/30 bg-primary-tint text-on-primary-tint flex items-center gap-gutter-sm" id="statusToast" role="status">
+<span aria-hidden="true" class="material-symbols-outlined text-[18px]">check_circle</span>
+<span class="font-label text-label-md" data-design-text-token="label-md" id="statusToastText">Changes saved successfully.</span>
+</div>
+</div>
+</header>
+<main class="flex-1 px-page-margin py-gutter-xl">
+<div class="max-w-[1440px] mx-auto grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+<!-- Compact Section Dropdown on narrow viewports -->
+<div class="lg:hidden bg-surface-card border border-border rounded-lg p-gutter-md flex flex-col gap-gutter-xs">
+<label class="font-label text-label-md text-text-muted" data-design-text-token="label-md" for="mobileSectionSelect">Settings Section</label>
+<select class="w-full px-gutter-md py-2 bg-surface-card border border-border rounded font-label text-label-lg text-on-surface-card focus:border-primary focus:ring-1 focus:ring-primary" id="mobileSectionSelect">
+<option value="profile">1. My Profile</option>
+<option value="company">2. Company Information</option>
+<option value="users">3. User Management</option>
+<option value="roles">4. Roles &amp; Permissions</option>
+<option value="general">5. General Preferences</option>
+<option value="notifications">6. Notifications</option>
+<option value="security">7. Security</option>
+<option value="inventory">8. Inventory Configuration</option>
+<option value="tax">9. Tax &amp; Currency</option>
+<option value="data">10. Data Management</option>
+</select>
+</div>
+<!-- Left Settings Menu (Desktop) -->
+<aside aria-label="Settings Sections" class="hidden lg:flex lg:col-span-4 bg-surface-card border border-border rounded-lg p-gutter-md flex-col gap-gutter-xs sticky top-28">
+<button class="settings-nav-btn w-full flex items-center gap-gutter-md px-gutter-md py-2.5 rounded bg-primary-tint text-on-primary-tint font-label text-label-lg text-left transition-colors duration-state-change" data-section="profile" type="button">
+<span aria-hidden="true" class="material-symbols-outlined text-[18px]">person</span>
+<span data-design-text-token="label-lg">My Profile</span>
+</button>
+<button class="settings-nav-btn w-full flex items-center gap-gutter-md px-gutter-md py-2.5 rounded text-on-surface-card hover:bg-surface-subtle font-label text-label-lg text-left transition-colors duration-state-change" data-section="company" type="button">
+<span aria-hidden="true" class="material-symbols-outlined text-[18px]">business</span>
+<span data-design-text-token="label-lg">Company Information</span>
+</button>
+<button class="settings-nav-btn w-full flex items-center gap-gutter-md px-gutter-md py-2.5 rounded text-on-surface-card hover:bg-surface-subtle font-label text-label-lg text-left transition-colors duration-state-change" data-section="users" type="button">
+<span aria-hidden="true" class="material-symbols-outlined text-[18px]">manage_accounts</span>
+<span data-design-text-token="label-lg">User Management</span>
+</button>
+<button class="settings-nav-btn w-full flex items-center gap-gutter-md px-gutter-md py-2.5 rounded text-on-surface-card hover:bg-surface-subtle font-label text-label-lg text-left transition-colors duration-state-change" data-section="roles" type="button">
+<span aria-hidden="true" class="material-symbols-outlined text-[18px]">admin_panel_settings</span>
+<span data-design-text-token="label-lg">Roles &amp; Permissions</span>
+</button>
+<button class="settings-nav-btn w-full flex items-center gap-gutter-md px-gutter-md py-2.5 rounded text-on-surface-card hover:bg-surface-subtle font-label text-label-lg text-left transition-colors duration-state-change" data-section="general" type="button">
+<span aria-hidden="true" class="material-symbols-outlined text-[18px]">tune</span>
+<span data-design-text-token="label-lg">General Preferences</span>
+</button>
+<button class="settings-nav-btn w-full flex items-center gap-gutter-md px-gutter-md py-2.5 rounded text-on-surface-card hover:bg-surface-subtle font-label text-label-lg text-left transition-colors duration-state-change" data-section="notifications" type="button">
+<span aria-hidden="true" class="material-symbols-outlined text-[18px]">notifications</span>
+<span data-design-text-token="label-lg">Notifications</span>
+</button>
+<button class="settings-nav-btn w-full flex items-center gap-gutter-md px-gutter-md py-2.5 rounded text-on-surface-card hover:bg-surface-subtle font-label text-label-lg text-left transition-colors duration-state-change" data-section="security" type="button">
+<span aria-hidden="true" class="material-symbols-outlined text-[18px]">lock</span>
+<span data-design-text-token="label-lg">Security</span>
+</button>
+<button class="settings-nav-btn w-full flex items-center gap-gutter-md px-gutter-md py-2.5 rounded text-on-surface-card hover:bg-surface-subtle font-label text-label-lg text-left transition-colors duration-state-change" data-section="inventory" type="button">
+<span aria-hidden="true" class="material-symbols-outlined text-[18px]">inventory</span>
+<span data-design-text-token="label-lg">Inventory Configuration</span>
+</button>
+<button class="settings-nav-btn w-full flex items-center gap-gutter-md px-gutter-md py-2.5 rounded text-on-surface-card hover:bg-surface-subtle font-label text-label-lg text-left transition-colors duration-state-change" data-section="tax" type="button">
+<span aria-hidden="true" class="material-symbols-outlined text-[18px]">currency_rupee</span>
+<span data-design-text-token="label-lg">Tax &amp; Currency</span>
+</button>
+<button class="settings-nav-btn w-full flex items-center gap-gutter-md px-gutter-md py-2.5 rounded text-on-surface-card hover:bg-surface-subtle font-label text-label-lg text-left transition-colors duration-state-change" data-section="data" type="button">
+<span aria-hidden="true" class="material-symbols-outlined text-[18px]">database</span>
+<span data-design-text-token="label-lg">Data Management</span>
+</button>
+</aside>
+<!-- Main Settings Content Panel -->
+<div class="lg:col-span-8 min-w-0 flex flex-col gap-gutter-xl">
+<!-- 1. My Profile -->
+<section class="settings-panel bg-surface-card border border-border rounded-lg p-gutter-xl flex flex-col gap-gutter-xl" id="panel-profile">
+<div class="flex flex-wrap items-center justify-between gap-gutter-md border-b border-border pb-gutter-lg">
+<div class="flex flex-col gap-gutter-xs">
+<h2 class="font-headline text-headline-md text-on-surface-card" data-design-text-token="headline-md">My Profile</h2>
+<p class="font-body text-body-sm text-text-muted" data-design-text-token="body-sm">Update your personal details and workspace identity.</p>
+</div>
+<button class="inline-flex items-center gap-gutter-xs px-gutter-md py-2 bg-surface-card text-on-surface-card border border-border rounded font-label text-label-lg hover:bg-surface-subtle" id="toggleEditProfileBtn" type="button">
+<span aria-hidden="true" class="material-symbols-outlined text-[18px]">edit</span>
+<span data-design-text-token="label-lg">Edit Profile</span>
+</button>
+</div>
+<div class="flex flex-wrap items-center gap-gutter-lg">
+<div class="w-16 h-16 rounded-full bg-primary text-on-primary flex items-center justify-center font-headline text-headline-md shrink-0">
+<span data-design-text-token="headline-md">TS</span>
+</div>
+<div class="flex flex-col gap-gutter-xs">
+<span class="font-title text-title-md text-on-surface-card" data-design-text-token="title-md">Tarang Sharma</span>
+<span class="font-body text-body-sm text-text-muted" data-design-text-token="body-sm">Administrator · Mumbai Central Hub</span>
+<div class="flex flex-wrap items-center gap-gutter-sm pt-1">
+<label class="inline-flex items-center gap-gutter-xs px-gutter-sm py-1.5 bg-surface-subtle text-on-surface-subtle border border-border rounded font-label text-label-md cursor-pointer hover:bg-surface">
+<span aria-hidden="true" class="material-symbols-outlined text-[16px]">upload</span>
+<span data-design-text-token="label-md">Change Photo</span>
+<input accept="image/*" class="sr-only" onchange="showToast('Profile photo updated.')" type="file"/>
+</label>
+</div>
+</div>
+</div>
+<form class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg" id="profileForm">
+<label class="flex flex-col gap-gutter-xs">
+<span class="font-label text-label-md text-on-surface-card" data-design-text-token="label-md">Full Name</span>
+<input class="profile-input px-gutter-md py-2 bg-surface-card border border-border rounded font-body text-body-md text-on-surface-card focus:border-primary focus:ring-1 focus:ring-primary" required="" type="text" value="Tarang Sharma"/>
+</label>
+<label class="flex flex-col gap-gutter-xs">
+<span class="font-label text-label-md text-on-surface-card" data-design-text-token="label-md">Email Address</span>
+<input class="profile-input px-gutter-md py-2 bg-surface-card border border-border rounded font-body text-body-md text-on-surface-card focus:border-primary focus:ring-1 focus:ring-primary" required="" type="email" value="tarang@stockflow.in"/>
+</label>
+<label class="flex flex-col gap-gutter-xs">
+<span class="font-label text-label-md text-on-surface-card" data-design-text-token="label-md">Phone Number</span>
+<input class="profile-input px-gutter-md py-2 bg-surface-card border border-border rounded font-mono text-mono-sm text-on-surface-card focus:border-primary focus:ring-1 focus:ring-primary" required="" type="tel" value="+91 98765 43210"/>
+</label>
+<label class="flex flex-col gap-gutter-xs">
+<span class="font-label text-label-md text-on-surface-card" data-design-text-token="label-md">Job Role</span>
+<input class="profile-input px-gutter-md py-2 bg-surface-card border border-border rounded font-body text-body-md text-on-surface-card focus:border-primary focus:ring-1 focus:ring-primary" required="" type="text" value="Administrator"/>
+</label>
+<div class="md:col-span-2 flex justify-end pt-gutter-sm border-t border-border">
+<button class="px-gutter-lg py-2 bg-primary text-on-primary rounded font-label text-label-lg hover:opacity-95" data-design-text-token="label-lg" type="submit">Save Changes</button>
+</div>
+</form>
+</section>
+<!-- 2. Company Information -->
+<section class="settings-panel hidden bg-surface-card border border-border rounded-lg p-gutter-xl flex flex-col gap-gutter-xl" id="panel-company">
+<div class="flex flex-col gap-gutter-xs border-b border-border pb-gutter-lg">
+<h2 class="font-headline text-headline-md text-on-surface-card" data-design-text-token="headline-md">Company Information</h2>
+<p class="font-body text-body-sm text-text-muted" data-design-text-token="body-sm">Legal entity details used across invoices, purchase orders, and tax reports.</p>
+</div>
+<div class="flex flex-wrap items-center gap-gutter-lg">
+<div class="w-14 h-14 rounded-lg bg-sidebar text-on-sidebar flex items-center justify-center shrink-0">
+<svg aria-hidden="true" fill="none" height="26" viewbox="0 0 24 24" width="26"><path d="M4 7L12 3L20 7V17L12 21L4 17V7Z" stroke="#FFFFFF" stroke-linejoin="round" stroke-width="2"></path><path d="M12 12L20 7M12 12V21M12 12L4 7" stroke="#FFFFFF" stroke-linejoin="round" stroke-width="2"></path></svg>
+</div>
+<div class="flex flex-col gap-gutter-xs">
+<span class="font-label text-label-lg text-on-surface-card" data-design-text-token="label-lg">Company Logo</span>
+<label class="inline-flex items-center gap-gutter-xs px-gutter-sm py-1.5 bg-surface-subtle text-on-surface-subtle border border-border rounded font-label text-label-md cursor-pointer hover:bg-surface w-fit">
+<span aria-hidden="true" class="material-symbols-outlined text-[16px]">image</span>
+<span data-design-text-token="label-md">Upload Logo</span>
+<input accept="image/*" class="sr-only" onchange="showToast('Company logo updated.')" type="file"/>
+</label>
+</div>
+</div>
+<form class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg" id="companyForm">
+<label class="md:col-span-2 flex flex-col gap-gutter-xs">
+<span class="font-label text-label-md text-on-surface-card" data-design-text-token="label-md">Company Name</span>
+<input class="px-gutter-md py-2 bg-surface-card border border-border rounded font-body text-body-md text-on-surface-card focus:border-primary focus:ring-1 focus:ring-primary" required="" type="text" value="StockFlow Enterprises Pvt. Ltd."/>
+</label>
+<label class="flex flex-col gap-gutter-xs">
+<span class="font-label text-label-md text-on-surface-card" data-design-text-token="label-md">GSTIN</span>
+<input class="px-gutter-md py-2 bg-surface-card border border-border rounded font-mono text-mono-sm text-on-surface-card uppercase focus:border-primary focus:ring-1 focus:ring-primary" required="" type="text" value="27AABCS1429B1Z5"/>
+</label>
+<label class="flex flex-col gap-gutter-xs">
+<span class="font-label text-label-md text-on-surface-card" data-design-text-token="label-md">PAN</span>
+<input class="px-gutter-md py-2 bg-surface-card border border-border rounded font-mono text-mono-sm text-on-surface-card uppercase focus:border-primary focus:ring-1 focus:ring-primary" required="" type="text" value="AABCS1429B"/>
+</label>
+<label class="flex flex-col gap-gutter-xs">
+<span class="font-label text-label-md text-on-surface-card" data-design-text-token="label-md">Business Email</span>
+<input class="px-gutter-md py-2 bg-surface-card border border-border rounded font-body text-body-md text-on-surface-card focus:border-primary focus:ring-1 focus:ring-primary" required="" type="email" value="operations@stockflow.in"/>
+</label>
+<label class="flex flex-col gap-gutter-xs">
+<span class="font-label text-label-md text-on-surface-card" data-design-text-token="label-md">Business Phone</span>
+<input class="px-gutter-md py-2 bg-surface-card border border-border rounded font-mono text-mono-sm text-on-surface-card focus:border-primary focus:ring-1 focus:ring-primary" required="" type="tel" value="+91 22 4019 8800"/>
+</label>
+<label class="md:col-span-2 flex flex-col gap-gutter-xs">
+<span class="font-label text-label-md text-on-surface-card" data-design-text-token="label-md">Company Address</span>
+<input class="px-gutter-md py-2 bg-surface-card border border-border rounded font-body text-body-md text-on-surface-card focus:border-primary focus:ring-1 focus:ring-primary" required="" type="text" value="Plot 42, MIDC Industrial Estate, Andheri East, Mumbai"/>
+</label>
+<label class="flex flex-col gap-gutter-xs">
+<span class="font-label text-label-md text-on-surface-card" data-design-text-token="label-md">State</span>
+<select class="px-gutter-md py-2 bg-surface-card border border-border rounded font-body text-body-md text-on-surface-card focus:border-primary focus:ring-1 focus:ring-primary">
+<option selected="">Maharashtra</option>
+<option>Karnataka</option>
+<option>Delhi</option>
+<option>Gujarat</option>
+<option>Tamil Nadu</option>
+</select>
+</label>
+<label class="flex flex-col gap-gutter-xs">
+<span class="font-label text-label-md text-on-surface-card" data-design-text-token="label-md">PIN Code</span>
+<input class="px-gutter-md py-2 bg-surface-card border border-border rounded font-mono text-mono-sm text-on-surface-card focus:border-primary focus:ring-1 focus:ring-primary" required="" type="text" value="400093"/>
+</label>
+<div class="md:col-span-2 flex justify-end pt-gutter-sm border-t border-border">
+<button class="px-gutter-lg py-2 bg-primary text-on-primary rounded font-label text-label-lg hover:opacity-95" data-design-text-token="label-lg" type="submit">Save Changes</button>
+</div>
+</form>
+</section>
+<!-- 3. User Management -->
+<section class="settings-panel hidden bg-surface-card border border-border rounded-lg p-gutter-xl flex flex-col gap-gutter-lg" id="panel-users">
+<div class="flex flex-wrap items-center justify-between gap-gutter-md border-b border-border pb-gutter-lg">
+<div class="flex flex-col gap-gutter-xs">
+<h2 class="font-headline text-headline-md text-on-surface-card" data-design-text-token="headline-md">User Management</h2>
+<p class="font-body text-body-sm text-text-muted" data-design-text-token="body-sm">Manage team access, assigned roles, and account status.</p>
+</div>
+<button class="inline-flex items-center gap-gutter-xs px-gutter-md py-2 bg-primary text-on-primary rounded font-label text-label-lg hover:opacity-95" id="openAddUserBtn" type="button">
+<span aria-hidden="true" class="material-symbols-outlined text-[18px]">person_add</span>
+<span data-design-text-token="label-lg">Add User</span>
+</button>
+</div>
+<!-- Add/Edit User Inline Drawer -->
+<form class="hidden bg-surface border border-border rounded-lg p-gutter-lg grid grid-cols-1 md:grid-cols-4 gap-gutter-md items-end" id="addUserForm">
+<label class="flex flex-col gap-gutter-xs">
+<span class="font-label text-label-md text-on-surface-card" data-design-text-token="label-md">Full Name</span>
+<input class="px-gutter-sm py-2 bg-surface-card border border-border rounded font-body text-body-sm" id="newUserName" placeholder="e.g. Kabir Joshi" required="" type="text"/>
+</label>
+<label class="flex flex-col gap-gutter-xs">
+<span class="font-label text-label-md text-on-surface-card" data-design-text-token="label-md">Email Address</span>
+<input class="px-gutter-sm py-2 bg-surface-card border border-border rounded font-body text-body-sm" id="newUserEmail" placeholder="kabir@stockflow.in" required="" type="email"/>
+</label>
+<label class="flex flex-col gap-gutter-xs">
+<span class="font-label text-label-md text-on-surface-card" data-design-text-token="label-md">Role</span>
+<select class="px-gutter-sm py-2 bg-surface-card border border-border rounded font-body text-body-sm" id="newUserRole">
+<option value="Admin">Admin</option>
+<option value="Manager">Manager</option>
+<option selected="" value="Employee">Employee</option>
+</select>
+</label>
+<div class="flex items-center gap-gutter-sm">
+<button class="px-gutter-md py-2 bg-primary text-on-primary rounded font-label text-label-md" data-design-text-token="label-md" type="submit">Save User</button>
+<button class="px-gutter-md py-2 bg-surface-card text-on-surface-card border border-border rounded font-label text-label-md" data-design-text-token="label-md" id="cancelAddUserBtn" type="button">Cancel</button>
+</div>
+</form>
+<div class="w-full overflow-x-auto">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="border-b border-border bg-surface-subtle/50">
+<th class="py-gutter-sm px-gutter-md font-label text-label-md text-text-muted whitespace-nowrap" data-design-text-token="label-md">User</th>
+<th class="py-gutter-sm px-gutter-md font-label text-label-md text-text-muted whitespace-nowrap" data-design-text-token="label-md">Role</th>
+<th class="py-gutter-sm px-gutter-md font-label text-label-md text-text-muted whitespace-nowrap" data-design-text-token="label-md">Status</th>
+<th class="py-gutter-sm px-gutter-md font-label text-label-md text-text-muted text-right whitespace-nowrap" data-design-text-token="label-md">Actions</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-border" id="usersTableBody">
+<tr>
+<td class="py-gutter-md px-gutter-md"><div class="flex flex-col"><span class="font-label text-label-lg text-on-surface-card" data-design-text-token="label-lg">Tarang Sharma</span><span class="font-body text-body-sm text-text-muted" data-design-text-token="body-sm">tarang@stockflow.in</span></div></td>
+<td class="py-gutter-md px-gutter-md font-label text-label-md text-on-surface-card" data-design-text-token="label-md">Owner</td>
+<td class="py-gutter-md px-gutter-md"><span class="px-2 py-0.5 rounded bg-primary-tint text-on-primary-tint font-label text-label-md" data-design-text-token="label-md">Active</span></td>
+<td class="py-gutter-md px-gutter-md text-right whitespace-nowrap"><span class="font-body text-body-sm text-text-muted" data-design-text-token="body-sm">Account Owner</span></td>
+</tr>
+<tr>
+<td class="py-gutter-md px-gutter-md"><div class="flex flex-col"><span class="font-label text-label-lg text-on-surface-card" data-design-text-token="label-lg">Ananya Verma</span><span class="font-body text-body-sm text-text-muted" data-design-text-token="body-sm">ananya@stockflow.in</span></div></td>
+<td class="py-gutter-md px-gutter-md font-label text-label-md text-on-surface-card" data-design-text-token="label-md">Manager</td>
+<td class="py-gutter-md px-gutter-md"><span class="user-status-badge px-2 py-0.5 rounded bg-primary-tint text-on-primary-tint font-label text-label-md" data-design-text-token="label-md">Active</span></td>
+<td class="py-gutter-md px-gutter-md text-right whitespace-nowrap"><button class="font-label text-label-md text-primary hover:underline mr-3" onclick="editUserRow(this)" type="button">Edit</button><button class="font-label text-label-md text-status-warning hover:underline" onclick="toggleUserStatus(this)" type="button">Deactivate</button></td>
+</tr>
+<tr>
+<td class="py-gutter-md px-gutter-md"><div class="flex flex-col"><span class="font-label text-label-lg text-on-surface-card" data-design-text-token="label-lg">Rohan Mehta</span><span class="font-body text-body-sm text-text-muted" data-design-text-token="body-sm">rohan@stockflow.in</span></div></td>
+<td class="py-gutter-md px-gutter-md font-label text-label-md text-on-surface-card" data-design-text-token="label-md">Admin</td>
+<td class="py-gutter-md px-gutter-md"><span class="user-status-badge px-2 py-0.5 rounded bg-primary-tint text-on-primary-tint font-label text-label-md" data-design-text-token="label-md">Active</span></td>
+<td class="py-gutter-md px-gutter-md text-right whitespace-nowrap"><button class="font-label text-label-md text-primary hover:underline mr-3" onclick="editUserRow(this)" type="button">Edit</button><button class="font-label text-label-md text-status-warning hover:underline" onclick="toggleUserStatus(this)" type="button">Deactivate</button></td>
+</tr>
+<tr>
+<td class="py-gutter-md px-gutter-md"><div class="flex flex-col"><span class="font-label text-label-lg text-on-surface-card" data-design-text-token="label-lg">Priya Nair</span><span class="font-body text-body-sm text-text-muted" data-design-text-token="body-sm">priya@stockflow.in</span></div></td>
+<td class="py-gutter-md px-gutter-md font-label text-label-md text-on-surface-card" data-design-text-token="label-md">Employee</td>
+<td class="py-gutter-md px-gutter-md"><span class="user-status-badge px-2 py-0.5 rounded bg-surface-subtle text-on-surface-subtle font-label text-label-md" data-design-text-token="label-md">Inactive</span></td>
+<td class="py-gutter-md px-gutter-md text-right whitespace-nowrap"><button class="font-label text-label-md text-primary hover:underline mr-3" onclick="editUserRow(this)" type="button">Edit</button><button class="font-label text-label-md text-primary hover:underline" onclick="toggleUserStatus(this)" type="button">Activate</button></td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<!-- 4. Roles & Permissions -->
+<section class="settings-panel hidden bg-surface-card border border-border rounded-lg p-gutter-xl flex flex-col gap-gutter-lg" id="panel-roles">
+<div class="flex flex-wrap items-center justify-between gap-gutter-md border-b border-border pb-gutter-lg">
+<div class="flex flex-col gap-gutter-xs">
+<h2 class="font-headline text-headline-md text-on-surface-card" data-design-text-token="headline-md">Roles &amp; Permissions</h2>
+<p class="font-body text-body-sm text-text-muted" data-design-text-token="body-sm">Configure module-level access for each workspace role.</p>
+</div>
+<div aria-label="Role Selector" class="flex flex-wrap items-center gap-gutter-xs" role="tablist">
+<button class="role-tab px-gutter-md py-1.5 rounded bg-primary text-on-primary font-label text-label-md" data-role="Owner" type="button">Owner</button>
+<button class="role-tab px-gutter-md py-1.5 rounded bg-surface-subtle text-on-surface-subtle font-label text-label-md hover:bg-surface" data-role="Admin" type="button">Admin</button>
+<button class="role-tab px-gutter-md py-1.5 rounded bg-surface-subtle text-on-surface-subtle font-label text-label-md hover:bg-surface" data-role="Manager" type="button">Manager</button>
+<button class="role-tab px-gutter-md py-1.5 rounded bg-surface-subtle text-on-surface-subtle font-label text-label-md hover:bg-surface" data-role="Employee" type="button">Employee</button>
+</div>
+</div>
+<div class="w-full overflow-x-auto">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="border-b border-border bg-surface-subtle/50">
+<th class="py-gutter-sm px-gutter-md font-label text-label-md text-text-muted whitespace-nowrap" data-design-text-token="label-md">Module</th>
+<th class="py-gutter-sm px-gutter-md font-label text-label-md text-text-muted text-center whitespace-nowrap" data-design-text-token="label-md">View</th>
+<th class="py-gutter-sm px-gutter-md font-label text-label-md text-text-muted text-center whitespace-nowrap" data-design-text-token="label-md">Create</th>
+<th class="py-gutter-sm px-gutter-md font-label text-label-md text-text-muted text-center whitespace-nowrap" data-design-text-token="label-md">Edit</th>
+<th class="py-gutter-sm px-gutter-md font-label text-label-md text-text-muted text-center whitespace-nowrap" data-design-text-token="label-md">Delete</th>
+<th class="py-gutter-sm px-gutter-md font-label text-label-md text-text-muted text-center whitespace-nowrap" data-design-text-token="label-md">Approve</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-border" id="permissionsBody"></tbody>
+</table>
+</div>
+<div class="flex justify-end pt-gutter-sm border-t border-border">
+<button class="px-gutter-lg py-2 bg-primary text-on-primary rounded font-label text-label-lg hover:opacity-95" data-design-text-token="label-lg" onclick="showToast('Role permissions updated.')" type="button">Save Changes</button>
+</div>
+</section>
+<!-- 5. General Preferences -->
+<section class="settings-panel hidden bg-surface-card border border-border rounded-lg p-gutter-xl flex flex-col gap-gutter-xl" id="panel-general">
+<div class="flex flex-col gap-gutter-xs border-b border-border pb-gutter-lg">
+<h2 class="font-headline text-headline-md text-on-surface-card" data-design-text-token="headline-md">General Preferences</h2>
+<p class="font-body text-body-sm text-text-muted" data-design-text-token="body-sm">Customize language, regional date/time formats, and default workspace behavior.</p>
+</div>
+<form class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg" onsubmit="event.preventDefault(); showToast('General preferences saved.');">
+<label class="flex flex-col gap-gutter-xs">
+<span class="font-label text-label-md text-on-surface-card" data-design-text-token="label-md">Language</span>
+<select class="px-gutter-md py-2 bg-surface-card border border-border rounded font-body text-body-md text-on-surface-card">
+<option selected="">English (India)</option>
+<option>English (US)</option>
+<option>Hindi</option>
+</select>
+</label>
+<label class="flex flex-col gap-gutter-xs">
+<span class="font-label text-label-md text-on-surface-card" data-design-text-token="label-md">Date Format</span>
+<select class="px-gutter-md py-2 bg-surface-card border border-border rounded font-mono text-mono-sm text-on-surface-card">
+<option selected="">DD MMM YYYY (01 Dec 2026)</option>
+<option>DD/MM/YYYY (01/12/2026)</option>
+<option>YYYY-MM-DD (2026-12-01)</option>
+</select>
+</label>
+<label class="flex flex-col gap-gutter-xs">
+<span class="font-label text-label-md text-on-surface-card" data-design-text-token="label-md">Time Format</span>
+<select class="px-gutter-md py-2 bg-surface-card border border-border rounded font-body text-body-md text-on-surface-card">
+<option selected="">24-hour (14:30)</option>
+<option>12-hour (02:30 PM)</option>
+</select>
+</label>
+<label class="flex flex-col gap-gutter-xs">
+<span class="font-label text-label-md text-on-surface-card" data-design-text-token="label-md">Default Landing Page</span>
+<select class="px-gutter-md py-2 bg-surface-card border border-border rounded font-body text-body-md text-on-surface-card">
+<option selected="">Home Dashboard</option>
+<option>Products</option>
+<option>Sales Orders</option>
+<option>My Tasks</option>
+</select>
+</label>
+<div class="md:col-span-2 flex flex-col gap-gutter-sm">
+<span class="font-label text-label-md text-on-surface-card" data-design-text-token="label-md">Interface Theme</span>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+<label class="flex items-center gap-gutter-md p-gutter-md rounded border border-primary bg-primary-tint/20 cursor-pointer">
+<input checked="" class="text-primary focus:ring-primary" name="themeMode" type="radio" value="light"/>
+<div class="flex flex-col"><span class="font-label text-label-lg text-on-surface-card" data-design-text-token="label-lg">Light Theme</span><span class="font-body text-body-sm text-text-muted" data-design-text-token="body-sm">Crisp stone canvas with white cards</span></div>
+</label>
+<label class="flex items-center gap-gutter-md p-gutter-md rounded border border-border bg-surface-card cursor-pointer">
+<input class="text-primary focus:ring-primary" name="themeMode" type="radio" value="dark"/>
+<div class="flex flex-col"><span class="font-label text-label-lg text-on-surface-card" data-design-text-token="label-lg">Dark Theme</span><span class="font-body text-body-sm text-text-muted" data-design-text-token="body-sm">Low-glare charcoal workspace</span></div>
+</label>
+</div>
+</div>
+<div class="md:col-span-2 flex justify-end pt-gutter-sm border-t border-border">
+<button class="px-gutter-lg py-2 bg-primary text-on-primary rounded font-label text-label-lg hover:opacity-95" data-design-text-token="label-lg" type="submit">Save Changes</button>
+</div>
+</form>
+</section>
+<!-- 6. Notifications -->
+<section class="settings-panel hidden bg-surface-card border border-border rounded-lg p-gutter-xl flex flex-col gap-gutter-lg" id="panel-notifications">
+<div class="flex flex-col gap-gutter-xs border-b border-border pb-gutter-lg">
+<h2 class="font-headline text-headline-md text-on-surface-card" data-design-text-token="headline-md">Notifications</h2>
+<p class="font-body text-body-sm text-text-muted" data-design-text-token="body-sm">Choose which operational alerts and reminders you receive.</p>
+</div>
+<form class="flex flex-col divide-y divide-border" onsubmit="event.preventDefault(); showToast('Notification preferences saved.');">
+<label class="py-gutter-md flex items-center justify-between gap-gutter-md cursor-pointer">
+<div class="flex flex-col"><span class="font-label text-label-lg text-on-surface-card" data-design-text-token="label-lg">In-app Notifications</span><span class="font-body text-body-sm text-text-muted" data-design-text-token="body-sm">Show live operational banners inside StockFlow</span></div>
+<input checked="" class="w-5 h-5 rounded text-primary focus:ring-primary" type="checkbox"/>
+</label>
+<label class="py-gutter-md flex items-center justify-between gap-gutter-md cursor-pointer">
+<div class="flex flex-col"><span class="font-label text-label-lg text-on-surface-card" data-design-text-token="label-lg">Email Notifications</span><span class="font-body text-body-sm text-text-muted" data-design-text-token="body-sm">Send daily digests and critical alerts to tarang@stockflow.in</span></div>
+<input checked="" class="w-5 h-5 rounded text-primary focus:ring-primary" type="checkbox"/>
+</label>
+<label class="py-gutter-md flex items-center justify-between gap-gutter-md cursor-pointer">
+<div class="flex flex-col"><span class="font-label text-label-lg text-on-surface-card" data-design-text-token="label-lg">Low-Stock Alerts</span><span class="font-body text-body-sm text-text-muted" data-design-text-token="body-sm">Alert when SKU quantity drops below reorder threshold</span></div>
+<input checked="" class="w-5 h-5 rounded text-primary focus:ring-primary" type="checkbox"/>
+</label>
+<label class="py-gutter-md flex items-center justify-between gap-gutter-md cursor-pointer">
+<div class="flex flex-col"><span class="font-label text-label-lg text-on-surface-card" data-design-text-token="label-lg">Purchase &amp; Sales Updates</span><span class="font-body text-body-sm text-text-muted" data-design-text-token="body-sm">Notify on PO approvals, goods receipts, and sales order dispatches</span></div>
+<input checked="" class="w-5 h-5 rounded text-primary focus:ring-primary" type="checkbox"/>
+</label>
+<label class="py-gutter-md flex items-center justify-between gap-gutter-md cursor-pointer">
+<div class="flex flex-col"><span class="font-label text-label-lg text-on-surface-card" data-design-text-token="label-lg">Invoice &amp; Payment Reminders</span><span class="font-body text-body-sm text-text-muted" data-design-text-token="body-sm">Alert on upcoming due dates and overdue customer balances</span></div>
+<input checked="" class="w-5 h-5 rounded text-primary focus:ring-primary" type="checkbox"/>
+</label>
+<label class="py-gutter-md flex items-center justify-between gap-gutter-md cursor-pointer">
+<div class="flex flex-col"><span class="font-label text-label-lg text-on-surface-card" data-design-text-token="label-lg">Task Reminders</span><span class="font-body text-body-sm text-text-muted" data-design-text-token="body-sm">Remind 30 minutes before scheduled task due time</span></div>
+<input class="w-5 h-5 rounded text-primary focus:ring-primary" type="checkbox"/>
+</label>
+<div class="flex justify-end pt-gutter-lg">
+<button class="px-gutter-lg py-2 bg-primary text-on-primary rounded font-label text-label-lg hover:opacity-95" data-design-text-token="label-lg" type="submit">Save Changes</button>
+</div>
+</form>
+</section>
+<!-- 7. Security -->
+<section class="settings-panel hidden bg-surface-card border border-border rounded-lg p-gutter-xl flex flex-col gap-gutter-xl" id="panel-security">
+<div class="flex flex-col gap-gutter-xs border-b border-border pb-gutter-lg">
+<h2 class="font-headline text-headline-md text-on-surface-card" data-design-text-token="headline-md">Security</h2>
+<p class="font-body text-body-sm text-text-muted" data-design-text-token="body-sm">Manage your password, two-factor authentication, and active sessions.</p>
+</div>
+<!-- Change Password -->
+<form class="flex flex-col gap-gutter-md" id="passwordForm">
+<h3 class="font-headline text-headline-sm text-on-surface-card" data-design-text-token="headline-sm">Change Password</h3>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-md">
+<label class="flex flex-col gap-gutter-xs">
+<span class="font-label text-label-md text-on-surface-card" data-design-text-token="label-md">Current Password</span>
+<div class="relative flex items-center">
+<input class="w-full pr-10 px-gutter-md py-2 bg-surface-card border border-border rounded font-body text-body-md" id="curPwd" placeholder="••••••••" required="" type="password"/>
+<button aria-label="Toggle current password visibility" class="absolute right-2.5 text-text-muted hover:text-on-surface" onclick="togglePwd('curPwd', this)" type="button"><span aria-hidden="true" class="material-symbols-outlined text-[18px]">visibility</span></button>
+</div>
+</label>
+<label class="flex flex-col gap-gutter-xs">
+<span class="font-label text-label-md text-on-surface-card" data-design-text-token="label-md">New Password</span>
+<div class="relative flex items-center">
+<input class="w-full pr-10 px-gutter-md py-2 bg-surface-card border border-border rounded font-body text-body-md" id="newPwd" placeholder="••••••••" required="" type="password"/>
+<button aria-label="Toggle new password visibility" class="absolute right-2.5 text-text-muted hover:text-on-surface" onclick="togglePwd('newPwd', this)" type="button"><span aria-hidden="true" class="material-symbols-outlined text-[18px]">visibility</span></button>
+</div>
+</label>
+<label class="flex flex-col gap-gutter-xs">
+<span class="font-label text-label-md text-on-surface-card" data-design-text-token="label-md">Confirm Password</span>
+<div class="relative flex items-center">
+<input class="w-full pr-10 px-gutter-md py-2 bg-surface-card border border-border rounded font-body text-body-md" id="confPwd" placeholder="••••••••" required="" type="password"/>
+<button aria-label="Toggle confirm password visibility" class="absolute right-2.5 text-text-muted hover:text-on-surface" onclick="togglePwd('confPwd', this)" type="button"><span aria-hidden="true" class="material-symbols-outlined text-[18px]">visibility</span></button>
+</div>
+</label>
+</div>
+<div class="flex justify-end">
+<button class="px-gutter-lg py-2 bg-primary text-on-primary rounded font-label text-label-lg hover:opacity-95" data-design-text-token="label-lg" type="submit">Update Password</button>
+</div>
+</form>
+<!-- Two-Factor Authentication -->
+<div class="border-t border-border pt-gutter-lg flex items-center justify-between gap-gutter-md">
+<div class="flex flex-col gap-gutter-xs">
+<span class="font-headline text-headline-sm text-on-surface-card" data-design-text-token="headline-sm">Two-Factor Authentication (2FA)</span>
+<span class="font-body text-body-sm text-text-muted" data-design-text-token="body-sm">Require an authenticator app verification code when signing in.</span>
+</div>
+<input checked="" class="w-5 h-5 rounded text-primary focus:ring-primary" id="twoFactorToggle" onchange="showToast(this.checked ? 'Two-factor authentication enabled.' : 'Two-factor authentication disabled.')" type="checkbox"/>
+</div>
+<!-- Active Sessions -->
+<div class="border-t border-border pt-gutter-lg flex flex-col gap-gutter-md">
+<div class="flex flex-wrap items-center justify-between gap-gutter-md">
+<h3 class="font-headline text-headline-sm text-on-surface-card" data-design-text-token="headline-sm">Active Sessions</h3>
+<button class="px-gutter-md py-1.5 bg-status-warning-tint text-status-warning rounded font-label text-label-md hover:opacity-90" data-design-text-token="label-md" onclick="openConfirm('Sign out from other sessions?', 'All other devices except this browser will be signed out immediately.', () =&gt; { document.getElementById('otherSessions').innerHTML = ''; showToast('Signed out from all other sessions.'); })" type="button">Sign Out Other Sessions</button>
+</div>
+<div class="flex flex-col gap-gutter-sm">
+<div class="p-gutter-md rounded border border-primary/40 bg-primary-tint/15 flex items-center justify-between gap-gutter-md">
+<div class="flex items-center gap-gutter-md">
+<span aria-hidden="true" class="material-symbols-outlined text-[20px] text-primary">laptop_mac</span>
+<div class="flex flex-col"><span class="font-label text-label-lg text-on-surface-card" data-design-text-token="label-lg">Chrome on macOS · Current Session</span><span class="font-mono text-mono-sm text-text-muted" data-design-text-token="mono-sm">Mumbai, IN · IP 103.24.18.42</span></div>
+</div>
+<span class="px-2 py-0.5 rounded bg-primary-tint text-on-primary-tint font-label text-label-md" data-design-text-token="label-md">Active Now</span>
+</div>
+<div class="flex flex-col gap-gutter-sm" id="otherSessions">
+<div class="p-gutter-md rounded border border-border bg-surface flex items-center justify-between gap-gutter-md">
+<div class="flex items-center gap-gutter-md">
+<span aria-hidden="true" class="material-symbols-outlined text-[20px] text-text-muted">smartphone</span>
+<div class="flex flex-col"><span class="font-label text-label-lg text-on-surface-card" data-design-text-token="label-lg">StockFlow iOS App</span><span class="font-mono text-mono-sm text-text-muted" data-design-text-token="mono-sm">Mumbai, IN · Last active 2h ago</span></div>
+</div>
+<span class="font-body text-body-sm text-text-muted" data-design-text-token="body-sm">Mobile</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 8. Inventory Configuration -->
+<section class="settings-panel hidden bg-surface-card border border-border rounded-lg p-gutter-xl flex flex-col gap-gutter-xl" id="panel-inventory">
+<div class="flex flex-col gap-gutter-xs border-b border-border pb-gutter-lg">
+<h2 class="font-headline text-headline-md text-on-surface-card" data-design-text-token="headline-md">Inventory Configuration</h2>
+<p class="font-body text-body-sm text-text-muted" data-design-text-token="body-sm">Default warehouse, stock valuation method, and SKU rules.</p>
+</div>
+<form class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg" onsubmit="event.preventDefault(); showToast('Inventory configuration saved.');">
+<label class="flex flex-col gap-gutter-xs">
+<span class="font-label text-label-md text-on-surface-card" data-design-text-token="label-md">Default Warehouse</span>
+<select class="px-gutter-md py-2 bg-surface-card border border-border rounded font-body text-body-md text-on-surface-card">
+<option selected="">Mumbai Central Hub</option>
+<option>Bengaluru South Depot</option>
+<option>Delhi NCR Fulfillment</option>
+</select>
+</label>
+<label class="flex flex-col gap-gutter-xs">
+<span class="font-label text-label-md text-on-surface-card" data-design-text-token="label-md">Default Unit of Measurement</span>
+<select class="px-gutter-md py-2 bg-surface-card border border-border rounded font-body text-body-md text-on-surface-card">
+<option selected="">Pieces (pcs)</option>
+<option>Boxes (box)</option>
+<option>Kilograms (kg)</option>
+<option>Liters (L)</option>
+</select>
+</label>
+<label class="flex flex-col gap-gutter-xs">
+<span class="font-label text-label-md text-on-surface-card" data-design-text-token="label-md">Low-Stock Alert Threshold</span>
+<input class="px-gutter-md py-2 bg-surface-card border border-border rounded font-mono text-mono-sm text-on-surface-card" min="1" type="number" value="15"/>
+</label>
+<label class="flex flex-col gap-gutter-xs">
+<span class="font-label text-label-md text-on-surface-card" data-design-text-token="label-md">Stock Valuation Method</span>
+<select class="px-gutter-md py-2 bg-surface-card border border-border rounded font-body text-body-md text-on-surface-card">
+<option selected="">FIFO (First In, First Out)</option>
+<option>Weighted Average Cost</option>
+<option>LIFO (Last In, First Out)</option>
+</select>
+</label>
+<label class="md:col-span-2 flex flex-col gap-gutter-xs">
+<span class="font-label text-label-md text-on-surface-card" data-design-text-token="label-md">Product SKU Generation Preference</span>
+<select class="px-gutter-md py-2 bg-surface-card border border-border rounded font-body text-body-md text-on-surface-card">
+<option selected="">Auto-generate sequential (SKU-1001)</option>
+<option>Category prefix + sequence (ELEC-001)</option>
+<option>Manual entry</option>
+</select>
+</label>
+<div class="md:col-span-2 flex justify-end pt-gutter-sm border-t border-border">
+<button class="px-gutter-lg py-2 bg-primary text-on-primary rounded font-label text-label-lg hover:opacity-95" data-design-text-token="label-lg" type="submit">Save Changes</button>
+</div>
+</form>
+</section>
+<!-- 9. Tax & Currency -->
+<section class="settings-panel hidden bg-surface-card border border-border rounded-lg p-gutter-xl flex flex-col gap-gutter-xl" id="panel-tax">
+<div class="flex flex-col gap-gutter-xs border-b border-border pb-gutter-lg">
+<h2 class="font-headline text-headline-md text-on-surface-card" data-design-text-token="headline-md">Tax &amp; Currency</h2>
+<p class="font-body text-body-sm text-text-muted" data-design-text-token="body-sm">Configure INR formatting, GST rates, invoice numbering, and financial year.</p>
+</div>
+<form class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg" onsubmit="event.preventDefault(); showToast('Tax &amp; currency settings saved.');">
+<label class="flex flex-col gap-gutter-xs">
+<span class="font-label text-label-md text-on-surface-card" data-design-text-token="label-md">Primary Currency</span>
+<input class="px-gutter-md py-2 bg-surface-subtle border border-border rounded font-body text-body-md text-on-surface-subtle" readonly="" type="text" value="INR (₹) — Indian Rupee"/>
+</label>
+<label class="flex flex-col gap-gutter-xs">
+<span class="font-label text-label-md text-on-surface-card" data-design-text-token="label-md">GST Configuration</span>
+<select class="px-gutter-md py-2 bg-surface-card border border-border rounded font-body text-body-md text-on-surface-card">
+<option selected="">GST Registered — Regular</option>
+<option>GST Registered — Composition</option>
+<option>Unregistered</option>
+</select>
+</label>
+<label class="flex flex-col gap-gutter-xs">
+<span class="font-label text-label-md text-on-surface-card" data-design-text-token="label-md">Default GST Rate</span>
+<select class="px-gutter-md py-2 bg-surface-card border border-border rounded font-mono text-mono-sm text-on-surface-card">
+<option>5% (2.5% CGST + 2.5% SGST)</option>
+<option>12% (6% CGST + 6% SGST)</option>
+<option selected="">18% (9% CGST + 9% SGST)</option>
+<option>28% (14% CGST + 14% SGST)</option>
+</select>
+</label>
+<label class="flex flex-col gap-gutter-xs">
+<span class="font-label text-label-md text-on-surface-card" data-design-text-token="label-md">Invoice Numbering Format</span>
+<input class="px-gutter-md py-2 bg-surface-card border border-border rounded font-mono text-mono-sm text-on-surface-card" required="" type="text" value="INV-2026-{0001}"/>
+</label>
+<label class="md:col-span-2 flex flex-col gap-gutter-xs">
+<span class="font-label text-label-md text-on-surface-card" data-design-text-token="label-md">Financial Year</span>
+<select class="px-gutter-md py-2 bg-surface-card border border-border rounded font-body text-body-md text-on-surface-card">
+<option selected="">April – March (FY 2026–27)</option>
+<option>January – December (CY 2026)</option>
+</select>
+</label>
+<div class="md:col-span-2 flex justify-end pt-gutter-sm border-t border-border">
+<button class="px-gutter-lg py-2 bg-primary text-on-primary rounded font-label text-label-lg hover:opacity-95" data-design-text-token="label-lg" type="submit">Save Changes</button>
+</div>
+</form>
+</section>
+<!-- 10. Data Management -->
+<section class="settings-panel hidden bg-surface-card border border-border rounded-lg p-gutter-xl flex flex-col gap-gutter-xl" id="panel-data">
+<div class="flex flex-col gap-gutter-xs border-b border-border pb-gutter-lg">
+<h2 class="font-headline text-headline-md text-on-surface-card" data-design-text-token="headline-md">Data Management</h2>
+<p class="font-body text-body-sm text-text-muted" data-design-text-token="body-sm">Export workspace records, import datasets, and manage backups.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg">
+<div class="p-gutter-lg rounded-lg border border-border bg-surface flex flex-col gap-gutter-md">
+<div class="flex flex-col gap-gutter-xs">
+<span class="font-headline text-headline-sm text-on-surface-card" data-design-text-token="headline-sm">Export Workspace Data</span>
+<span class="font-body text-body-sm text-text-muted" data-design-text-token="body-sm">Prepare a snapshot of products, orders, invoices, and ledgers.</span>
+</div>
+<div class="flex flex-wrap gap-gutter-sm">
+<button class="px-gutter-md py-2 bg-surface-card border border-border rounded font-label text-label-md text-on-surface-card hover:bg-surface-subtle" data-design-text-token="label-md" onclick="showToast('CSV export queued for download.')" type="button">Export CSV</button>
+<button class="px-gutter-md py-2 bg-surface-card border border-border rounded font-label text-label-md text-on-surface-card hover:bg-surface-subtle" data-design-text-token="label-md" onclick="showToast('JSON archive queued for download.')" type="button">Export JSON</button>
+</div>
+</div>
+<div class="p-gutter-lg rounded-lg border border-border bg-surface flex flex-col gap-gutter-md">
+<div class="flex flex-col gap-gutter-xs">
+<span class="font-headline text-headline-sm text-on-surface-card" data-design-text-token="headline-sm">Import Data</span>
+<span class="font-body text-body-sm text-text-muted" data-design-text-token="body-sm">Upload CSV files for products, suppliers, or customers.</span>
+</div>
+<label class="inline-flex items-center gap-gutter-xs px-gutter-md py-2 bg-surface-card border border-border rounded font-label text-label-md text-on-surface-card cursor-pointer hover:bg-surface-subtle w-fit">
+<span aria-hidden="true" class="material-symbols-outlined text-[18px]">upload_file</span>
+<span data-design-text-token="label-md">Select CSV File</span>
+<input accept=".csv,.json" class="sr-only" onchange="showToast('Import file validated and queued.')" type="file"/>
+</label>
+</div>
+</div>
+<div class="p-gutter-lg rounded-lg border border-border bg-surface flex flex-wrap items-center justify-between gap-gutter-md">
+<div class="flex flex-col gap-gutter-xs">
+<span class="font-headline text-headline-sm text-on-surface-card" data-design-text-token="headline-sm">Automated Backup</span>
+<span class="font-mono text-mono-sm text-text-muted" data-design-text-token="mono-sm">Last backup: 01 Dec 2026, 04:00 IST · 48.2 MB</span>
+</div>
+<button class="px-gutter-md py-2 bg-surface-card border border-border rounded font-label text-label-md text-on-surface-card hover:bg-surface-subtle" data-design-text-token="label-md" onclick="openConfirm('Restore latest backup?', 'Current workspace data will be reverted to the 01 Dec 2026 04:00 IST snapshot.', () =&gt; showToast('Backup restoration started.'))" type="button">Restore Backup</button>
+</div>
+<!-- Destructive Zone Isolated at Bottom -->
+<div class="p-gutter-lg rounded-lg border border-status-warning/30 bg-status-warning-tint/40 flex flex-wrap items-center justify-between gap-gutter-md">
+<div class="flex flex-col gap-gutter-xs">
+<span class="font-headline text-headline-sm text-status-warning" data-design-text-token="headline-sm">Clear Demo Data</span>
+<span class="font-body text-body-sm text-on-surface" data-design-text-token="body-sm">Permanently remove sample products, orders, and invoices from this workspace.</span>
+</div>
+<button class="px-gutter-md py-2 bg-status-warning text-on-primary rounded font-label text-label-md hover:opacity-90" data-design-text-token="label-md" onclick="openConfirm('Clear all demo data?', 'This action permanently deletes sample records and cannot be undone.', () =&gt; showToast('Demo data cleared.'))" type="button">Clear Demo Data</button>
+</div>
+</section>
+</div>
+</div>
+</main>
+</div>
+</div>
+<!-- Confirmation Dialog -->
+<div aria-labelledby="confirmTitle" aria-modal="true" class="hidden fixed inset-0 z-50 bg-sidebar/50 flex items-center justify-center p-gutter-lg" id="confirmModal" role="dialog">
+<div class="w-full max-w-md bg-surface-card border border-border rounded-xl p-gutter-xl flex flex-col gap-gutter-lg">
+<div class="flex flex-col gap-gutter-xs">
+<h3 class="font-headline text-headline-md text-on-surface-card" data-design-text-token="headline-md" id="confirmTitle">Confirm Action</h3>
+<p class="font-body text-body-md text-text-muted" data-design-text-token="body-md" id="confirmBody">Are you sure you want to proceed?</p>
+</div>
+<div class="flex justify-end gap-gutter-sm">
+<button class="px-gutter-md py-2 bg-surface-card text-on-surface-card border border-border rounded font-label text-label-lg hover:bg-surface-subtle" data-design-text-token="label-lg" onclick="closeConfirm()" type="button">Cancel</button>
+<button class="px-gutter-md py-2 bg-status-warning text-on-primary rounded font-label text-label-lg hover:opacity-95" data-design-text-token="label-lg" id="confirmProceedBtn" type="button">Confirm</button>
+</div>
+</div>
+</div>
+<!-- Page JavaScript moved to assets/js/settings/settings.js -->
+<script defer="" src="../assets/js/settings/settings.js"></script>
+</body></html>

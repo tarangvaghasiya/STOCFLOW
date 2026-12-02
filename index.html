@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Home Dashboard — StockFlow ERP</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script src="assets/js/tailwind-config.js"></script>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Red+Hat+Mono:wght@400;500&amp;family=Red+Hat+Text:wght@500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet"/>
+<link href="assets/css/index.css" rel="stylesheet"/>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+<div class="min-h-[1024px] flex bg-surface" data-stitch-vh="min-h-[1024px]===min-h-screen">
+<!-- Left Sidebar Navigation (240px) -->
+<aside class="w-[240px] shrink-0 bg-sidebar text-on-sidebar min-h-[1024px] flex flex-col justify-between border-r border-border" data-stitch-vh="min-h-[1024px]===min-h-screen">
+<div class="flex flex-col">
+<!-- Brand Header -->
+<div class="px-gutter-lg py-5 flex items-center gap-gutter-md border-b border-sidebar-active">
+<div class="w-8 h-8 rounded bg-primary flex items-center justify-center shrink-0">
+<svg aria-hidden="true" fill="none" height="18" viewbox="0 0 24 24" width="18">
+<path d="M4 7L12 3L20 7V17L12 21L4 17V7Z" stroke="#FFFFFF" stroke-linejoin="round" stroke-width="2"></path>
+<path d="M12 12L20 7M12 12V21M12 12L4 7" stroke="#FFFFFF" stroke-linejoin="round" stroke-width="2"></path>
+</svg>
+</div>
+<div class="flex flex-col">
+<span class="font-headline text-title-md text-on-sidebar leading-none" data-design-text-token="title-md">StockFlow</span>
+<span class="font-label text-label-md text-sidebar-muted" data-design-text-token="label-md">ERP Workspace</span>
+</div>
+</div>
+<!-- Navigation Sections -->
+<nav aria-label="Primary Navigation" class="px-gutter-md py-gutter-lg flex flex-col gap-gutter-xl">
+<!-- WORKSPACE -->
+<div class="flex flex-col gap-gutter-xs">
+<p class="px-gutter-md font-label text-label-sm text-sidebar-muted uppercase tracking-wider" data-design-text-token="label-sm">Workspace</p>
+<a aria-current="page" class="flex items-center gap-gutter-md px-gutter-md py-2 rounded bg-sidebar-active text-on-sidebar border border-primary/40" href="index.html">
+<span aria-hidden="true" class="material-symbols-outlined text-[18px] text-primary" style="font-variation-settings: 'FILL' 1;">home</span>
+<span class="font-label text-label-lg" data-design-text-token="label-lg">Home</span>
+</a>
+<a class="flex items-center gap-gutter-md px-gutter-md py-2 rounded text-sidebar-muted hover:bg-sidebar-active hover:text-on-sidebar transition-colors duration-state-change" href="WORKSPACE/product.html">
+<span aria-hidden="true" class="material-symbols-outlined text-[18px]">inventory_2</span>
+<span class="font-label text-label-lg" data-design-text-token="label-lg">Products</span>
+</a>
+<a class="flex items-center gap-gutter-md px-gutter-md py-2 rounded text-sidebar-muted hover:bg-sidebar-active hover:text-on-sidebar transition-colors duration-state-change" href="WORKSPACE/categories.html">
+<span aria-hidden="true" class="material-symbols-outlined text-[18px]">category</span>
+<span class="font-label text-label-lg" data-design-text-token="label-lg">Categories</span>
+</a>
+<a class="flex items-center gap-gutter-md px-gutter-md py-2 rounded text-sidebar-muted hover:bg-sidebar-active hover:text-on-sidebar transition-colors duration-state-change" href="WORKSPACE/warehouse.html">
+<span aria-hidden="true" class="material-symbols-outlined text-[18px]">warehouse</span>
+<span class="font-label text-label-lg" data-design-text-token="label-lg">Warehouses</span>
+</a>
+</div>
+<!-- OPERATIONS -->
+<div class="flex flex-col gap-gutter-xs">
+<p class="px-gutter-md font-label text-label-sm text-sidebar-muted uppercase tracking-wider" data-design-text-token="label-sm">Operations</p>
+<a class="flex items-center gap-gutter-md px-gutter-md py-2 rounded text-sidebar-muted hover:bg-sidebar-active hover:text-on-sidebar transition-colors duration-state-change" href="OPERATIONS/purchases.html">
+<span aria-hidden="true" class="material-symbols-outlined text-[18px]">shopping_bag</span>
+<span class="font-label text-label-lg" data-design-text-token="label-lg">Purchases</span>
+</a>
+<a class="flex items-center gap-gutter-md px-gutter-md py-2 rounded text-sidebar-muted hover:bg-sidebar-active hover:text-on-sidebar transition-colors duration-state-change" href="OPERATIONS/sales.html">
+<span aria-hidden="true" class="material-symbols-outlined text-[18px]">receipt_long</span>
+<span class="font-label text-label-lg" data-design-text-token="label-lg">Sales Orders</span>
+</a>
+<a class="flex items-center gap-gutter-md px-gutter-md py-2 rounded text-sidebar-muted hover:bg-sidebar-active hover:text-on-sidebar transition-colors duration-state-change" href="WORKSPACE/suppliers.html">
+<span aria-hidden="true" class="material-symbols-outlined text-[18px]">local_shipping</span>
+<span class="font-label text-label-lg" data-design-text-token="label-lg">Suppliers</span>
+</a>
+<a class="flex items-center gap-gutter-md px-gutter-md py-2 rounded text-sidebar-muted hover:bg-sidebar-active hover:text-on-sidebar transition-colors duration-state-change" href="WORKSPACE/customer.html">
+<span aria-hidden="true" class="material-symbols-outlined text-[18px]">group</span>
+<span class="font-label text-label-lg" data-design-text-token="label-lg">Customers</span>
+</a>
+</div>
+<!-- FINANCE -->
+<div class="flex flex-col gap-gutter-xs">
+<p class="px-gutter-md font-label text-label-sm text-sidebar-muted uppercase tracking-wider" data-design-text-token="label-sm">Finance</p>
+<a class="flex items-center gap-gutter-md px-gutter-md py-2 rounded text-sidebar-muted hover:bg-sidebar-active hover:text-on-sidebar transition-colors duration-state-change" href="FINANCE/invoices.html">
+<span aria-hidden="true" class="material-symbols-outlined text-[18px]">description</span>
+<span class="font-label text-label-lg" data-design-text-token="label-lg">Invoices</span>
+</a>
+<a class="flex items-center gap-gutter-md px-gutter-md py-2 rounded text-sidebar-muted hover:bg-sidebar-active hover:text-on-sidebar transition-colors duration-state-change" href="FINANCE/payment.html">
+<span aria-hidden="true" class="material-symbols-outlined text-[18px]">payments</span>
+<span class="font-label text-label-lg" data-design-text-token="label-lg">Payments</span>
+</a>
+<a class="flex items-center gap-gutter-md px-gutter-md py-2 rounded text-sidebar-muted hover:bg-sidebar-active hover:text-on-sidebar transition-colors duration-state-change" href="FINANCE/reports.html">
+<span aria-hidden="true" class="material-symbols-outlined text-[18px]">bar_chart</span>
+<span class="font-label text-label-lg" data-design-text-token="label-lg">Reports</span>
+</a>
+</div>
+<!-- PERSONAL SPACE -->
+<div class="flex flex-col gap-gutter-xs">
+<p class="px-gutter-md font-label text-label-sm text-sidebar-muted uppercase tracking-wider" data-design-text-token="label-sm">Personal Space</p>
+<a class="flex items-center gap-gutter-md px-gutter-md py-2 rounded text-sidebar-muted hover:bg-sidebar-active hover:text-on-sidebar transition-colors duration-state-change" href="ai-assistant.html">
+<span aria-hidden="true" class="material-symbols-outlined text-[18px]">smart_toy</span>
+<span class="font-label text-label-lg" data-design-text-token="label-lg">AI Assistant</span>
+</a>
+<a class="flex items-center gap-gutter-md px-gutter-md py-2 rounded text-sidebar-muted hover:bg-sidebar-active hover:text-on-sidebar transition-colors duration-state-change" href="PRESONAL SPACE/mytask.html">
+<span aria-hidden="true" class="material-symbols-outlined text-[18px]">check_box</span>
+<span class="font-label text-label-lg" data-design-text-token="label-lg">My Tasks</span>
+</a>
+</div>
+</nav>
+</div>
+<!-- Sidebar Footer: User Profile & Settings -->
+<div class="px-gutter-md py-gutter-lg border-t border-sidebar-active flex flex-col gap-gutter-sm">
+<a class="flex items-center gap-gutter-md px-gutter-md py-2 rounded text-sidebar-muted hover:bg-sidebar-active hover:text-on-sidebar transition-colors duration-state-change" href="SETTINGS/settings.html">
+<span aria-hidden="true" class="material-symbols-outlined text-[18px]">settings</span>
+<span class="font-label text-label-lg" data-design-text-token="label-lg">Settings</span>
+</a>
+<div class="flex items-center gap-gutter-md px-gutter-md py-2 rounded bg-sidebar-active/60">
+<div class="w-8 h-8 rounded-full bg-primary text-on-primary flex items-center justify-center font-label text-label-md shrink-0">
+<span data-design-text-token="label-md">TS</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-label text-label-lg text-on-sidebar truncate" data-design-text-token="label-lg">Tarang</span>
+<span class="font-body text-body-sm text-sidebar-muted truncate" data-design-text-token="body-sm">Administrator</span>
+</div>
+</div>
+</div>
+</aside>
+<!-- Main Dashboard Area -->
+<div class="flex-1 min-w-0 flex flex-col">
+<!-- Top Header -->
+<header class="sticky top-0 z-20 bg-surface-card border-b border-border px-page-margin py-gutter-lg">
+<div class="max-w-[1440px] mx-auto flex flex-wrap items-center justify-between gap-gutter-lg">
+<div class="flex flex-col gap-gutter-xs">
+<div class="flex items-center gap-gutter-md">
+<h1 class="font-headline text-headline-lg text-on-surface" data-design-text-token="headline-lg">Good morning, Tarang</h1>
+<span class="px-gutter-sm py-0.5 rounded bg-surface-subtle text-on-surface-subtle font-mono text-mono-sm tabular-nums whitespace-nowrap" data-design-text-token="mono-sm">Tue, Dec 1, 2026</span>
+</div>
+<p class="font-body text-body-md text-text-muted" data-design-text-token="body-md">Here's what's happening with your business today.</p>
+</div>
+<div class="flex items-center gap-gutter-sm shrink-0">
+<!-- Search Field -->
+<!-- COMPONENT: input-field-icon -->
+<label class="relative flex items-center w-52" data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon">
+<span aria-hidden="true" class="material-symbols-outlined text-[18px] text-text-secondary absolute left-3 pointer-events-none">search</span>
+<input aria-label="Search inventory, orders, SKUs" class="w-full pl-9 pr-gutter-md py-2 bg-surface text-on-surface placeholder:text-text-secondary border border-border rounded font-body text-body-sm focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary" placeholder="Search SKUs, orders..." type="search"/>
+</label>
+<!-- Notification Icon -->
+<!-- COMPONENT: button-icon -->
+<button aria-label="Notifications" class="relative inline-flex items-center justify-center w-9 h-9 bg-surface-card text-on-surface-card rounded border border-border transition-colors duration-state-change ease-state-change hover:bg-surface-subtle focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary shrink-0" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button">
+<span aria-hidden="true" class="material-symbols-outlined text-[18px]">notifications</span>
+<span aria-hidden="true" class="w-1.5 h-1.5 rounded-full bg-primary absolute top-2 right-2"></span>
+</button>
+<!-- Profile Avatar -->
+<div class="w-9 h-9 rounded-full bg-sidebar text-on-sidebar flex items-center justify-center font-label text-label-md border border-border shrink-0" title="Tarang — Administrator">
+<span data-design-text-token="label-md">TS</span>
+</div>
+<!-- Two Primary CTAs (Maximum allowed across dashboard) -->
+<!-- COMPONENT: button-secondary -->
+<button class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-2 bg-surface-card text-on-surface-card rounded font-label text-label-lg border border-border transition-colors duration-state-change ease-state-change hover:bg-surface-subtle focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary whitespace-nowrap shrink-0" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button">
+<span data-design-text-token="label-lg">Add Product</span>
+</button>
+<!-- COMPONENT: button-primary -->
+<button class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-2 bg-primary text-on-primary rounded font-label text-label-lg border border-primary transition-colors duration-state-change ease-state-change hover:opacity-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary whitespace-nowrap shrink-0" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button">
+<span data-design-text-token="label-lg">Create Order</span>
+</button>
+</div>
+</div>
+</header>
+<!-- Main Content -->
+<main class="flex-1 px-page-margin py-gutter-xl">
+<div class="max-w-[1440px] mx-auto flex flex-col gap-section">
+<!-- 1. Business Overview Cards (4 KPI Cards) -->
+<section aria-label="Business Overview" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+<!-- CARD 1: Total Products -->
+<!-- COMPONENT: card-elevated -->
+<article class="h-full bg-surface-card text-on-surface-card border border-border rounded-lg p-gutter-xl flex flex-col justify-between gap-gutter-md" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated">
+<header class="flex items-center justify-between gap-gutter-sm">
+<h2 class="font-body text-body-sm text-text-muted" data-design-text-token="body-sm">Total Products</h2>
+<span aria-hidden="true" class="w-8 h-8 rounded bg-surface-subtle text-on-surface-subtle inline-flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[18px]">inventory_2</span>
+</span>
+</header>
+<div class="flex flex-col gap-gutter-xs">
+<p class="font-kpi text-kpi-value text-on-surface-card tabular-nums" data-design-text-token="kpi-value">1,248</p>
+<p class="font-body text-body-sm text-primary tabular-nums" data-design-text-token="body-sm">+8.2% compared to last month</p>
+</div>
+</article>
+<!-- CARD 2: Total Stock Value -->
+<!-- COMPONENT: card-elevated -->
+<article class="h-full bg-surface-card text-on-surface-card border border-border rounded-lg p-gutter-xl flex flex-col justify-between gap-gutter-md" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated">
+<header class="flex items-center justify-between gap-gutter-sm">
+<h2 class="font-body text-body-sm text-text-muted" data-design-text-token="body-sm">Total Stock Value</h2>
+<span aria-hidden="true" class="w-8 h-8 rounded bg-surface-subtle text-on-surface-subtle inline-flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[18px]">account_balance_wallet</span>
+</span>
+</header>
+<div class="flex flex-col gap-gutter-xs">
+<p class="font-kpi text-kpi-value text-on-surface-card tabular-nums" data-design-text-token="kpi-value">₹8,45,000</p>
+<p class="font-body text-body-sm text-primary tabular-nums" data-design-text-token="body-sm">+5.4% compared to last month</p>
+</div>
+</article>
+<!-- CARD 3: Pending Orders -->
+<!-- COMPONENT: card-elevated -->
+<article class="h-full bg-surface-card text-on-surface-card border border-border rounded-lg p-gutter-xl flex flex-col justify-between gap-gutter-md" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated">
+<header class="flex items-center justify-between gap-gutter-sm">
+<h2 class="font-body text-body-sm text-text-muted" data-design-text-token="body-sm">Pending Orders</h2>
+<span aria-hidden="true" class="w-8 h-8 rounded bg-surface-subtle text-on-surface-subtle inline-flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[18px]">pending_actions</span>
+</span>
+</header>
+<div class="flex flex-col gap-gutter-xs">
+<p class="font-kpi text-kpi-value text-on-surface-card tabular-nums" data-design-text-token="kpi-value">24</p>
+<p class="font-body text-body-sm text-text-muted" data-design-text-token="body-sm">Orders awaiting processing</p>
+</div>
+</article>
+<!-- CARD 4: Monthly Revenue -->
+<!-- COMPONENT: card-elevated -->
+<article class="h-full bg-surface-card text-on-surface-card border border-border rounded-lg p-gutter-xl flex flex-col justify-between gap-gutter-md" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated">
+<header class="flex items-center justify-between gap-gutter-sm">
+<h2 class="font-body text-body-sm text-text-muted" data-design-text-token="body-sm">Monthly Revenue</h2>
+<span aria-hidden="true" class="w-8 h-8 rounded bg-surface-subtle text-on-surface-subtle inline-flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[18px]">trending_up</span>
+</span>
+</header>
+<div class="flex flex-col gap-gutter-xs">
+<p class="font-kpi text-kpi-value text-on-surface-card tabular-nums" data-design-text-token="kpi-value">₹2,45,600</p>
+<p class="font-body text-body-sm text-primary tabular-nums" data-design-text-token="body-sm">+12.5% compared to last month</p>
+</div>
+</article>
+</section>
+<!-- 2. PERSONAL SPACE – StockFlow Assistant -->
+<section aria-label="StockFlow Assistant" class="bg-surface-card border border-border rounded-xl p-gutter-xl flex flex-col gap-gutter-lg" id="ai-assistant">
+<div class="flex items-center justify-between gap-gutter-lg border-b border-border pb-gutter-lg">
+<div class="flex items-center gap-gutter-md">
+<div class="w-10 h-10 rounded-md bg-primary-tint text-on-primary-tint border border-primary/20 flex items-center justify-center shrink-0">
+<svg aria-hidden="true" fill="none" height="20" viewbox="0 0 24 24" width="20">
+<rect height="7" rx="1.5" stroke="#26734D" stroke-width="2" width="7" x="4" y="4"></rect>
+<rect height="7" rx="1.5" stroke="#26734D" stroke-width="2" width="7" x="13" y="4"></rect>
+<rect height="7" rx="1.5" stroke="#26734D" stroke-width="2" width="7" x="4" y="13"></rect>
+<circle cx="16.5" cy="16.5" fill="#26734D" r="3.5"></circle>
+</svg>
+</div>
+<div class="flex flex-col">
+<h2 class="font-headline text-headline-md text-on-surface-card" data-design-text-token="headline-md">StockFlow Assistant</h2>
+<p class="font-body text-body-sm text-text-muted" data-design-text-token="body-sm">Your business operations assistant.</p>
+</div>
+</div>
+<span class="font-label text-label-md text-text-muted bg-surface-subtle px-gutter-md py-1 rounded whitespace-nowrap" data-design-text-token="label-md">Personal Space</span>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+<!-- Greeting + Recent Conversation Preview -->
+<div class="lg:col-span-5 flex flex-col gap-gutter-md">
+<p class="font-headline text-headline-sm text-on-surface-card text-pretty" data-design-text-token="headline-sm">Hello Tarang, how can I help with your business today?</p>
+<div class="bg-surface border border-border rounded-md p-gutter-lg flex items-center gap-gutter-md">
+<span aria-hidden="true" class="w-2 h-2 rounded-full bg-primary shrink-0"></span>
+<div class="flex flex-col gap-gutter-xs">
+<span class="font-label text-label-md text-text-muted" data-design-text-token="label-md">Recent insight</span>
+<p class="font-body text-body-md text-on-surface text-pretty" data-design-text-token="body-md" id="assistant-preview-text">Your inventory has 8 products below their minimum stock level.</p>
+</div>
+</div>
+</div>
+<!-- Conversational Input + Suggested Prompts -->
+<div class="lg:col-span-7 flex flex-col gap-gutter-md">
+<form class="flex items-center gap-gutter-sm" id="assistant-form">
+<!-- COMPONENT: input-field-text -->
+<label class="flex-1" data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text">
+<input aria-label="Ask StockFlow Assistant" class="w-full px-gutter-lg py-gutter-md bg-surface text-on-surface placeholder:text-text-secondary border border-border rounded-md font-body text-body-md focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary" id="assistant-input" placeholder="Ask about stock, orders, suppliers or revenue..." type="text"/>
+</label>
+<!-- COMPONENT: button-icon-primary -->
+<button aria-label="Send prompt" class="inline-flex items-center justify-center w-11 h-11 bg-primary text-on-primary rounded-md transition-colors duration-state-change ease-state-change hover:opacity-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary shrink-0" data-component-id="button-icon-primary" data-component-type="button" data-component-variant="icon" type="submit">
+<span aria-hidden="true" class="material-symbols-outlined text-[20px]">arrow_upward</span>
+</button>
+</form>
+<!-- Three Compact Suggested Prompts -->
+<div class="flex flex-wrap items-center gap-gutter-sm">
+<button class="assistant-chip bg-surface-subtle text-on-surface-subtle border border-border rounded px-gutter-md py-1.5 cursor-pointer transition-colors duration-state-change ease-state-change hover:bg-primary-tint hover:text-on-primary-tint focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary" data-prompt="Which products are running low?" type="button">
+<span class="font-label text-label-md" data-design-text-token="label-md">Which products are running low?</span>
+</button>
+<button class="assistant-chip bg-surface-subtle text-on-surface-subtle border border-border rounded px-gutter-md py-1.5 cursor-pointer transition-colors duration-state-change ease-state-change hover:bg-primary-tint hover:text-on-primary-tint focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary" data-prompt="Show today's sales summary." type="button">
+<span class="font-label text-label-md" data-design-text-token="label-md">Show today's sales summary.</span>
+</button>
+<button class="assistant-chip bg-surface-subtle text-on-surface-subtle border border-border rounded px-gutter-md py-1.5 cursor-pointer transition-colors duration-state-change ease-state-change hover:bg-primary-tint hover:text-on-primary-tint focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary" data-prompt="Which orders are still pending?" type="button">
+<span class="font-label text-label-md" data-design-text-token="label-md">Which orders are still pending?</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+<!-- 3. Sales & Purchase Analytics + Low Stock Items -->
+<section class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-stretch">
+<!-- Sales & Purchase Analytics (8 cols) -->
+<article class="lg:col-span-8 bg-surface-card border border-border rounded-lg p-gutter-xl flex flex-col justify-between gap-gutter-lg">
+<header class="flex items-start justify-between gap-gutter-lg">
+<div class="flex flex-col gap-gutter-xs">
+<h2 class="font-headline text-headline-sm text-on-surface-card" data-design-text-token="headline-sm">Sales &amp; Purchase Analytics</h2>
+<p class="font-body text-body-sm text-text-muted" data-design-text-token="body-sm">Weekly sales, purchase overview, and revenue comparison</p>
+</div>
+<div class="flex items-center gap-gutter-lg shrink-0">
+<div class="flex items-center gap-gutter-sm">
+<span aria-hidden="true" class="w-2.5 h-2.5 rounded-sm bg-primary"></span>
+<span class="font-label text-label-md text-text-muted" data-design-text-token="label-md">Sales</span>
+</div>
+<div class="flex items-center gap-gutter-sm">
+<span aria-hidden="true" class="w-2.5 h-2.5 rounded-sm bg-border"></span>
+<span class="font-label text-label-md text-text-muted" data-design-text-token="label-md">Purchases</span>
+</div>
+</div>
+</header>
+<!-- Summary Strip -->
+<div class="grid grid-cols-3 gap-gutter-lg border-y border-border py-gutter-md">
+<div class="flex flex-col gap-gutter-xs">
+<span class="font-body text-body-sm text-text-muted" data-design-text-token="body-sm">Weekly Sales</span>
+<span class="font-headline text-headline-md text-on-surface-card tabular-nums" data-design-text-token="headline-md">₹64,200</span>
+</div>
+<div class="flex flex-col gap-gutter-xs">
+<span class="font-body text-body-sm text-text-muted" data-design-text-token="body-sm">Purchase Overview</span>
+<span class="font-headline text-headline-md text-on-surface-card tabular-nums" data-design-text-token="headline-md">₹38,450</span>
+</div>
+<div class="flex flex-col gap-gutter-xs">
+<span class="font-body text-body-sm text-text-muted" data-design-text-token="body-sm">Revenue Comparison</span>
+<span class="font-headline text-headline-md text-primary tabular-nums" data-design-text-token="headline-md">+12.5% vs last wk</span>
+</div>
+</div>
+<!-- Flat SVG Bar Chart (Mon - Sun) -->
+<div class="w-full">
+<svg aria-label="Weekly sales and purchase bar chart from Monday to Sunday" class="w-full h-48" role="img" viewbox="0 0 640 190">
+<line stroke="#E7EAE7" stroke-width="1" x1="48" x2="624" y1="20" y2="20"></line>
+<line stroke="#E7EAE7" stroke-width="1" x1="48" x2="624" y1="60" y2="60"></line>
+<line stroke="#E7EAE7" stroke-width="1" x1="48" x2="624" y1="100" y2="100"></line>
+<line stroke="#E7EAE7" stroke-width="1" x1="48" x2="624" y1="140" y2="140"></line>
+<text fill="#777F79" font-family="Red Hat Mono, monospace" font-size="11" text-anchor="end" x="40" y="24">₹15k</text>
+<text fill="#777F79" font-family="Red Hat Mono, monospace" font-size="11" text-anchor="end" x="40" y="64">₹10k</text>
+<text fill="#777F79" font-family="Red Hat Mono, monospace" font-size="11" text-anchor="end" x="40" y="104">₹5k</text>
+<text fill="#777F79" font-family="Red Hat Mono, monospace" font-size="11" text-anchor="end" x="40" y="144">₹0</text>
+<rect fill="#26734D" height="67" rx="3" width="18" x="74" y="73"></rect>
+<rect fill="#E7EAE7" height="41" rx="3" width="18" x="96" y="99"></rect>
+<text fill="#5B5F5B" font-family="Instrument Sans, sans-serif" font-size="12" text-anchor="middle" x="94" y="164">Mon</text>
+<rect fill="#26734D" height="90" rx="3" width="18" x="154" y="50"></rect>
+<rect fill="#E7EAE7" height="51" rx="3" width="18" x="176" y="89"></rect>
+<text fill="#5B5F5B" font-family="Instrument Sans, sans-serif" font-size="12" text-anchor="middle" x="174" y="164">Tue</text>
+<rect fill="#26734D" height="77" rx="3" width="18" x="234" y="63"></rect>
+<rect fill="#E7EAE7" height="38" rx="3" width="18" x="256" y="102"></rect>
+<text fill="#5B5F5B" font-family="Instrument Sans, sans-serif" font-size="12" text-anchor="middle" x="254" y="164">Wed</text>
+<rect fill="#26734D" height="108" rx="3" width="18" x="314" y="32"></rect>
+<rect fill="#E7EAE7" height="58" rx="3" width="18" x="336" y="82"></rect>
+<text fill="#5B5F5B" font-family="Instrument Sans, sans-serif" font-size="12" text-anchor="middle" x="334" y="164">Thu</text>
+<rect fill="#26734D" height="86" rx="3" width="18" x="394" y="54"></rect>
+<rect fill="#E7EAE7" height="48" rx="3" width="18" x="416" y="92"></rect>
+<text fill="#5B5F5B" font-family="Instrument Sans, sans-serif" font-size="12" text-anchor="middle" x="414" y="164">Fri</text>
+<rect fill="#26734D" height="50" rx="3" width="18" x="474" y="90"></rect>
+<rect fill="#E7EAE7" height="43" rx="3" width="18" x="496" y="97"></rect>
+<text fill="#5B5F5B" font-family="Instrument Sans, sans-serif" font-size="12" text-anchor="middle" x="494" y="164">Sat</text>
+<rect fill="#26734D" height="36" rx="3" width="18" x="554" y="104"></rect>
+<rect fill="#E7EAE7" height="28" rx="3" width="18" x="576" y="112"></rect>
+<text fill="#5B5F5B" font-family="Instrument Sans, sans-serif" font-size="12" text-anchor="middle" x="574" y="164">Sun</text>
+</svg>
+</div>
+</article>
+<!-- Low Stock Items (4 cols) -->
+<!-- COMPONENT: card-action -->
+<article class="lg:col-span-4 h-full bg-surface-card text-on-surface-card border border-border rounded-lg p-gutter-xl flex flex-col justify-between gap-gutter-lg" data-component-id="card-action" data-component-type="card" data-component-variant="action">
+<header class="flex items-start justify-between gap-gutter-sm">
+<div class="flex flex-col gap-gutter-xs">
+<h2 class="font-headline text-headline-sm text-on-surface-card" data-design-text-token="headline-sm">Low Stock Items</h2>
+<p class="font-body text-body-sm text-text-muted" data-design-text-token="body-sm">Below minimum threshold</p>
+</div>
+<a class="font-label text-label-md text-primary hover:underline shrink-0" data-design-text-token="label-md" href="WORKSPACE/product.html">View all</a>
+</header>
+<div class="flex flex-col divide-y divide-border">
+<div class="py-gutter-md flex items-center justify-between gap-gutter-md">
+<div class="flex flex-col gap-gutter-xs">
+<span class="font-label text-label-lg text-on-surface-card" data-design-text-token="label-lg">Wireless Mouse</span>
+<span class="font-mono text-mono-sm text-text-muted tabular-nums" data-design-text-token="mono-sm">WM102 · Min: 15</span>
+</div>
+<div class="flex items-center gap-gutter-sm shrink-0">
+<span aria-hidden="true" class="w-1.5 h-1.5 rounded-full bg-status-warning"></span>
+<span class="font-label text-label-md text-status-warning tabular-nums" data-design-text-token="label-md">4 units remaining</span>
+</div>
+</div>
+<div class="py-gutter-md flex items-center justify-between gap-gutter-md">
+<div class="flex flex-col gap-gutter-xs">
+<span class="font-label text-label-lg text-on-surface-card" data-design-text-token="label-lg">USB Hub</span>
+<span class="font-mono text-mono-sm text-text-muted tabular-nums" data-design-text-token="mono-sm">UH410 · Min: 10</span>
+</div>
+<div class="flex items-center gap-gutter-sm shrink-0">
+<span aria-hidden="true" class="w-1.5 h-1.5 rounded-full bg-status-warning"></span>
+<span class="font-label text-label-md text-status-warning tabular-nums" data-design-text-token="label-md">3 units remaining</span>
+</div>
+</div>
+<div class="py-gutter-md flex items-center justify-between gap-gutter-md">
+<div class="flex flex-col gap-gutter-xs">
+<span class="font-label text-label-lg text-on-surface-card" data-design-text-token="label-lg">Mechanical Keyboard</span>
+<span class="font-mono text-mono-sm text-text-muted tabular-nums" data-design-text-token="mono-sm">KB208 · Min: 12</span>
+</div>
+<div class="flex items-center gap-gutter-sm shrink-0">
+<span aria-hidden="true" class="w-1.5 h-1.5 rounded-full bg-status-warning"></span>
+<span class="font-label text-label-md text-status-warning tabular-nums" data-design-text-token="label-md">2 units remaining</span>
+</div>
+</div>
+</div>
+<div class="pt-gutter-sm border-t border-border flex items-center justify-between">
+<span class="font-body text-body-sm text-text-muted" data-design-text-token="body-sm">8 total SKUs need reorder</span>
+<span class="font-mono text-mono-sm text-on-surface-subtle tabular-nums" data-design-text-token="mono-sm">3 shown</span>
+</div>
+</article>
+</section>
+<!-- 4. Recent Inventory Activity -->
+<section aria-label="Recent Inventory Activity" class="bg-surface-card border border-border rounded-lg overflow-hidden flex flex-col">
+<header class="px-gutter-xl py-gutter-lg border-b border-border flex items-center justify-between">
+<h2 class="font-headline text-headline-sm text-on-surface-card" data-design-text-token="headline-sm">Recent Inventory Activity</h2>
+<a class="font-label text-label-md text-primary hover:underline" data-design-text-token="label-md" href="WORKSPACE/warehouse.html">View all</a>
+</header>
+<!-- COMPONENT: table-standard -->
+<div class="w-full overflow-x-auto" data-component-id="table-standard" data-component-type="table" data-component-variant="standard">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="border-b border-border bg-surface-subtle">
+<th class="py-gutter-md px-gutter-xl font-label text-label-md text-text-muted whitespace-nowrap" scope="col"><span data-design-text-token="label-md">Product</span></th>
+<th class="py-gutter-md px-gutter-lg font-label text-label-md text-text-muted whitespace-nowrap" scope="col"><span data-design-text-token="label-md">SKU</span></th>
+<th class="py-gutter-md px-gutter-lg font-label text-label-md text-text-muted whitespace-nowrap" scope="col"><span data-design-text-token="label-md">Activity</span></th>
+<th class="py-gutter-md px-gutter-lg font-label text-label-md text-text-muted text-right whitespace-nowrap" scope="col"><span data-design-text-token="label-md">Quantity</span></th>
+<th class="py-gutter-md px-gutter-lg font-label text-label-md text-text-muted whitespace-nowrap" scope="col"><span data-design-text-token="label-md">Date</span></th>
+<th class="py-gutter-md px-gutter-xl font-label text-label-md text-text-muted whitespace-nowrap" scope="col"><span data-design-text-token="label-md">Status</span></th>
+</tr>
+</thead>
+<tbody class="divide-y divide-border">
+<tr class="hover:bg-surface transition-colors duration-state-change">
+<td class="py-gutter-md px-gutter-xl font-label text-label-lg text-on-surface-card"><span data-design-text-token="label-lg">Wireless Mouse</span></td>
+<td class="py-gutter-md px-gutter-lg font-mono text-mono-sm text-text-muted"><span data-design-text-token="mono-sm">WM102</span></td>
+<td class="py-gutter-md px-gutter-lg font-body text-body-sm text-on-surface-subtle"><span data-design-text-token="body-sm">Stock In</span></td>
+<td class="py-gutter-md px-gutter-lg font-mono text-mono-sm text-primary tabular-nums text-right"><span data-design-text-token="mono-sm">+50</span></td>
+<td class="py-gutter-md px-gutter-lg font-body text-body-sm text-text-muted"><span data-design-text-token="body-sm">Today</span></td>
+<td class="py-gutter-md px-gutter-xl font-body text-body-sm text-on-surface-subtle"><span data-design-text-token="body-sm">Completed</span></td>
+</tr>
+<tr class="hover:bg-surface transition-colors duration-state-change">
+<td class="py-gutter-md px-gutter-xl font-label text-label-lg text-on-surface-card"><span data-design-text-token="label-lg">Keyboard</span></td>
+<td class="py-gutter-md px-gutter-lg font-mono text-mono-sm text-text-muted"><span data-design-text-token="mono-sm">KB205</span></td>
+<td class="py-gutter-md px-gutter-lg font-body text-body-sm text-on-surface-subtle"><span data-design-text-token="body-sm">Stock Out</span></td>
+<td class="py-gutter-md px-gutter-lg font-mono text-mono-sm text-on-surface-card tabular-nums text-right"><span data-design-text-token="mono-sm">-12</span></td>
+<td class="py-gutter-md px-gutter-lg font-body text-body-sm text-text-muted"><span data-design-text-token="body-sm">Today</span></td>
+<td class="py-gutter-md px-gutter-xl font-body text-body-sm text-on-surface-subtle"><span data-design-text-token="body-sm">Completed</span></td>
+</tr>
+<tr class="hover:bg-surface transition-colors duration-state-change">
+<td class="py-gutter-md px-gutter-xl font-label text-label-lg text-on-surface-card"><span data-design-text-token="label-lg">Monitor</span></td>
+<td class="py-gutter-md px-gutter-lg font-mono text-mono-sm text-text-muted"><span data-design-text-token="mono-sm">MN301</span></td>
+<td class="py-gutter-md px-gutter-lg font-body text-body-sm text-on-surface-subtle"><span data-design-text-token="body-sm">Stock In</span></td>
+<td class="py-gutter-md px-gutter-lg font-mono text-mono-sm text-primary tabular-nums text-right"><span data-design-text-token="mono-sm">+20</span></td>
+<td class="py-gutter-md px-gutter-lg font-body text-body-sm text-text-muted"><span data-design-text-token="body-sm">Yesterday</span></td>
+<td class="py-gutter-md px-gutter-xl font-body text-body-sm text-on-surface-subtle"><span data-design-text-token="body-sm">Completed</span></td>
+</tr>
+<tr class="hover:bg-surface transition-colors duration-state-change">
+<td class="py-gutter-md px-gutter-xl font-label text-label-lg text-on-surface-card"><span data-design-text-token="label-lg">USB Hub</span></td>
+<td class="py-gutter-md px-gutter-lg font-mono text-mono-sm text-text-muted"><span data-design-text-token="mono-sm">UH410</span></td>
+<td class="py-gutter-md px-gutter-lg font-body text-body-sm text-on-surface-subtle"><span data-design-text-token="body-sm">Stock Out</span></td>
+<td class="py-gutter-md px-gutter-lg font-mono text-mono-sm text-on-surface-card tabular-nums text-right"><span data-design-text-token="mono-sm">-5</span></td>
+<td class="py-gutter-md px-gutter-lg font-body text-body-sm text-text-muted"><span data-design-text-token="body-sm">Yesterday</span></td>
+<td class="py-gutter-md px-gutter-xl font-body text-body-sm text-on-surface-subtle"><span data-design-text-token="body-sm">Completed</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<!-- 5. Recent Orders -->
+<section aria-label="Recent Orders" class="bg-surface-card border border-border rounded-lg overflow-hidden flex flex-col">
+<header class="px-gutter-xl py-gutter-lg border-b border-border flex items-center justify-between">
+<h2 class="font-headline text-headline-sm text-on-surface-card" data-design-text-token="headline-sm">Recent Orders</h2>
+<a class="font-label text-label-md text-primary hover:underline" data-design-text-token="label-md" href="OPERATIONS/sales.html">View all</a>
+</header>
+<!-- COMPONENT: table-standard -->
+<div class="w-full overflow-x-auto" data-component-id="table-standard" data-component-type="table" data-component-variant="standard">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="border-b border-border bg-surface-subtle">
+<th class="py-gutter-md px-gutter-xl font-label text-label-md text-text-muted whitespace-nowrap" scope="col"><span data-design-text-token="label-md">Order ID</span></th>
+<th class="py-gutter-md px-gutter-lg font-label text-label-md text-text-muted whitespace-nowrap" scope="col"><span data-design-text-token="label-md">Customer / Supplier</span></th>
+<th class="py-gutter-md px-gutter-lg font-label text-label-md text-text-muted whitespace-nowrap" scope="col"><span data-design-text-token="label-md">Order type</span></th>
+<th class="py-gutter-md px-gutter-lg font-label text-label-md text-text-muted text-right whitespace-nowrap" scope="col"><span data-design-text-token="label-md">Amount</span></th>
+<th class="py-gutter-md px-gutter-lg font-label text-label-md text-text-muted whitespace-nowrap" scope="col"><span data-design-text-token="label-md">Date</span></th>
+<th class="py-gutter-md px-gutter-xl font-label text-label-md text-text-muted whitespace-nowrap" scope="col"><span data-design-text-token="label-md">Status</span></th>
+</tr>
+</thead>
+<tbody class="divide-y divide-border">
+<tr class="hover:bg-surface transition-colors duration-state-change">
+<td class="py-gutter-md px-gutter-xl font-mono text-mono-sm text-on-surface-card"><span data-design-text-token="mono-sm">ORD-4821</span></td>
+<td class="py-gutter-md px-gutter-lg font-label text-label-lg text-on-surface-card"><span data-design-text-token="label-lg">Apex Electronics</span></td>
+<td class="py-gutter-md px-gutter-lg font-body text-body-sm text-on-surface-subtle"><span data-design-text-token="body-sm">Sales</span></td>
+<td class="py-gutter-md px-gutter-lg font-mono text-mono-sm text-on-surface-card tabular-nums text-right"><span data-design-text-token="mono-sm">₹42,800</span></td>
+<td class="py-gutter-md px-gutter-lg font-body text-body-sm text-text-muted"><span data-design-text-token="body-sm">Today</span></td>
+<td class="py-gutter-md px-gutter-xl font-body text-body-sm text-primary"><span data-design-text-token="body-sm">Processing</span></td>
+</tr>
+<tr class="hover:bg-surface transition-colors duration-state-change">
+<td class="py-gutter-md px-gutter-xl font-mono text-mono-sm text-on-surface-card"><span data-design-text-token="mono-sm">PO-1094</span></td>
+<td class="py-gutter-md px-gutter-lg font-label text-label-lg text-on-surface-card"><span data-design-text-token="label-lg">TechSource India</span></td>
+<td class="py-gutter-md px-gutter-lg font-body text-body-sm text-on-surface-subtle"><span data-design-text-token="body-sm">Purchase</span></td>
+<td class="py-gutter-md px-gutter-lg font-mono text-mono-sm text-on-surface-card tabular-nums text-right"><span data-design-text-token="mono-sm">₹68,500</span></td>
+<td class="py-gutter-md px-gutter-lg font-body text-body-sm text-text-muted"><span data-design-text-token="body-sm">Today</span></td>
+<td class="py-gutter-md px-gutter-xl font-body text-body-sm text-on-surface-subtle"><span data-design-text-token="body-sm">Received</span></td>
+</tr>
+<tr class="hover:bg-surface transition-colors duration-state-change">
+<td class="py-gutter-md px-gutter-xl font-mono text-mono-sm text-on-surface-card"><span data-design-text-token="mono-sm">ORD-4820</span></td>
+<td class="py-gutter-md px-gutter-lg font-label text-label-lg text-on-surface-card"><span data-design-text-token="label-lg">Horizon Retail</span></td>
+<td class="py-gutter-md px-gutter-lg font-body text-body-sm text-on-surface-subtle"><span data-design-text-token="body-sm">Sales</span></td>
+<td class="py-gutter-md px-gutter-lg font-mono text-mono-sm text-on-surface-card tabular-nums text-right"><span data-design-text-token="mono-sm">₹19,400</span></td>
+<td class="py-gutter-md px-gutter-lg font-body text-body-sm text-text-muted"><span data-design-text-token="body-sm">Yesterday</span></td>
+<td class="py-gutter-md px-gutter-xl font-body text-body-sm text-on-surface-subtle"><span data-design-text-token="body-sm">Shipped</span></td>
+</tr>
+<tr class="hover:bg-surface transition-colors duration-state-change">
+<td class="py-gutter-md px-gutter-xl font-mono text-mono-sm text-on-surface-card"><span data-design-text-token="mono-sm">PO-1093</span></td>
+<td class="py-gutter-md px-gutter-lg font-label text-label-lg text-on-surface-card"><span data-design-text-token="label-lg">Metro Peripherals</span></td>
+<td class="py-gutter-md px-gutter-lg font-body text-body-sm text-on-surface-subtle"><span data-design-text-token="body-sm">Purchase</span></td>
+<td class="py-gutter-md px-gutter-lg font-mono text-mono-sm text-on-surface-card tabular-nums text-right"><span data-design-text-token="mono-sm">₹31,200</span></td>
+<td class="py-gutter-md px-gutter-lg font-body text-body-sm text-text-muted"><span data-design-text-token="body-sm">Yesterday</span></td>
+<td class="py-gutter-md px-gutter-xl font-body text-body-sm text-text-muted"><span data-design-text-token="body-sm">Pending</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+</div>
+</main>
+</div>
+</div>
+<!-- Page JavaScript moved to assets/js/./index.js -->
+<script defer="" src="assets/js/index.js"></script>
+</body></html>

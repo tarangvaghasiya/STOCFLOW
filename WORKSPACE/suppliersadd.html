@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Add / Edit Supplier — StockFlow ERP</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script src="../assets/js/tailwind-config.js"></script>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Red+Hat+Mono:wght@400;500&amp;family=Red+Hat+Text:wght@500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet"/>
+<link href="../assets/css/workspace/suppliersadd.css" rel="stylesheet"/>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+<div class="min-h-[1024px] flex bg-surface" data-stitch-vh="min-h-[1024px]===min-h-screen">
+<!-- Left Sidebar Navigation (240px) -->
+<aside class="w-[240px] shrink-0 bg-sidebar text-on-sidebar min-h-[1024px] flex flex-col justify-between border-r border-border" data-stitch-vh="min-h-[1024px]===min-h-screen">
+<div class="flex flex-col">
+<div class="px-gutter-lg py-5 flex items-center gap-gutter-md border-b border-sidebar-active">
+<div class="w-8 h-8 rounded bg-primary flex items-center justify-center shrink-0">
+<svg aria-hidden="true" fill="none" height="18" viewbox="0 0 24 24" width="18">
+<path d="M4 7L12 3L20 7V17L12 21L4 17V7Z" stroke="#FFFFFF" stroke-linejoin="round" stroke-width="2"></path>
+<path d="M12 12L20 7M12 12V21M12 12L4 7" stroke="#FFFFFF" stroke-linejoin="round" stroke-width="2"></path>
+</svg>
+</div>
+<div class="flex flex-col">
+<span class="font-headline text-title-md text-on-sidebar leading-none" data-design-text-token="title-md">StockFlow</span>
+<span class="font-label text-label-md text-sidebar-muted" data-design-text-token="label-md">ERP Workspace</span>
+</div>
+</div>
+<nav aria-label="Primary Navigation" class="px-gutter-md py-gutter-lg flex flex-col gap-gutter-xl">
+<div class="flex flex-col gap-gutter-xs">
+<p class="px-gutter-md font-label text-label-sm text-sidebar-muted uppercase tracking-wider" data-design-text-token="label-sm">Workspace</p>
+<a class="flex items-center gap-gutter-md px-gutter-md py-2 rounded text-sidebar-muted hover:bg-sidebar-active hover:text-on-sidebar transition-colors duration-state-change" href="../index.html">
+<span aria-hidden="true" class="material-symbols-outlined text-[18px]">home</span>
+<span class="font-label text-label-lg" data-design-text-token="label-lg">Home</span>
+</a>
+<a class="flex items-center gap-gutter-md px-gutter-md py-2 rounded text-sidebar-muted hover:bg-sidebar-active hover:text-on-sidebar transition-colors duration-state-change" href="product.html">
+<span aria-hidden="true" class="material-symbols-outlined text-[18px]">inventory_2</span>
+<span class="font-label text-label-lg" data-design-text-token="label-lg">Products</span>
+</a>
+<a class="flex items-center gap-gutter-md px-gutter-md py-2 rounded text-sidebar-muted hover:bg-sidebar-active hover:text-on-sidebar transition-colors duration-state-change" href="categories.html">
+<span aria-hidden="true" class="material-symbols-outlined text-[18px]">category</span>
+<span class="font-label text-label-lg" data-design-text-token="label-lg">Categories</span>
+</a>
+<a class="flex items-center gap-gutter-md px-gutter-md py-2 rounded text-sidebar-muted hover:bg-sidebar-active hover:text-on-sidebar transition-colors duration-state-change" href="warehouse.html">
+<span aria-hidden="true" class="material-symbols-outlined text-[18px]">warehouse</span>
+<span class="font-label text-label-lg" data-design-text-token="label-lg">Warehouses</span>
+</a>
+</div>
+<div class="flex flex-col gap-gutter-xs">
+<p class="px-gutter-md font-label text-label-sm text-sidebar-muted uppercase tracking-wider" data-design-text-token="label-sm">Operations</p>
+<a class="flex items-center gap-gutter-md px-gutter-md py-2 rounded text-sidebar-muted hover:bg-sidebar-active hover:text-on-sidebar transition-colors duration-state-change" href="../OPERATIONS/purchases.html">
+<span aria-hidden="true" class="material-symbols-outlined text-[18px]">shopping_bag</span>
+<span class="font-label text-label-lg" data-design-text-token="label-lg">Purchases</span>
+</a>
+<a class="flex items-center gap-gutter-md px-gutter-md py-2 rounded text-sidebar-muted hover:bg-sidebar-active hover:text-on-sidebar transition-colors duration-state-change" href="../OPERATIONS/sales.html">
+<span aria-hidden="true" class="material-symbols-outlined text-[18px]">receipt_long</span>
+<span class="font-label text-label-lg" data-design-text-token="label-lg">Sales Orders</span>
+</a>
+<a aria-current="page" class="flex items-center gap-gutter-md px-gutter-md py-2 rounded bg-sidebar-active text-on-sidebar border border-primary/40" href="suppliers.html">
+<span aria-hidden="true" class="material-symbols-outlined text-[18px] text-primary" style="font-variation-settings: 'FILL' 1;">local_shipping</span>
+<span class="font-label text-label-lg" data-design-text-token="label-lg">Suppliers</span>
+</a>
+<a class="flex items-center gap-gutter-md px-gutter-md py-2 rounded text-sidebar-muted hover:bg-sidebar-active hover:text-on-sidebar" href="customer.html">
+<span aria-hidden="true" class="material-symbols-outlined text-[18px]">group</span>
+<span class="font-label text-label-lg" data-design-text-token="label-lg">Customers</span>
+</a>
+</div>
+<div class="flex flex-col gap-gutter-xs">
+<p class="px-gutter-md font-label text-label-sm text-sidebar-muted uppercase tracking-wider" data-design-text-token="label-sm">Finance</p>
+<a class="flex items-center gap-gutter-md px-gutter-md py-2 rounded text-sidebar-muted hover:bg-sidebar-active hover:text-on-sidebar" href="../FINANCE/invoices.html">
+<span aria-hidden="true" class="material-symbols-outlined text-[18px]">description</span>
+<span class="font-label text-label-lg" data-design-text-token="label-lg">Invoices</span>
+</a>
+<a class="flex items-center gap-gutter-md px-gutter-md py-2 rounded text-sidebar-muted hover:bg-sidebar-active hover:text-on-sidebar" href="../FINANCE/payment.html">
+<span aria-hidden="true" class="material-symbols-outlined text-[18px]">payments</span>
+<span class="font-label text-label-lg" data-design-text-token="label-lg">Payments</span>
+</a>
+<a class="flex items-center gap-gutter-md px-gutter-md py-2 rounded text-sidebar-muted hover:bg-sidebar-active hover:text-on-sidebar" href="../FINANCE/reports.html">
+<span aria-hidden="true" class="material-symbols-outlined text-[18px]">bar_chart</span>
+<span class="font-label text-label-lg" data-design-text-token="label-lg">Reports</span>
+</a>
+</div>
+<div class="flex flex-col gap-gutter-xs">
+<p class="px-gutter-md font-label text-label-sm text-sidebar-muted uppercase tracking-wider" data-design-text-token="label-sm">Personal Space</p>
+<a class="flex items-center gap-gutter-md px-gutter-md py-2 rounded text-sidebar-muted hover:bg-sidebar-active hover:text-on-sidebar" href="../ai-assistant.html">
+<span aria-hidden="true" class="material-symbols-outlined text-[18px]">smart_toy</span>
+<span class="font-label text-label-lg" data-design-text-token="label-lg">AI Assistant</span>
+</a>
+<a class="flex items-center gap-gutter-md px-gutter-md py-2 rounded text-sidebar-muted hover:bg-sidebar-active hover:text-on-sidebar" href="../PRESONAL SPACE/mytask.html">
+<span aria-hidden="true" class="material-symbols-outlined text-[18px]">check_box</span>
+<span class="font-label text-label-lg" data-design-text-token="label-lg">My Tasks</span>
+</a>
+</div>
+</nav>
+</div>
+<div class="px-gutter-md py-gutter-lg border-t border-sidebar-active flex flex-col gap-gutter-sm">
+<a class="flex items-center gap-gutter-md px-gutter-md py-2 rounded text-sidebar-muted hover:bg-sidebar-active hover:text-on-sidebar" href="../SETTINGS/settings.html">
+<span aria-hidden="true" class="material-symbols-outlined text-[18px]">settings</span>
+<span class="font-label text-label-lg" data-design-text-token="label-lg">Settings</span>
+</a>
+<div class="flex items-center gap-gutter-md px-gutter-md py-2 rounded bg-sidebar-active/60">
+<div class="w-8 h-8 rounded-full bg-primary text-on-primary flex items-center justify-center font-label text-label-md shrink-0">
+<span data-design-text-token="label-md">TS</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-label text-label-lg text-on-sidebar truncate" data-design-text-token="label-lg">Tarang</span>
+<span class="font-body text-body-sm text-sidebar-muted truncate" data-design-text-token="body-sm">Administrator</span>
+</div>
+</div>
+</div>
+</aside>
+<!-- Main Area -->
+<div class="flex-1 min-w-0 flex flex-col">
+<!-- Top Header -->
+<header class="sticky top-0 z-20 bg-surface-card border-b border-border px-page-margin py-gutter-lg">
+<div class="max-w-[1440px] mx-auto flex flex-wrap items-center justify-between gap-gutter-lg">
+<div class="flex flex-col gap-gutter-xs">
+<nav aria-label="Breadcrumb" class="flex items-center gap-gutter-xs font-label text-label-md text-text-muted">
+<a class="hover:text-on-surface" data-design-text-token="label-md" href="../index.html">Home</a>
+<span aria-hidden="true">/</span>
+<a class="hover:text-on-surface" data-design-text-token="label-md" href="suppliers.html">Suppliers</a>
+<span aria-hidden="true">/</span>
+<span class="text-on-surface" data-design-text-token="label-md">Add Supplier</span>
+</nav>
+<h1 class="font-headline text-headline-lg text-on-surface" data-design-text-token="headline-lg">Add / Edit Supplier</h1>
+<p class="font-body text-body-md text-text-muted" data-design-text-token="body-md">Register a new vendor with GST, address, and settlement details.</p>
+</div>
+<div class="flex items-center gap-gutter-sm shrink-0">
+<a class="px-gutter-md py-2 bg-surface-card text-on-surface-card border border-border rounded font-label text-label-lg hover:bg-surface-subtle whitespace-nowrap" href="suppliers.html">Back to Suppliers</a>
+</div>
+</div>
+</header>
+<!-- Main Content -->
+<main class="flex-1 px-page-margin py-gutter-xl">
+<div class="max-w-[1440px] mx-auto flex flex-col gap-gutter-xl">
+<div class="hidden rounded-lg p-gutter-md border font-body text-body-sm" id="formBanner"></div>
+<form class="flex flex-col gap-gutter-xl" id="supplierForm" novalidate="">
+<!-- Basic Information -->
+<section class="bg-surface-card border border-border rounded-lg p-gutter-xl flex flex-col gap-gutter-lg">
+<h2 class="font-label text-label-sm text-text-muted uppercase tracking-wider" data-design-text-token="label-sm">Basic Information</h2>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-md">
+<div class="flex flex-col gap-gutter-xs">
+<label class="font-label text-label-md text-on-surface-card" data-design-text-token="label-md" for="supName">Supplier Name</label>
+<input class="w-full px-gutter-md py-2 bg-surface-card text-on-surface-card placeholder:text-text-secondary border border-border rounded font-body text-body-sm focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary" id="supName" placeholder="e.g. TechWorld Supplies" required="" type="text"/>
+</div>
+<div class="flex flex-col gap-gutter-xs">
+<label class="font-label text-label-md text-on-surface-card" data-design-text-token="label-md" for="supId">Supplier ID (Auto)</label>
+<input class="w-full px-gutter-md py-2 bg-surface-subtle text-on-surface-subtle border border-border rounded font-mono text-mono-sm focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary" id="supId" readonly="" type="text" value="SUP087"/>
+</div>
+<div class="flex flex-col gap-gutter-xs">
+<label class="font-label text-label-md text-on-surface-card" data-design-text-token="label-md" for="supStatus">Supplier Status</label>
+<select class="w-full px-gutter-md py-2 bg-surface-card text-on-surface-card border border-border rounded font-body text-body-sm focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary" id="supStatus">
+<option value="Active">Active</option>
+<option value="Inactive">Inactive</option>
+</select>
+</div>
+<div class="flex flex-col gap-gutter-xs">
+<label class="font-label text-label-md text-on-surface-card" data-design-text-token="label-md" for="supCategory">Supplier Category</label>
+<select class="w-full px-gutter-md py-2 bg-surface-card text-on-surface-card border border-border rounded font-body text-body-sm focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary" id="supCategory">
+<option>Electronics &amp; Peripherals</option>
+<option>Office Equipment</option>
+<option>Networking Hardware</option>
+</select>
+</div>
+<div class="flex flex-col gap-gutter-xs">
+<label class="font-label text-label-md text-on-surface-card" data-design-text-token="label-md" for="supType">Supplier Type</label>
+<select class="w-full px-gutter-md py-2 bg-surface-card text-on-surface-card border border-border rounded font-body text-body-sm focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary" id="supType">
+<option>Wholesale Distributor</option>
+<option>Manufacturer</option>
+<option>Authorized Dealer</option>
+</select>
+</div>
+</div>
+</section>
+<!-- Contact Information -->
+<section class="bg-surface-card border border-border rounded-lg p-gutter-xl flex flex-col gap-gutter-lg">
+<h2 class="font-label text-label-sm text-text-muted uppercase tracking-wider" data-design-text-token="label-sm">Contact Information</h2>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-md">
+<div class="flex flex-col gap-gutter-xs">
+<label class="font-label text-label-md text-on-surface-card" data-design-text-token="label-md" for="contactName">Contact Person Name</label>
+<input class="w-full px-gutter-md py-2 bg-surface-card text-on-surface-card placeholder:text-text-secondary border border-border rounded font-body text-body-sm focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary" id="contactName" placeholder="Raj Patel" required="" type="text"/>
+</div>
+<div class="flex flex-col gap-gutter-xs">
+<label class="font-label text-label-md text-on-surface-card" data-design-text-token="label-md" for="phone">Phone Number</label>
+<input class="w-full px-gutter-md py-2 bg-surface-card text-on-surface-card placeholder:text-text-secondary border border-border rounded font-mono text-mono-sm focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary" id="phone" placeholder="+91 98250 44120" required="" type="tel"/>
+</div>
+<div class="flex flex-col gap-gutter-xs">
+<label class="font-label text-label-md text-on-surface-card" data-design-text-token="label-md" for="altPhone">Alternate Phone</label>
+<input class="w-full px-gutter-md py-2 bg-surface-card text-on-surface-card placeholder:text-text-secondary border border-border rounded font-mono text-mono-sm focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary" id="altPhone" placeholder="+91 79 2658 1122" type="tel"/>
+</div>
+<div class="flex flex-col gap-gutter-xs">
+<label class="font-label text-label-md text-on-surface-card" data-design-text-token="label-md" for="email">Email Address</label>
+<input class="w-full px-gutter-md py-2 bg-surface-card text-on-surface-card placeholder:text-text-secondary border border-border rounded font-body text-body-sm focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary" id="email" placeholder="sales@techworld.in" required="" type="email"/>
+</div>
+<div class="flex flex-col gap-gutter-xs">
+<label class="font-label text-label-md text-on-surface-card" data-design-text-token="label-md" for="website">Website</label>
+<input class="w-full px-gutter-md py-2 bg-surface-card text-on-surface-card placeholder:text-text-secondary border border-border rounded font-body text-body-sm focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary" id="website" placeholder="https://techworld.in" type="url"/>
+</div>
+</div>
+</section>
+<!-- Business & Address Information -->
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-gutter-xl">
+<section class="bg-surface-card border border-border rounded-lg p-gutter-xl flex flex-col gap-gutter-lg">
+<h2 class="font-label text-label-sm text-text-muted uppercase tracking-wider" data-design-text-token="label-sm">Business Information</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md">
+<div class="flex flex-col gap-gutter-xs md:col-span-2">
+<label class="font-label text-label-md text-on-surface-card" data-design-text-token="label-md" for="companyName">Company Name</label>
+<input class="w-full px-gutter-md py-2 bg-surface-card text-on-surface-card border border-border rounded font-body text-body-sm focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary" id="companyName" placeholder="TechWorld Supplies Pvt. Ltd." type="text"/>
+</div>
+<div class="flex flex-col gap-gutter-xs">
+<label class="font-label text-label-md text-on-surface-card" data-design-text-token="label-md" for="gstNum">GST Number</label>
+<input class="w-full px-gutter-md py-2 bg-surface-card text-on-surface-card border border-border rounded font-mono text-mono-sm focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary" id="gstNum" placeholder="24AABCT1234F1Z5" type="text"/>
+</div>
+<div class="flex flex-col gap-gutter-xs">
+<label class="font-label text-label-md text-on-surface-card" data-design-text-token="label-md" for="panNum">PAN Number</label>
+<input class="w-full px-gutter-md py-2 bg-surface-card text-on-surface-card border border-border rounded font-mono text-mono-sm focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary" id="panNum" placeholder="AABCT1234F" type="text"/>
+</div>
+<div class="flex flex-col gap-gutter-xs md:col-span-2">
+<label class="font-label text-label-md text-on-surface-card" data-design-text-token="label-md" for="regNum">Business Registration Number</label>
+<input class="w-full px-gutter-md py-2 bg-surface-card text-on-surface-card border border-border rounded font-mono text-mono-sm focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary" id="regNum" placeholder="CIN-U51909GJ2018PTC102345" type="text"/>
+</div>
+</div>
+</section>
+<section class="bg-surface-card border border-border rounded-lg p-gutter-xl flex flex-col gap-gutter-lg">
+<h2 class="font-label text-label-sm text-text-muted uppercase tracking-wider" data-design-text-token="label-sm">Address Information</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md">
+<div class="flex flex-col gap-gutter-xs md:col-span-2">
+<label class="font-label text-label-md text-on-surface-card" data-design-text-token="label-md" for="streetAddr">Street Address</label>
+<input class="w-full px-gutter-md py-2 bg-surface-card text-on-surface-card border border-border rounded font-body text-body-sm focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary" id="streetAddr" placeholder="18 Electronics Hub, SG Highway" type="text"/>
+</div>
+<div class="flex flex-col gap-gutter-xs">
+<label class="font-label text-label-md text-on-surface-card" data-design-text-token="label-md" for="city">City</label>
+<input class="w-full px-gutter-md py-2 bg-surface-card text-on-surface-card border border-border rounded font-body text-body-sm focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary" id="city" placeholder="Ahmedabad" required="" type="text"/>
+</div>
+<div class="flex flex-col gap-gutter-xs">
+<label class="font-label text-label-md text-on-surface-card" data-design-text-token="label-md" for="state">State</label>
+<input class="w-full px-gutter-md py-2 bg-surface-card text-on-surface-card border border-border rounded font-body text-body-sm focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary" id="state" placeholder="Gujarat" type="text"/>
+</div>
+<div class="flex flex-col gap-gutter-xs">
+<label class="font-label text-label-md text-on-surface-card" data-design-text-token="label-md" for="postalCode">Postal Code</label>
+<input class="w-full px-gutter-md py-2 bg-surface-card text-on-surface-card border border-border rounded font-mono text-mono-sm focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary" id="postalCode" placeholder="380054" type="text"/>
+</div>
+<div class="flex flex-col gap-gutter-xs">
+<label class="font-label text-label-md text-on-surface-card" data-design-text-token="label-md" for="country">Country</label>
+<input class="w-full px-gutter-md py-2 bg-surface-card text-on-surface-card border border-border rounded font-body text-body-sm focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary" id="country" type="text" value="India"/>
+</div>
+</div>
+</section>
+</div>
+<!-- Payment & Additional Information -->
+<section class="bg-surface-card border border-border rounded-lg p-gutter-xl flex flex-col gap-gutter-lg">
+<h2 class="font-label text-label-sm text-text-muted uppercase tracking-wider" data-design-text-token="label-sm">Payment &amp; Additional Information</h2>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-md">
+<div class="flex flex-col gap-gutter-xs">
+<label class="font-label text-label-md text-on-surface-card" data-design-text-token="label-md" for="payTerms">Payment Terms</label>
+<select class="w-full px-gutter-md py-2 bg-surface-card text-on-surface-card border border-border rounded font-body text-body-sm focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary" id="payTerms">
+<option>Net 30 Days</option>
+<option>Net 15 Days</option>
+<option>Advance / On Delivery</option>
+</select>
+</div>
+<div class="flex flex-col gap-gutter-xs">
+<label class="font-label text-label-md text-on-surface-card" data-design-text-token="label-md" for="acctHolder">Bank Account Holder</label>
+<input class="w-full px-gutter-md py-2 bg-surface-card text-on-surface-card border border-border rounded font-body text-body-sm focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary" id="acctHolder" placeholder="TechWorld Supplies Pvt. Ltd." type="text"/>
+</div>
+<div class="flex flex-col gap-gutter-xs">
+<label class="font-label text-label-md text-on-surface-card" data-design-text-token="label-md" for="bankName">Bank Name</label>
+<input class="w-full px-gutter-md py-2 bg-surface-card text-on-surface-card border border-border rounded font-body text-body-sm focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary" id="bankName" placeholder="HDFC Bank" type="text"/>
+</div>
+<div class="flex flex-col gap-gutter-xs">
+<label class="font-label text-label-md text-on-surface-card" data-design-text-token="label-md" for="acctNum">Account Number</label>
+<input class="w-full px-gutter-md py-2 bg-surface-card text-on-surface-card border border-border rounded font-mono text-mono-sm focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary" id="acctNum" placeholder="••••••••••••1024" type="password"/>
+</div>
+<div class="flex flex-col gap-gutter-xs">
+<label class="font-label text-label-md text-on-surface-card" data-design-text-token="label-md" for="ifsc">IFSC Code</label>
+<input class="w-full px-gutter-md py-2 bg-surface-card text-on-surface-card border border-border rounded font-mono text-mono-sm focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary" id="ifsc" placeholder="HDFC0000142" type="text"/>
+</div>
+<div class="flex flex-col gap-gutter-xs">
+<label class="font-label text-label-md text-on-surface-card" data-design-text-token="label-md" for="supNotes">Supplier Notes / Remarks</label>
+<input class="w-full px-gutter-md py-2 bg-surface-card text-on-surface-card border border-border rounded font-body text-body-sm focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary" id="supNotes" placeholder="Preferred electronics vendor" type="text"/>
+</div>
+</div>
+<div class="flex items-center justify-end gap-gutter-sm pt-gutter-md border-t border-border">
+<a class="px-gutter-md py-2 bg-surface-card text-on-surface-card border border-border rounded font-label text-label-lg whitespace-nowrap" href="suppliers.html">Cancel</a>
+<button class="px-gutter-lg py-2 bg-primary text-on-primary border border-primary rounded font-label text-label-lg hover:opacity-95 whitespace-nowrap" type="submit">Save Supplier</button>
+</div>
+</section>
+</form>
+</div>
+</main>
+</div>
+</div>
+<!-- Page JavaScript moved to assets/js/workspace/suppliersadd.js -->
+<script defer="" src="../assets/js/workspace/suppliersadd.js"></script>
+</body></html>

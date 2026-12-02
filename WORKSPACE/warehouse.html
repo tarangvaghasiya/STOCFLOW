@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Warehouses — StockFlow ERP</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script src="../assets/js/tailwind-config.js"></script>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Red+Hat+Mono:wght@400;500&amp;family=Red+Hat+Text:wght@500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet"/>
+<link href="../assets/css/workspace/warehouse.css" rel="stylesheet"/>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+<div class="min-h-[1024px] flex bg-surface" data-stitch-vh="min-h-[1024px]===min-h-screen">
+<!-- Left Sidebar Navigation (240px) -->
+<aside class="w-[240px] shrink-0 bg-sidebar text-on-sidebar min-h-[1024px] flex flex-col justify-between border-r border-border" data-stitch-vh="min-h-[1024px]===min-h-screen">
+<div class="flex flex-col">
+<div class="px-gutter-lg py-5 flex items-center gap-gutter-md border-b border-sidebar-active">
+<div class="w-8 h-8 rounded bg-primary flex items-center justify-center shrink-0">
+<svg aria-hidden="true" fill="none" height="18" viewbox="0 0 24 24" width="18">
+<path d="M4 7L12 3L20 7V17L12 21L4 17V7Z" stroke="#FFFFFF" stroke-linejoin="round" stroke-width="2"></path>
+<path d="M12 12L20 7M12 12V21M12 12L4 7" stroke="#FFFFFF" stroke-linejoin="round" stroke-width="2"></path>
+</svg>
+</div>
+<div class="flex flex-col">
+<span class="font-headline text-title-md text-on-sidebar leading-none" data-design-text-token="title-md">StockFlow</span>
+<span class="font-label text-label-md text-sidebar-muted" data-design-text-token="label-md">ERP Workspace</span>
+</div>
+</div>
+<nav aria-label="Primary Navigation" class="px-gutter-md py-gutter-lg flex flex-col gap-gutter-xl">
+<div class="flex flex-col gap-gutter-xs">
+<p class="px-gutter-md font-label text-label-sm text-sidebar-muted uppercase tracking-wider" data-design-text-token="label-sm">Workspace</p>
+<a class="flex items-center gap-gutter-md px-gutter-md py-2 rounded text-sidebar-muted hover:bg-sidebar-active hover:text-on-sidebar transition-colors duration-state-change" href="../index.html">
+<span aria-hidden="true" class="material-symbols-outlined text-[18px]">home</span>
+<span class="font-label text-label-lg" data-design-text-token="label-lg">Home</span>
+</a>
+<a class="flex items-center gap-gutter-md px-gutter-md py-2 rounded text-sidebar-muted hover:bg-sidebar-active hover:text-on-sidebar transition-colors duration-state-change" href="product.html">
+<span aria-hidden="true" class="material-symbols-outlined text-[18px]">inventory_2</span>
+<span class="font-label text-label-lg" data-design-text-token="label-lg">Products</span>
+</a>
+<a class="flex items-center gap-gutter-md px-gutter-md py-2 rounded text-sidebar-muted hover:bg-sidebar-active hover:text-on-sidebar transition-colors duration-state-change" href="categories.html">
+<span aria-hidden="true" class="material-symbols-outlined text-[18px]">category</span>
+<span class="font-label text-label-lg" data-design-text-token="label-lg">Categories</span>
+</a>
+<a aria-current="page" class="flex items-center gap-gutter-md px-gutter-md py-2 rounded bg-sidebar-active text-on-sidebar border border-primary/40" href="warehouse.html">
+<span aria-hidden="true" class="material-symbols-outlined text-[18px] text-primary" style="font-variation-settings: 'FILL' 1;">warehouse</span>
+<span class="font-label text-label-lg" data-design-text-token="label-lg">Warehouses</span>
+</a>
+</div>
+<div class="flex flex-col gap-gutter-xs">
+<p class="px-gutter-md font-label text-label-sm text-sidebar-muted uppercase tracking-wider" data-design-text-token="label-sm">Operations</p>
+<a class="flex items-center gap-gutter-md px-gutter-md py-2 rounded text-sidebar-muted hover:bg-sidebar-active hover:text-on-sidebar" href="../OPERATIONS/purchases.html">
+<span aria-hidden="true" class="material-symbols-outlined text-[18px]">shopping_bag</span>
+<span class="font-label text-label-lg" data-design-text-token="label-lg">Purchases</span>
+</a>
+<a class="flex items-center gap-gutter-md px-gutter-md py-2 rounded text-sidebar-muted hover:bg-sidebar-active hover:text-on-sidebar" href="../OPERATIONS/sales.html">
+<span aria-hidden="true" class="material-symbols-outlined text-[18px]">receipt_long</span>
+<span class="font-label text-label-lg" data-design-text-token="label-lg">Sales Orders</span>
+</a>
+<a class="flex items-center gap-gutter-md px-gutter-md py-2 rounded text-sidebar-muted hover:bg-sidebar-active hover:text-on-sidebar" href="suppliers.html">
+<span aria-hidden="true" class="material-symbols-outlined text-[18px]">local_shipping</span>
+<span class="font-label text-label-lg" data-design-text-token="label-lg">Suppliers</span>
+</a>
+<a class="flex items-center gap-gutter-md px-gutter-md py-2 rounded text-sidebar-muted hover:bg-sidebar-active hover:text-on-sidebar" href="customer.html">
+<span aria-hidden="true" class="material-symbols-outlined text-[18px]">group</span>
+<span class="font-label text-label-lg" data-design-text-token="label-lg">Customers</span>
+</a>
+</div>
+<div class="flex flex-col gap-gutter-xs">
+<p class="px-gutter-md font-label text-label-sm text-sidebar-muted uppercase tracking-wider" data-design-text-token="label-sm">Finance</p>
+<a class="flex items-center gap-gutter-md px-gutter-md py-2 rounded text-sidebar-muted hover:bg-sidebar-active hover:text-on-sidebar" href="../FINANCE/invoices.html">
+<span aria-hidden="true" class="material-symbols-outlined text-[18px]">description</span>
+<span class="font-label text-label-lg" data-design-text-token="label-lg">Invoices</span>
+</a>
+<a class="flex items-center gap-gutter-md px-gutter-md py-2 rounded text-sidebar-muted hover:bg-sidebar-active hover:text-on-sidebar" href="../FINANCE/payment.html">
+<span aria-hidden="true" class="material-symbols-outlined text-[18px]">payments</span>
+<span class="font-label text-label-lg" data-design-text-token="label-lg">Payments</span>
+</a>
+<a class="flex items-center gap-gutter-md px-gutter-md py-2 rounded text-sidebar-muted hover:bg-sidebar-active hover:text-on-sidebar" href="../FINANCE/reports.html">
+<span aria-hidden="true" class="material-symbols-outlined text-[18px]">bar_chart</span>
+<span class="font-label text-label-lg" data-design-text-token="label-lg">Reports</span>
+</a>
+</div>
+<div class="flex flex-col gap-gutter-xs">
+<p class="px-gutter-md font-label text-label-sm text-sidebar-muted uppercase tracking-wider" data-design-text-token="label-sm">Personal Space</p>
+<a class="flex items-center gap-gutter-md px-gutter-md py-2 rounded text-sidebar-muted hover:bg-sidebar-active hover:text-on-sidebar" href="../ai-assistant.html">
+<span aria-hidden="true" class="material-symbols-outlined text-[18px]">smart_toy</span>
+<span class="font-label text-label-lg" data-design-text-token="label-lg">AI Assistant</span>
+</a>
+<a class="flex items-center gap-gutter-md px-gutter-md py-2 rounded text-sidebar-muted hover:bg-sidebar-active hover:text-on-sidebar" href="../PRESONAL SPACE/mytask.html">
+<span aria-hidden="true" class="material-symbols-outlined text-[18px]">check_box</span>
+<span class="font-label text-label-lg" data-design-text-token="label-lg">My Tasks</span>
+</a>
+</div>
+</nav>
+</div>
+<div class="px-gutter-md py-gutter-lg border-t border-sidebar-active flex flex-col gap-gutter-sm">
+<a class="flex items-center gap-gutter-md px-gutter-md py-2 rounded text-sidebar-muted hover:bg-sidebar-active hover:text-on-sidebar" href="../SETTINGS/settings.html">
+<span aria-hidden="true" class="material-symbols-outlined text-[18px]">settings</span>
+<span class="font-label text-label-lg" data-design-text-token="label-lg">Settings</span>
+</a>
+<div class="flex items-center gap-gutter-md px-gutter-md py-2 rounded bg-sidebar-active/60">
+<div class="w-8 h-8 rounded-full bg-primary text-on-primary flex items-center justify-center font-label text-label-md shrink-0">
+<span data-design-text-token="label-md">TS</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-label text-label-lg text-on-sidebar truncate" data-design-text-token="label-lg">Tarang</span>
+<span class="font-body text-body-sm text-sidebar-muted truncate" data-design-text-token="body-sm">Administrator</span>
+</div>
+</div>
+</div>
+</aside>
+<!-- Main Area -->
+<div class="flex-1 min-w-0 flex flex-col">
+<!-- Top Header -->
+<header class="sticky top-0 z-20 bg-surface-card border-b border-border px-page-margin py-gutter-lg">
+<div class="max-w-[1440px] mx-auto flex flex-wrap items-center justify-between gap-gutter-lg">
+<div class="flex flex-col gap-gutter-xs">
+<nav aria-label="Breadcrumb" class="flex items-center gap-gutter-xs font-label text-label-md text-text-muted">
+<a class="hover:text-on-surface" data-design-text-token="label-md" href="../index.html">Home</a>
+<span aria-hidden="true">/</span>
+<span class="text-on-surface" data-design-text-token="label-md">Warehouses</span>
+</nav>
+<h1 class="font-headline text-headline-lg text-on-surface" data-design-text-token="headline-lg">Warehouses</h1>
+<p class="font-body text-body-md text-text-muted" data-design-text-token="body-md">Monitor warehouse capacity, stock and product distribution.</p>
+</div>
+<div class="flex items-center gap-gutter-sm shrink-0">
+<a class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-2 bg-surface-card text-on-surface-card rounded font-label text-label-lg border border-border hover:bg-surface-subtle whitespace-nowrap" href="warehousestocktran.html">
+<span aria-hidden="true" class="material-symbols-outlined text-[18px]">swap_horiz</span>
+<span data-design-text-token="label-lg">Stock Transfer</span>
+</a>
+<a class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-2 bg-primary text-on-primary rounded font-label text-label-lg border border-primary hover:opacity-95 whitespace-nowrap" href="addwarehouse.html">
+<span aria-hidden="true" class="material-symbols-outlined text-[18px]">add</span>
+<span data-design-text-token="label-lg">Add Warehouse</span>
+</a>
+</div>
+</div>
+</header>
+<!-- Main Content -->
+<main class="flex-1 px-page-margin py-gutter-xl">
+<div class="max-w-[1440px] mx-auto flex flex-col gap-section">
+<!-- 1. Warehouse Statistics (4 Cards) -->
+<section aria-label="Warehouse Statistics" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+<article class="h-full bg-surface-card border border-border rounded-lg p-gutter-xl flex flex-col justify-between gap-gutter-md">
+<header class="flex items-center justify-between gap-gutter-sm">
+<h2 class="font-body text-body-sm text-text-muted" data-design-text-token="body-sm">Total Warehouses</h2>
+<span aria-hidden="true" class="w-8 h-8 rounded bg-surface-subtle text-on-surface-subtle inline-flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[18px]">warehouse</span>
+</span>
+</header>
+<p class="font-kpi text-kpi-value text-on-surface-card tabular-nums" data-design-text-token="kpi-value">5</p>
+</article>
+<article class="h-full bg-surface-card border border-border rounded-lg p-gutter-xl flex flex-col justify-between gap-gutter-md">
+<header class="flex items-center justify-between gap-gutter-sm">
+<h2 class="font-body text-body-sm text-text-muted" data-design-text-token="body-sm">Total Products Stored</h2>
+<span aria-hidden="true" class="w-8 h-8 rounded bg-surface-subtle text-on-surface-subtle inline-flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[18px]">inventory_2</span>
+</span>
+</header>
+<p class="font-kpi text-kpi-value text-on-surface-card tabular-nums" data-design-text-token="kpi-value">1,248</p>
+</article>
+<article class="h-full bg-surface-card border border-border rounded-lg p-gutter-xl flex flex-col justify-between gap-gutter-md">
+<header class="flex items-center justify-between gap-gutter-sm">
+<h2 class="font-body text-body-sm text-text-muted" data-design-text-token="body-sm">Total Stock Units</h2>
+<span aria-hidden="true" class="w-8 h-8 rounded bg-surface-subtle text-on-surface-subtle inline-flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[18px]">layers</span>
+</span>
+</header>
+<p class="font-kpi text-kpi-value text-on-surface-card tabular-nums" data-design-text-token="kpi-value">8,450</p>
+</article>
+<article class="h-full bg-surface-card border border-border rounded-lg p-gutter-xl flex flex-col justify-between gap-gutter-md">
+<header class="flex items-center justify-between gap-gutter-xs">
+<h2 class="font-label text-label-md text-text-muted whitespace-nowrap" data-design-text-token="label-md">Warehouse Capacity Used</h2>
+<span aria-hidden="true" class="w-8 h-8 rounded bg-primary-tint text-on-primary-tint inline-flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[18px]">donut_large</span>
+</span>
+</header>
+<p class="font-kpi text-kpi-value text-primary tabular-nums" data-design-text-token="kpi-value">72%</p>
+</article>
+</section>
+<!-- 2. Search & Location Filter -->
+<section class="flex flex-wrap items-center justify-between gap-gutter-md">
+<div class="flex flex-wrap items-center gap-gutter-sm">
+<label class="relative flex items-center w-64">
+<span aria-hidden="true" class="material-symbols-outlined text-[18px] text-text-secondary absolute left-3 pointer-events-none">search</span>
+<input aria-label="Search warehouse by name or code" class="w-full pl-9 pr-gutter-md py-2 bg-surface-card text-on-surface placeholder:text-text-secondary border border-border rounded font-body text-body-sm focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary" id="wh-search" placeholder="Search warehouse..." type="search"/>
+</label>
+<select aria-label="Filter by location" class="px-gutter-md py-2 bg-surface-card text-on-surface border border-border rounded font-body text-body-sm focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary" id="wh-location">
+<option value="all">All Locations</option>
+<option value="Ahmedabad">Ahmedabad</option>
+<option value="Gandhinagar">Gandhinagar</option>
+<option value="Kalol">Kalol</option>
+<option value="Vadodara">Vadodara</option>
+<option value="Surat">Surat</option>
+</select>
+</div>
+<span class="font-body text-body-sm text-text-muted tabular-nums" data-design-text-token="body-sm" id="wh-count">Showing 5 warehouses</span>
+</section>
+<!-- 3. Warehouse Cards Grid -->
+<section aria-label="Warehouse List" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch" id="wh-grid">
+<!-- Main Warehouse – Ahmedabad -->
+<article class="wh-card h-full bg-surface-card border border-border rounded-lg p-gutter-xl flex flex-col justify-between gap-gutter-lg" data-code="WH-AMD-01" data-location="Ahmedabad" data-name="Main Warehouse">
+<div class="flex flex-col gap-gutter-md">
+<div class="flex items-start justify-between gap-gutter-sm">
+<div class="flex flex-col gap-gutter-xs">
+<h3 class="font-headline text-headline-sm text-on-surface-card" data-design-text-token="headline-sm">Main Warehouse</h3>
+<span class="font-mono text-mono-sm text-text-muted" data-design-text-token="mono-sm">WH-AMD-01 · Ahmedabad</span>
+</div>
+<span class="inline-flex items-center gap-1.5 font-label text-label-md text-primary" data-design-text-token="label-md">
+<span aria-hidden="true" class="w-1.5 h-1.5 rounded-full bg-primary"></span>Active
+                  </span>
+</div>
+<div class="grid grid-cols-3 gap-gutter-sm border-y border-border py-gutter-md">
+<div class="flex flex-col">
+<span class="font-label text-label-md text-text-muted" data-design-text-token="label-md">Manager</span>
+<span class="font-body text-body-sm text-on-surface-card" data-design-text-token="body-sm">Rohan Patel</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label text-label-md text-text-muted" data-design-text-token="label-md">Products</span>
+<span class="font-mono text-mono-sm text-on-surface-card tabular-nums" data-design-text-token="mono-sm">420</span>
+</div>
+<div class="flex flex-col items-end">
+<span class="font-label text-label-md text-text-muted" data-design-text-token="label-md">Stock Units</span>
+<span class="font-mono text-mono-sm text-on-surface-card tabular-nums" data-design-text-token="mono-sm">3,120</span>
+</div>
+</div>
+<div class="flex flex-col gap-gutter-xs">
+<div class="flex items-center justify-between">
+<span class="font-label text-label-md text-text-muted" data-design-text-token="label-md">Capacity utilization</span>
+<span class="font-mono text-mono-sm text-on-surface-card tabular-nums" data-design-text-token="mono-sm">82%</span>
+</div>
+<div class="w-full h-1.5 bg-surface-subtle rounded-full overflow-hidden">
+<div class="h-full bg-primary rounded-full" style="width: 82%;"></div>
+</div>
+</div>
+</div>
+<div class="flex items-center justify-between pt-gutter-sm border-t border-border">
+<a class="font-label text-label-md text-primary hover:underline" data-design-text-token="label-md" href="warehousedetails.html">View details</a>
+<div class="flex items-center gap-gutter-md">
+<a class="font-label text-label-md text-on-surface-card hover:underline" data-design-text-token="label-md" href="addwarehouse.html">Edit warehouse</a>
+<button aria-label="Delete Main Warehouse" class="wh-del-btn text-text-muted hover:text-status-warning" data-wh-name="Main Warehouse (WH-AMD-01)" type="button">
+<span aria-hidden="true" class="material-symbols-outlined text-[18px]">delete</span>
+</button>
+</div>
+</div>
+</article>
+<!-- North Warehouse – Gandhinagar -->
+<article class="wh-card h-full bg-surface-card border border-border rounded-lg p-gutter-xl flex flex-col justify-between gap-gutter-lg" data-code="WH-GND-02" data-location="Gandhinagar" data-name="North Warehouse">
+<div class="flex flex-col gap-gutter-md">
+<div class="flex items-start justify-between gap-gutter-sm">
+<div class="flex flex-col gap-gutter-xs">
+<h3 class="font-headline text-headline-sm text-on-surface-card" data-design-text-token="headline-sm">North Warehouse</h3>
+<span class="font-mono text-mono-sm text-text-muted" data-design-text-token="mono-sm">WH-GND-02 · Gandhinagar</span>
+</div>
+<span class="inline-flex items-center gap-1.5 font-label text-label-md text-primary" data-design-text-token="label-md">
+<span aria-hidden="true" class="w-1.5 h-1.5 rounded-full bg-primary"></span>Active
+                  </span>
+</div>
+<div class="grid grid-cols-3 gap-gutter-sm border-y border-border py-gutter-md">
+<div class="flex flex-col">
+<span class="font-label text-label-md text-text-muted" data-design-text-token="label-md">Manager</span>
+<span class="font-body text-body-sm text-on-surface-card" data-design-text-token="body-sm">Meera Shah</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label text-label-md text-text-muted" data-design-text-token="label-md">Products</span>
+<span class="font-mono text-mono-sm text-on-surface-card tabular-nums" data-design-text-token="mono-sm">265</span>
+</div>
+<div class="flex flex-col items-end">
+<span class="font-label text-label-md text-text-muted" data-design-text-token="label-md">Stock Units</span>
+<span class="font-mono text-mono-sm text-on-surface-card tabular-nums" data-design-text-token="mono-sm">1,840</span>
+</div>
+</div>
+<div class="flex flex-col gap-gutter-xs">
+<div class="flex items-center justify-between">
+<span class="font-label text-label-md text-text-muted" data-design-text-token="label-md">Capacity utilization</span>
+<span class="font-mono text-mono-sm text-on-surface-card tabular-nums" data-design-text-token="mono-sm">74%</span>
+</div>
+<div class="w-full h-1.5 bg-surface-subtle rounded-full overflow-hidden">
+<div class="h-full bg-primary rounded-full" style="width: 74%;"></div>
+</div>
+</div>
+</div>
+<div class="flex items-center justify-between pt-gutter-sm border-t border-border">
+<a class="font-label text-label-md text-primary hover:underline" data-design-text-token="label-md" href="warehousedetails.html">View details</a>
+<div class="flex items-center gap-gutter-md">
+<a class="font-label text-label-md text-on-surface-card hover:underline" data-design-text-token="label-md" href="addwarehouse.html">Edit warehouse</a>
+<button aria-label="Delete North Warehouse" class="wh-del-btn text-text-muted hover:text-status-warning" data-wh-name="North Warehouse (WH-GND-02)" type="button">
+<span aria-hidden="true" class="material-symbols-outlined text-[18px]">delete</span>
+</button>
+</div>
+</div>
+</article>
+<!-- Central Warehouse – Kalol -->
+<article class="wh-card h-full bg-surface-card border border-border rounded-lg p-gutter-xl flex flex-col justify-between gap-gutter-lg" data-code="WH-KLL-03" data-location="Kalol" data-name="Central Warehouse">
+<div class="flex flex-col gap-gutter-md">
+<div class="flex items-start justify-between gap-gutter-sm">
+<div class="flex flex-col gap-gutter-xs">
+<h3 class="font-headline text-headline-sm text-on-surface-card" data-design-text-token="headline-sm">Central Warehouse</h3>
+<span class="font-mono text-mono-sm text-text-muted" data-design-text-token="mono-sm">WH-KLL-03 · Kalol</span>
+</div>
+<span class="inline-flex items-center gap-1.5 font-label text-label-md text-primary" data-design-text-token="label-md">
+<span aria-hidden="true" class="w-1.5 h-1.5 rounded-full bg-primary"></span>Active
+                  </span>
+</div>
+<div class="grid grid-cols-3 gap-gutter-sm border-y border-border py-gutter-md">
+<div class="flex flex-col">
+<span class="font-label text-label-md text-text-muted" data-design-text-token="label-md">Manager</span>
+<span class="font-body text-body-sm text-on-surface-card" data-design-text-token="body-sm">Vikram Desai</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label text-label-md text-text-muted" data-design-text-token="label-md">Products</span>
+<span class="font-mono text-mono-sm text-on-surface-card tabular-nums" data-design-text-token="mono-sm">218</span>
+</div>
+<div class="flex flex-col items-end">
+<span class="font-label text-label-md text-text-muted" data-design-text-token="label-md">Stock Units</span>
+<span class="font-mono text-mono-sm text-on-surface-card tabular-nums" data-design-text-token="mono-sm">1,490</span>
+</div>
+</div>
+<div class="flex flex-col gap-gutter-xs">
+<div class="flex items-center justify-between">
+<span class="font-label text-label-md text-text-muted" data-design-text-token="label-md">Capacity utilization</span>
+<span class="font-mono text-mono-sm text-on-surface-card tabular-nums" data-design-text-token="mono-sm">68%</span>
+</div>
+<div class="w-full h-1.5 bg-surface-subtle rounded-full overflow-hidden">
+<div class="h-full bg-primary rounded-full" style="width: 68%;"></div>
+</div>
+</div>
+</div>
+<div class="flex items-center justify-between pt-gutter-sm border-t border-border">
+<a class="font-label text-label-md text-primary hover:underline" data-design-text-token="label-md" href="warehousedetails.html">View details</a>
+<div class="flex items-center gap-gutter-md">
+<a class="font-label text-label-md text-on-surface-card hover:underline" data-design-text-token="label-md" href="addwarehouse.html">Edit warehouse</a>
+<button aria-label="Delete Central Warehouse" class="wh-del-btn text-text-muted hover:text-status-warning" data-wh-name="Central Warehouse (WH-KLL-03)" type="button">
+<span aria-hidden="true" class="material-symbols-outlined text-[18px]">delete</span>
+</button>
+</div>
+</div>
+</article>
+<!-- East Warehouse – Vadodara -->
+<article class="wh-card h-full bg-surface-card border border-border rounded-lg p-gutter-xl flex flex-col justify-between gap-gutter-lg" data-code="WH-VDD-04" data-location="Vadodara" data-name="East Warehouse">
+<div class="flex flex-col gap-gutter-md">
+<div class="flex items-start justify-between gap-gutter-sm">
+<div class="flex flex-col gap-gutter-xs">
+<h3 class="font-headline text-headline-sm text-on-surface-card" data-design-text-token="headline-sm">East Warehouse</h3>
+<span class="font-mono text-mono-sm text-text-muted" data-design-text-token="mono-sm">WH-VDD-04 · Vadodara</span>
+</div>
+<span class="inline-flex items-center gap-1.5 font-label text-label-md text-primary" data-design-text-token="label-md">
+<span aria-hidden="true" class="w-1.5 h-1.5 rounded-full bg-primary"></span>Active
+                  </span>
+</div>
+<div class="grid grid-cols-3 gap-gutter-sm border-y border-border py-gutter-md">
+<div class="flex flex-col">
+<span class="font-label text-label-md text-text-muted" data-design-text-token="label-md">Manager</span>
+<span class="font-body text-body-sm text-on-surface-card" data-design-text-token="body-sm">Ananya Joshi</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label text-label-md text-text-muted" data-design-text-token="label-md">Products</span>
+<span class="font-mono text-mono-sm text-on-surface-card tabular-nums" data-design-text-token="mono-sm">195</span>
+</div>
+<div class="flex flex-col items-end">
+<span class="font-label text-label-md text-text-muted" data-design-text-token="label-md">Stock Units</span>
+<span class="font-mono text-mono-sm text-on-surface-card tabular-nums" data-design-text-token="mono-sm">1,180</span>
+</div>
+</div>
+<div class="flex flex-col gap-gutter-xs">
+<div class="flex items-center justify-between">
+<span class="font-label text-label-md text-text-muted" data-design-text-token="label-md">Capacity utilization</span>
+<span class="font-mono text-mono-sm text-on-surface-card tabular-nums" data-design-text-token="mono-sm">64%</span>
+</div>
+<div class="w-full h-1.5 bg-surface-subtle rounded-full overflow-hidden">
+<div class="h-full bg-primary rounded-full" style="width: 64%;"></div>
+</div>
+</div>
+</div>
+<div class="flex items-center justify-between pt-gutter-sm border-t border-border">
+<a class="font-label text-label-md text-primary hover:underline" data-design-text-token="label-md" href="warehousedetails.html">View details</a>
+<div class="flex items-center gap-gutter-md">
+<a class="font-label text-label-md text-on-surface-card hover:underline" data-design-text-token="label-md" href="addwarehouse.html">Edit warehouse</a>
+<button aria-label="Delete East Warehouse" class="wh-del-btn text-text-muted hover:text-status-warning" data-wh-name="East Warehouse (WH-VDD-04)" type="button">
+<span aria-hidden="true" class="material-symbols-outlined text-[18px]">delete</span>
+</button>
+</div>
+</div>
+</article>
+<!-- South Warehouse – Surat -->
+<article class="wh-card h-full bg-surface-card border border-border rounded-lg p-gutter-xl flex flex-col justify-between gap-gutter-lg" data-code="WH-SRT-05" data-location="Surat" data-name="South Warehouse">
+<div class="flex flex-col gap-gutter-md">
+<div class="flex items-start justify-between gap-gutter-sm">
+<div class="flex flex-col gap-gutter-xs">
+<h3 class="font-headline text-headline-sm text-on-surface-card" data-design-text-token="headline-sm">South Warehouse</h3>
+<span class="font-mono text-mono-sm text-text-muted" data-design-text-token="mono-sm">WH-SRT-05 · Surat</span>
+</div>
+<span class="inline-flex items-center gap-1.5 font-label text-label-md text-primary" data-design-text-token="label-md">
+<span aria-hidden="true" class="w-1.5 h-1.5 rounded-full bg-primary"></span>Active
+                  </span>
+</div>
+<div class="grid grid-cols-3 gap-gutter-sm border-y border-border py-gutter-md">
+<div class="flex flex-col">
+<span class="font-label text-label-md text-text-muted" data-design-text-token="label-md">Manager</span>
+<span class="font-body text-body-sm text-on-surface-card" data-design-text-token="body-sm">Karan Mehta</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label text-label-md text-text-muted" data-design-text-token="label-md">Products</span>
+<span class="font-mono text-mono-sm text-on-surface-card tabular-nums" data-design-text-token="mono-sm">150</span>
+</div>
+<div class="flex flex-col items-end">
+<span class="font-label text-label-md text-text-muted" data-design-text-token="label-md">Stock Units</span>
+<span class="font-mono text-mono-sm text-on-surface-card tabular-nums" data-design-text-token="mono-sm">820</span>
+</div>
+</div>
+<div class="flex flex-col gap-gutter-xs">
+<div class="flex items-center justify-between">
+<span class="font-label text-label-md text-text-muted" data-design-text-token="label-md">Capacity utilization</span>
+<span class="font-mono text-mono-sm text-on-surface-card tabular-nums" data-design-text-token="mono-sm">58%</span>
+</div>
+<div class="w-full h-1.5 bg-surface-subtle rounded-full overflow-hidden">
+<div class="h-full bg-primary rounded-full" style="width: 58%;"></div>
+</div>
+</div>
+</div>
+<div class="flex items-center justify-between pt-gutter-sm border-t border-border">
+<a class="font-label text-label-md text-primary hover:underline" data-design-text-token="label-md" href="warehousedetails.html">View details</a>
+<div class="flex items-center gap-gutter-md">
+<a class="font-label text-label-md text-on-surface-card hover:underline" data-design-text-token="label-md" href="addwarehouse.html">Edit warehouse</a>
+<button aria-label="Delete South Warehouse" class="wh-del-btn text-text-muted hover:text-status-warning" data-wh-name="South Warehouse (WH-SRT-05)" type="button">
+<span aria-hidden="true" class="material-symbols-outlined text-[18px]">delete</span>
+</button>
+</div>
+</div>
+</article>
+</section>
+<!-- Empty State -->
+<div class="hidden bg-surface-card border border-border rounded-lg py-12 px-gutter-xl flex flex-col items-center justify-center text-center gap-gutter-md" id="wh-empty">
+<span class="w-10 h-10 rounded-lg bg-surface-subtle text-text-muted flex items-center justify-center">
+<span aria-hidden="true" class="material-symbols-outlined text-[20px]">warehouse</span>
+</span>
+<div class="flex flex-col gap-gutter-xs max-w-sm">
+<h3 class="font-headline text-headline-sm text-on-surface-card" data-design-text-token="headline-sm">No warehouses match your filter</h3>
+<p class="font-body text-body-sm text-text-muted" data-design-text-token="body-sm">Adjust your search query or location filter to view warehouses.</p>
+</div>
+<button class="px-gutter-md py-2 bg-surface-card text-on-surface-card border border-border rounded font-label text-label-md hover:bg-surface-subtle" id="wh-reset-btn" type="button">
+<span data-design-text-token="label-md">Reset filters</span>
+</button>
+</div>
+</div>
+</main>
+</div>
+</div>
+<!-- Delete Confirmation Dialog -->
+<div aria-labelledby="wh-del-title" aria-modal="true" class="hidden fixed inset-0 z-50 bg-on-surface/40 flex items-center justify-center p-gutter-lg" id="wh-del-modal" role="dialog">
+<div class="bg-surface-card border border-border rounded-xl max-w-md w-full p-gutter-xl flex flex-col gap-gutter-lg">
+<div class="flex flex-col gap-gutter-xs">
+<h2 class="font-headline text-headline-sm text-on-surface-card" data-design-text-token="headline-sm" id="wh-del-title">Delete warehouse?</h2>
+<p class="font-body text-body-md text-text-muted text-pretty" data-design-text-token="body-md" id="wh-del-desc">Are you sure you want to remove this warehouse? Ensure all active stock has been transferred first.</p>
+</div>
+<div class="flex items-center justify-end gap-gutter-sm">
+<button class="px-gutter-lg py-2 bg-surface-card text-on-surface-card border border-border rounded font-label text-label-lg hover:bg-surface-subtle" id="wh-del-cancel" type="button">
+<span data-design-text-token="label-lg">Cancel</span>
+</button>
+<button class="px-gutter-lg py-2 bg-status-warning text-on-primary rounded font-label text-label-lg hover:opacity-95" id="wh-del-confirm" type="button">
+<span data-design-text-token="label-lg">Delete Warehouse</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Page JavaScript moved to assets/js/workspace/warehouse.js -->
+<script defer="" src="../assets/js/workspace/warehouse.js"></script>
+</body></html>

@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Sales Analytics — StockFlow ERP</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script src="../assets/js/tailwind-config.js"></script>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Red+Hat+Mono:wght@400;500&amp;family=Red+Hat+Text:wght@500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet"/>
+<link href="../assets/css/finance/reportsales.css" rel="stylesheet"/>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+<div class="min-h-[1024px] flex bg-surface" data-stitch-vh="min-h-[1024px]===min-h-screen">
+<aside class="w-[240px] shrink-0 bg-sidebar text-on-sidebar min-h-[1024px] flex flex-col justify-between border-r border-border" data-stitch-vh="min-h-[1024px]===min-h-screen">
+<div class="flex flex-col">
+<div class="px-gutter-lg py-5 flex items-center gap-gutter-md border-b border-sidebar-active">
+<div class="w-8 h-8 rounded bg-primary flex items-center justify-center shrink-0">
+<svg aria-hidden="true" fill="none" height="18" viewbox="0 0 24 24" width="18">
+<path d="M4 7L12 3L20 7V17L12 21L4 17V7Z" stroke="#FFFFFF" stroke-linejoin="round" stroke-width="2"></path>
+<path d="M12 12L20 7M12 12V21M12 12L4 7" stroke="#FFFFFF" stroke-linejoin="round" stroke-width="2"></path>
+</svg>
+</div>
+<div class="flex flex-col">
+<span class="font-headline text-title-md text-on-sidebar leading-none" data-design-text-token="title-md">StockFlow</span>
+<span class="font-label text-label-md text-sidebar-muted" data-design-text-token="label-md">ERP Workspace</span>
+</div>
+</div>
+<nav aria-label="Primary Navigation" class="px-gutter-md py-gutter-lg flex flex-col gap-gutter-xl">
+<div class="flex flex-col gap-gutter-xs">
+<p class="px-gutter-md font-label text-label-sm text-sidebar-muted uppercase tracking-wider" data-design-text-token="label-sm">Workspace</p>
+<a class="flex items-center gap-gutter-md px-gutter-md py-2 rounded text-sidebar-muted hover:bg-sidebar-active hover:text-on-sidebar transition-colors duration-state-change" href="../index.html"><span aria-hidden="true" class="material-symbols-outlined text-[18px]">home</span><span class="font-label text-label-lg" data-design-text-token="label-lg">Home</span></a>
+<a class="flex items-center gap-gutter-md px-gutter-md py-2 rounded text-sidebar-muted hover:bg-sidebar-active hover:text-on-sidebar transition-colors duration-state-change" href="../WORKSPACE/product.html"><span aria-hidden="true" class="material-symbols-outlined text-[18px]">inventory_2</span><span class="font-label text-label-lg" data-design-text-token="label-lg">Products</span></a>
+<a class="flex items-center gap-gutter-md px-gutter-md py-2 rounded text-sidebar-muted hover:bg-sidebar-active hover:text-on-sidebar transition-colors duration-state-change" href="../WORKSPACE/categories.html"><span aria-hidden="true" class="material-symbols-outlined text-[18px]">category</span><span class="font-label text-label-lg" data-design-text-token="label-lg">Categories</span></a>
+<a class="flex items-center gap-gutter-md px-gutter-md py-2 rounded text-sidebar-muted hover:bg-sidebar-active hover:text-on-sidebar transition-colors duration-state-change" href="../WORKSPACE/warehouse.html"><span aria-hidden="true" class="material-symbols-outlined text-[18px]">warehouse</span><span class="font-label text-label-lg" data-design-text-token="label-lg">Warehouses</span></a>
+</div>
+<div class="flex flex-col gap-gutter-xs">
+<p class="px-gutter-md font-label text-label-sm text-sidebar-muted uppercase tracking-wider" data-design-text-token="label-sm">Operations</p>
+<a class="flex items-center gap-gutter-md px-gutter-md py-2 rounded text-sidebar-muted hover:bg-sidebar-active hover:text-on-sidebar transition-colors duration-state-change" href="../OPERATIONS/purchases.html"><span aria-hidden="true" class="material-symbols-outlined text-[18px]">shopping_bag</span><span class="font-label text-label-lg" data-design-text-token="label-lg">Purchases</span></a>
+<a class="flex items-center gap-gutter-md px-gutter-md py-2 rounded text-sidebar-muted hover:bg-sidebar-active hover:text-on-sidebar transition-colors duration-state-change" href="../OPERATIONS/sales.html"><span aria-hidden="true" class="material-symbols-outlined text-[18px]">receipt_long</span><span class="font-label text-label-lg" data-design-text-token="label-lg">Sales Orders</span></a>
+<a class="flex items-center gap-gutter-md px-gutter-md py-2 rounded text-sidebar-muted hover:bg-sidebar-active hover:text-on-sidebar transition-colors duration-state-change" href="../WORKSPACE/suppliers.html"><span aria-hidden="true" class="material-symbols-outlined text-[18px]">local_shipping</span><span class="font-label text-label-lg" data-design-text-token="label-lg">Suppliers</span></a>
+<a class="flex items-center gap-gutter-md px-gutter-md py-2 rounded text-sidebar-muted hover:bg-sidebar-active hover:text-on-sidebar transition-colors duration-state-change" href="../WORKSPACE/customer.html"><span aria-hidden="true" class="material-symbols-outlined text-[18px]">group</span><span class="font-label text-label-lg" data-design-text-token="label-lg">Customers</span></a>
+</div>
+<div class="flex flex-col gap-gutter-xs">
+<p class="px-gutter-md font-label text-label-sm text-sidebar-muted uppercase tracking-wider" data-design-text-token="label-sm">Finance</p>
+<a class="flex items-center gap-gutter-md px-gutter-md py-2 rounded text-sidebar-muted hover:bg-sidebar-active hover:text-on-sidebar transition-colors duration-state-change" href="invoices.html"><span aria-hidden="true" class="material-symbols-outlined text-[18px]">description</span><span class="font-label text-label-lg" data-design-text-token="label-lg">Invoices</span></a>
+<a class="flex items-center gap-gutter-md px-gutter-md py-2 rounded text-sidebar-muted hover:bg-sidebar-active hover:text-on-sidebar transition-colors duration-state-change" href="payment.html"><span aria-hidden="true" class="material-symbols-outlined text-[18px]">payments</span><span class="font-label text-label-lg" data-design-text-token="label-lg">Payments</span></a>
+<a aria-current="page" class="flex items-center gap-gutter-md px-gutter-md py-2 rounded bg-sidebar-active text-on-sidebar border border-primary/40" href="reports.html"><span aria-hidden="true" class="material-symbols-outlined text-[18px] text-primary" style="font-variation-settings: 'FILL' 1;">bar_chart</span><span class="font-label text-label-lg" data-design-text-token="label-lg">Reports</span></a>
+</div>
+<div class="flex flex-col gap-gutter-xs">
+<p class="px-gutter-md font-label text-label-sm text-sidebar-muted uppercase tracking-wider" data-design-text-token="label-sm">Personal Space</p>
+<a class="flex items-center gap-gutter-md px-gutter-md py-2 rounded text-sidebar-muted hover:bg-sidebar-active hover:text-on-sidebar" href="../ai-assistant.html"><span aria-hidden="true" class="material-symbols-outlined text-[18px]">smart_toy</span><span class="font-label text-label-lg" data-design-text-token="label-lg">AI Assistant</span></a>
+<a class="flex items-center gap-gutter-md px-gutter-md py-2 rounded text-sidebar-muted hover:bg-sidebar-active hover:text-on-sidebar" href="../PRESONAL SPACE/mytask.html"><span aria-hidden="true" class="material-symbols-outlined text-[18px]">check_box</span><span class="font-label text-label-lg" data-design-text-token="label-lg">My Tasks</span></a>
+</div>
+</nav>
+</div>
+<div class="px-gutter-md py-gutter-lg border-t border-sidebar-active flex flex-col gap-gutter-sm">
+<a class="flex items-center gap-gutter-md px-gutter-md py-2 rounded text-sidebar-muted hover:bg-sidebar-active hover:text-on-sidebar" href="../SETTINGS/settings.html"><span aria-hidden="true" class="material-symbols-outlined text-[18px]">settings</span><span class="font-label text-label-lg" data-design-text-token="label-lg">Settings</span></a>
+<div class="flex items-center gap-gutter-md px-gutter-md py-2 rounded bg-sidebar-active/60">
+<div class="w-8 h-8 rounded-full bg-primary text-on-primary flex items-center justify-center font-label text-label-md shrink-0"><span data-design-text-token="label-md">TS</span></div>
+<div class="flex flex-col min-w-0">
+<span class="font-label text-label-lg text-on-sidebar truncate" data-design-text-token="label-lg">Tarang</span>
+<span class="font-body text-body-sm text-sidebar-muted truncate" data-design-text-token="body-sm">Administrator</span>
+</div>
+</div>
+</div>
+</aside>
+<div class="flex-1 min-w-0 flex flex-col">
+<header class="sticky top-0 z-20 bg-surface-card border-b border-border px-page-margin py-gutter-lg">
+<div class="max-w-[1440px] mx-auto flex flex-wrap items-center justify-between gap-gutter-lg">
+<div class="flex flex-col gap-gutter-xs">
+<nav aria-label="Breadcrumb" class="flex items-center gap-gutter-xs font-label text-label-md text-text-muted">
+<a class="hover:text-on-surface" data-design-text-token="label-md" href="../index.html">Home</a>
+<span aria-hidden="true">/</span>
+<a class="hover:text-on-surface" data-design-text-token="label-md" href="reports.html">Reports</a>
+<span aria-hidden="true">/</span>
+<span class="text-on-surface" data-design-text-token="label-md">Sales Analytics</span>
+</nav>
+<h1 class="font-headline text-headline-lg text-on-surface" data-design-text-token="headline-lg">Sales Analytics</h1>
+<p class="font-body text-body-md text-text-muted" data-design-text-token="body-md">Sales revenue trends, order status distribution, top products, categories, and customer mix.</p>
+</div>
+<div class="flex items-center gap-gutter-sm shrink-0">
+<select class="px-gutter-md py-2 bg-surface-card border border-border rounded font-label text-label-lg text-on-surface-card focus:border-primary focus:ring-1 focus:ring-primary" id="salesRange">
+<option value="7d">Last 7 Days</option>
+<option selected="" value="30d">Last 30 Days</option>
+<option value="year">This Year</option>
+</select>
+<a class="px-gutter-md py-2 bg-primary text-on-primary border border-primary rounded font-label text-label-lg hover:opacity-95 whitespace-nowrap" href="reportsdetails.html">Export Report</a>
+</div>
+</div>
+</header>
+<main class="flex-1 px-page-margin py-gutter-xl">
+<div class="max-w-[1440px] mx-auto flex flex-col gap-gutter-xl">
+<!-- KPI Row -->
+<section class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-md items-stretch">
+<article class="h-full bg-surface-card border border-border rounded-lg p-gutter-lg flex flex-col gap-gutter-xs">
+<span class="font-body text-body-sm text-text-muted" data-design-text-token="body-sm">Total Sales Revenue</span>
+<span class="font-kpi text-kpi-value text-primary tabular-nums" data-design-text-token="kpi-value" id="sRev">₹14,44,500</span>
+<span class="font-label text-label-md text-primary" data-design-text-token="label-md" id="sComp">+12.4% vs prior period</span>
+</article>
+<article class="h-full bg-surface-card border border-border rounded-lg p-gutter-lg flex flex-col gap-gutter-xs">
+<span class="font-body text-body-sm text-text-muted" data-design-text-token="body-sm">Total Sales Orders</span>
+<span class="font-kpi text-kpi-value text-on-surface-card tabular-nums" data-design-text-token="kpi-value" id="sOrders">148</span>
+<span class="font-label text-label-md text-text-muted" data-design-text-token="label-md">119 delivered · 29 active</span>
+</article>
+<article class="h-full bg-surface-card border border-border rounded-lg p-gutter-lg flex flex-col gap-gutter-xs">
+<span class="font-body text-body-sm text-text-muted" data-design-text-token="body-sm">Average Order Value</span>
+<span class="font-kpi text-kpi-value text-on-surface-card tabular-nums" data-design-text-token="kpi-value" id="sAov">₹9,760</span>
+<span class="font-label text-label-md text-text-muted" data-design-text-token="label-md">+3.2% vs prior period</span>
+</article>
+<article class="h-full bg-surface-card border border-border rounded-lg p-gutter-lg flex flex-col gap-gutter-xs">
+<span class="font-body text-body-sm text-text-muted" data-design-text-token="body-sm">Top Category Share</span>
+<span class="font-kpi text-kpi-value text-on-surface-card tabular-nums" data-design-text-token="kpi-value">48.2%</span>
+<span class="font-label text-label-md text-text-muted" data-design-text-token="label-md">Electronics &amp; Peripherals</span>
+</article>
+</section>
+<!-- Line Chart + Status Bar Chart -->
+<section class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-stretch">
+<article class="lg:col-span-8 bg-surface-card border border-border rounded-lg p-gutter-xl flex flex-col gap-gutter-md">
+<div class="flex items-center justify-between">
+<h2 class="font-headline text-headline-sm text-on-surface-card" data-design-text-token="headline-sm">Sales Revenue Over Time</h2>
+<span class="font-label text-label-md text-primary" data-design-text-token="label-md">INR (₹)</span>
+</div>
+<svg aria-label="Sales revenue over time line chart" class="w-full h-auto" role="img" viewbox="0 0 640 200">
+<line stroke="#E7EAE7" stroke-width="1" x1="50" x2="620" y1="20" y2="20"></line>
+<line stroke="#E7EAE7" stroke-width="1" x1="50" x2="620" y1="70" y2="70"></line>
+<line stroke="#E7EAE7" stroke-width="1" x1="50" x2="620" y1="120" y2="120"></line>
+<line stroke="#E7EAE7" stroke-width="1" x1="50" x2="620" y1="170" y2="170"></line>
+<text fill="#777F79" font-family="Red Hat Mono" font-size="11" text-anchor="end" x="42" y="24">₹4.5L</text>
+<text fill="#777F79" font-family="Red Hat Mono" font-size="11" text-anchor="end" x="42" y="74">₹3.0L</text>
+<text fill="#777F79" font-family="Red Hat Mono" font-size="11" text-anchor="end" x="42" y="124">₹1.5L</text>
+<text fill="#777F79" font-family="Red Hat Mono" font-size="11" text-anchor="end" x="42" y="174">₹0</text>
+<polyline fill="none" points="80,82 205,64 330,72 455,44 590,32" stroke="#26734D" stroke-width="2.5"></polyline>
+<circle cx="80" cy="82" fill="#26734D" r="4"></circle><circle cx="205" cy="64" fill="#26734D" r="4"></circle><circle cx="330" cy="72" fill="#26734D" r="4"></circle><circle cx="455" cy="44" fill="#26734D" r="4"></circle><circle cx="590" cy="32" fill="#26734D" r="4"></circle>
+<text fill="#777F79" font-family="Instrument Sans" font-size="11" text-anchor="middle" x="80" y="190">Nov 02</text>
+<text fill="#777F79" font-family="Instrument Sans" font-size="11" text-anchor="middle" x="205" y="190">Nov 09</text>
+<text fill="#777F79" font-family="Instrument Sans" font-size="11" text-anchor="middle" x="330" y="190">Nov 16</text>
+<text fill="#777F79" font-family="Instrument Sans" font-size="11" text-anchor="middle" x="455" y="190">Nov 23</text>
+<text fill="#777F79" font-family="Instrument Sans" font-size="11" text-anchor="middle" x="590" y="190">Dec 01</text>
+</svg>
+</article>
+<article class="lg:col-span-4 bg-surface-card border border-border rounded-lg p-gutter-xl flex flex-col gap-gutter-md">
+<h2 class="font-headline text-headline-sm text-on-surface-card" data-design-text-token="headline-sm">Sales Orders by Status</h2>
+<div class="flex flex-col gap-gutter-md">
+<div class="flex flex-col gap-gutter-xs">
+<div class="flex justify-between font-label text-label-md"><span data-design-text-token="label-md">Delivered</span><span class="font-mono text-mono-sm tabular-nums" data-design-text-token="mono-sm">119 (80.4%)</span></div>
+<div class="w-full h-2.5 bg-surface-subtle rounded overflow-hidden"><div class="h-full bg-primary w-[80%]"></div></div>
+</div>
+<div class="flex flex-col gap-gutter-xs">
+<div class="flex justify-between font-label text-label-md"><span data-design-text-token="label-md">Processing</span><span class="font-mono text-mono-sm tabular-nums" data-design-text-token="mono-sm">18 (12.2%)</span></div>
+<div class="w-full h-2.5 bg-surface-subtle rounded overflow-hidden"><div class="h-full bg-text-secondary w-[12%]"></div></div>
+</div>
+<div class="flex flex-col gap-gutter-xs">
+<div class="flex justify-between font-label text-label-md"><span data-design-text-token="label-md">Pending</span><span class="font-mono text-mono-sm tabular-nums" data-design-text-token="mono-sm">8 (5.4%)</span></div>
+<div class="w-full h-2.5 bg-surface-subtle rounded overflow-hidden"><div class="h-full bg-sidebar-muted w-[6%]"></div></div>
+</div>
+<div class="flex flex-col gap-gutter-xs">
+<div class="flex justify-between font-label text-label-md"><span data-design-text-token="label-md">Cancelled</span><span class="font-mono text-mono-sm tabular-nums" data-design-text-token="mono-sm">3 (2.0%)</span></div>
+<div class="w-full h-2.5 bg-surface-subtle rounded overflow-hidden"><div class="h-full bg-status-warning w-[2%]"></div></div>
+</div>
+</div>
+</article>
+</section>
+<!-- Top Products + Sales by Category & Customer -->
+<section class="grid grid-cols-1 lg:grid-cols-2 gap-gutter-lg">
+<article class="bg-surface-card border border-border rounded-lg overflow-hidden">
+<div class="px-gutter-xl py-gutter-lg border-b border-border"><h2 class="font-headline text-headline-sm text-on-surface-card" data-design-text-token="headline-sm">Top-Selling Products</h2></div>
+<div class="w-full overflow-x-auto">
+<table class="w-full text-left border-collapse">
+<thead><tr class="border-b border-border bg-surface-subtle/50"><th class="py-gutter-sm px-gutter-xl font-label text-label-md text-text-muted" data-design-text-token="label-md">Product</th><th class="py-gutter-sm px-gutter-lg font-label text-label-md text-text-muted text-right" data-design-text-token="label-md">Units</th><th class="py-gutter-sm px-gutter-xl font-label text-label-md text-text-muted text-right" data-design-text-token="label-md">Revenue</th></tr></thead>
+<tbody class="divide-y divide-border">
+<tr><td class="py-gutter-md px-gutter-xl font-label text-label-lg" data-design-text-token="label-lg">27" 4K Monitor</td><td class="py-gutter-md px-gutter-lg text-right font-mono text-mono-sm tabular-nums" data-design-text-token="mono-sm">24</td><td class="py-gutter-md px-gutter-xl text-right font-mono text-mono-sm text-primary tabular-nums" data-design-text-token="mono-sm">₹5,76,000</td></tr>
+<tr><td class="py-gutter-md px-gutter-xl font-label text-label-lg" data-design-text-token="label-lg">Mechanical Keyboard</td><td class="py-gutter-md px-gutter-lg text-right font-mono text-mono-sm tabular-nums" data-design-text-token="mono-sm">96</td><td class="py-gutter-md px-gutter-xl text-right font-mono text-mono-sm text-primary tabular-nums" data-design-text-token="mono-sm">₹3,26,400</td></tr>
+<tr><td class="py-gutter-md px-gutter-xl font-label text-label-lg" data-design-text-token="label-lg">Wireless Mouse</td><td class="py-gutter-md px-gutter-lg text-right font-mono text-mono-sm tabular-nums" data-design-text-token="mono-sm">184</td><td class="py-gutter-md px-gutter-xl text-right font-mono text-mono-sm text-primary tabular-nums" data-design-text-token="mono-sm">₹2,20,800</td></tr>
+<tr><td class="py-gutter-md px-gutter-xl font-label text-label-lg" data-design-text-token="label-lg">USB Hub</td><td class="py-gutter-md px-gutter-lg text-right font-mono text-mono-sm tabular-nums" data-design-text-token="mono-sm">140</td><td class="py-gutter-md px-gutter-xl text-right font-mono text-mono-sm text-primary tabular-nums" data-design-text-token="mono-sm">₹1,96,000</td></tr>
+</tbody>
+</table>
+</div>
+</article>
+<article class="bg-surface-card border border-border rounded-lg overflow-hidden">
+<div class="px-gutter-xl py-gutter-lg border-b border-border"><h2 class="font-headline text-headline-sm text-on-surface-card" data-design-text-token="headline-sm">Sales by Customer &amp; Category</h2></div>
+<div class="w-full overflow-x-auto">
+<table class="w-full text-left border-collapse">
+<thead><tr class="border-b border-border bg-surface-subtle/50"><th class="py-gutter-sm px-gutter-xl font-label text-label-md text-text-muted" data-design-text-token="label-md">Customer</th><th class="py-gutter-sm px-gutter-lg font-label text-label-md text-text-muted" data-design-text-token="label-md">Primary Category</th><th class="py-gutter-sm px-gutter-xl font-label text-label-md text-text-muted text-right" data-design-text-token="label-md">Revenue</th></tr></thead>
+<tbody class="divide-y divide-border">
+<tr><td class="py-gutter-md px-gutter-xl font-label text-label-lg" data-design-text-token="label-lg">Modern Office Store</td><td class="py-gutter-md px-gutter-lg font-body text-body-sm text-text-muted" data-design-text-token="body-sm">Displays</td><td class="py-gutter-md px-gutter-xl text-right font-mono text-mono-sm tabular-nums" data-design-text-token="mono-sm">₹4,12,500</td></tr>
+<tr><td class="py-gutter-md px-gutter-xl font-label text-label-lg" data-design-text-token="label-lg">Rahul Electronics</td><td class="py-gutter-md px-gutter-lg font-body text-body-sm text-text-muted" data-design-text-token="body-sm">Peripherals</td><td class="py-gutter-md px-gutter-xl text-right font-mono text-mono-sm tabular-nums" data-design-text-token="mono-sm">₹3,48,000</td></tr>
+<tr><td class="py-gutter-md px-gutter-xl font-label text-label-lg" data-design-text-token="label-lg">Digital Solutions</td><td class="py-gutter-md px-gutter-lg font-body text-body-sm text-text-muted" data-design-text-token="body-sm">Accessories</td><td class="py-gutter-md px-gutter-xl text-right font-mono text-mono-sm tabular-nums" data-design-text-token="mono-sm">₹2,84,000</td></tr>
+<tr><td class="py-gutter-md px-gutter-xl font-label text-label-lg" data-design-text-token="label-lg">Metro Peripherals</td><td class="py-gutter-md px-gutter-lg font-body text-body-sm text-text-muted" data-design-text-token="body-sm">Audio &amp; Hubs</td><td class="py-gutter-md px-gutter-xl text-right font-mono text-mono-sm tabular-nums" data-design-text-token="mono-sm">₹2,19,500</td></tr>
+</tbody>
+</table>
+</div>
+</article>
+</section>
+</div>
+</main>
+</div>
+</div>
+<!-- Page JavaScript moved to assets/js/finance/reportsales.js -->
+<script defer="" src="../assets/js/finance/reportsales.js"></script>
+</body></html>

@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Sales Orders — StockFlow ERP</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script src="../assets/js/tailwind-config.js"></script>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Red+Hat+Mono:wght@400;500&amp;family=Red+Hat+Text:wght@500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet"/>
+<link href="../assets/css/operations/sales.css" rel="stylesheet"/>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+<div class="min-h-[1024px] flex bg-surface" data-stitch-vh="min-h-[1024px]===min-h-screen">
+<!-- Left Sidebar Navigation (240px) -->
+<aside class="w-[240px] shrink-0 bg-sidebar text-on-sidebar min-h-[1024px] flex flex-col justify-between border-r border-border" data-stitch-vh="min-h-[1024px]===min-h-screen">
+<div class="flex flex-col">
+<div class="px-gutter-lg py-5 flex items-center gap-gutter-md border-b border-sidebar-active">
+<div class="w-8 h-8 rounded bg-primary flex items-center justify-center shrink-0">
+<svg aria-hidden="true" fill="none" height="18" viewbox="0 0 24 24" width="18">
+<path d="M4 7L12 3L20 7V17L12 21L4 17V7Z" stroke="#FFFFFF" stroke-linejoin="round" stroke-width="2"></path>
+<path d="M12 12L20 7M12 12V21M12 12L4 7" stroke="#FFFFFF" stroke-linejoin="round" stroke-width="2"></path>
+</svg>
+</div>
+<div class="flex flex-col">
+<span class="font-headline text-title-md text-on-sidebar leading-none" data-design-text-token="title-md">StockFlow</span>
+<span class="font-label text-label-md text-sidebar-muted" data-design-text-token="label-md">ERP Workspace</span>
+</div>
+</div>
+<nav aria-label="Primary Navigation" class="px-gutter-md py-gutter-lg flex flex-col gap-gutter-xl">
+<div class="flex flex-col gap-gutter-xs">
+<p class="px-gutter-md font-label text-label-sm text-sidebar-muted uppercase tracking-wider" data-design-text-token="label-sm">Workspace</p>
+<a class="flex items-center gap-gutter-md px-gutter-md py-2 rounded text-sidebar-muted hover:bg-sidebar-active hover:text-on-sidebar transition-colors duration-state-change" href="../index.html">
+<span aria-hidden="true" class="material-symbols-outlined text-[18px]">home</span>
+<span class="font-label text-label-lg" data-design-text-token="label-lg">Home</span>
+</a>
+<a class="flex items-center gap-gutter-md px-gutter-md py-2 rounded text-sidebar-muted hover:bg-sidebar-active hover:text-on-sidebar transition-colors duration-state-change" href="../WORKSPACE/product.html">
+<span aria-hidden="true" class="material-symbols-outlined text-[18px]">inventory_2</span>
+<span class="font-label text-label-lg" data-design-text-token="label-lg">Products</span>
+</a>
+<a class="flex items-center gap-gutter-md px-gutter-md py-2 rounded text-sidebar-muted hover:bg-sidebar-active hover:text-on-sidebar transition-colors duration-state-change" href="../WORKSPACE/categories.html">
+<span aria-hidden="true" class="material-symbols-outlined text-[18px]">category</span>
+<span class="font-label text-label-lg" data-design-text-token="label-lg">Categories</span>
+</a>
+<a class="flex items-center gap-gutter-md px-gutter-md py-2 rounded text-sidebar-muted hover:bg-sidebar-active hover:text-on-sidebar transition-colors duration-state-change" href="../WORKSPACE/warehouse.html">
+<span aria-hidden="true" class="material-symbols-outlined text-[18px]">warehouse</span>
+<span class="font-label text-label-lg" data-design-text-token="label-lg">Warehouses</span>
+</a>
+</div>
+<div class="flex flex-col gap-gutter-xs">
+<p class="px-gutter-md font-label text-label-sm text-sidebar-muted uppercase tracking-wider" data-design-text-token="label-sm">Operations</p>
+<a class="flex items-center gap-gutter-md px-gutter-md py-2 rounded text-sidebar-muted hover:bg-sidebar-active hover:text-on-sidebar transition-colors duration-state-change" href="purchases.html">
+<span aria-hidden="true" class="material-symbols-outlined text-[18px]">shopping_bag</span>
+<span class="font-label text-label-lg" data-design-text-token="label-lg">Purchases</span>
+</a>
+<a aria-current="page" class="flex items-center gap-gutter-md px-gutter-md py-2 rounded bg-sidebar-active text-on-sidebar border border-primary/40" href="sales.html">
+<span aria-hidden="true" class="material-symbols-outlined text-[18px] text-primary" style="font-variation-settings: 'FILL' 1;">receipt_long</span>
+<span class="font-label text-label-lg" data-design-text-token="label-lg">Sales Orders</span>
+</a>
+<a class="flex items-center gap-gutter-md px-gutter-md py-2 rounded text-sidebar-muted hover:bg-sidebar-active hover:text-on-sidebar" href="../WORKSPACE/suppliers.html">
+<span aria-hidden="true" class="material-symbols-outlined text-[18px]">local_shipping</span>
+<span class="font-label text-label-lg" data-design-text-token="label-lg">Suppliers</span>
+</a>
+<a class="flex items-center gap-gutter-md px-gutter-md py-2 rounded text-sidebar-muted hover:bg-sidebar-active hover:text-on-sidebar" href="../WORKSPACE/customer.html">
+<span aria-hidden="true" class="material-symbols-outlined text-[18px]">group</span>
+<span class="font-label text-label-lg" data-design-text-token="label-lg">Customers</span>
+</a>
+</div>
+<div class="flex flex-col gap-gutter-xs">
+<p class="px-gutter-md font-label text-label-sm text-sidebar-muted uppercase tracking-wider" data-design-text-token="label-sm">Finance</p>
+<a class="flex items-center gap-gutter-md px-gutter-md py-2 rounded text-sidebar-muted hover:bg-sidebar-active hover:text-on-sidebar" href="../FINANCE/invoices.html">
+<span aria-hidden="true" class="material-symbols-outlined text-[18px]">description</span>
+<span class="font-label text-label-lg" data-design-text-token="label-lg">Invoices</span>
+</a>
+<a class="flex items-center gap-gutter-md px-gutter-md py-2 rounded text-sidebar-muted hover:bg-sidebar-active hover:text-on-sidebar" href="../FINANCE/payment.html">
+<span aria-hidden="true" class="material-symbols-outlined text-[18px]">payments</span>
+<span class="font-label text-label-lg" data-design-text-token="label-lg">Payments</span>
+</a>
+<a class="flex items-center gap-gutter-md px-gutter-md py-2 rounded text-sidebar-muted hover:bg-sidebar-active hover:text-on-sidebar" href="../FINANCE/reports.html">
+<span aria-hidden="true" class="material-symbols-outlined text-[18px]">bar_chart</span>
+<span class="font-label text-label-lg" data-design-text-token="label-lg">Reports</span>
+</a>
+</div>
+<div class="flex flex-col gap-gutter-xs">
+<p class="px-gutter-md font-label text-label-sm text-sidebar-muted uppercase tracking-wider" data-design-text-token="label-sm">Personal Space</p>
+<a class="flex items-center gap-gutter-md px-gutter-md py-2 rounded text-sidebar-muted hover:bg-sidebar-active hover:text-on-sidebar" href="../ai-assistant.html">
+<span aria-hidden="true" class="material-symbols-outlined text-[18px]">smart_toy</span>
+<span class="font-label text-label-lg" data-design-text-token="label-lg">AI Assistant</span>
+</a>
+<a class="flex items-center gap-gutter-md px-gutter-md py-2 rounded text-sidebar-muted hover:bg-sidebar-active hover:text-on-sidebar" href="../PRESONAL SPACE/mytask.html">
+<span aria-hidden="true" class="material-symbols-outlined text-[18px]">check_box</span>
+<span class="font-label text-label-lg" data-design-text-token="label-lg">My Tasks</span>
+</a>
+</div>
+</nav>
+</div>
+<div class="px-gutter-md py-gutter-lg border-t border-sidebar-active flex flex-col gap-gutter-sm">
+<a class="flex items-center gap-gutter-md px-gutter-md py-2 rounded text-sidebar-muted hover:bg-sidebar-active hover:text-on-sidebar" href="../SETTINGS/settings.html">
+<span aria-hidden="true" class="material-symbols-outlined text-[18px]">settings</span>
+<span class="font-label text-label-lg" data-design-text-token="label-lg">Settings</span>
+</a>
+<div class="flex items-center gap-gutter-md px-gutter-md py-2 rounded bg-sidebar-active/60">
+<div class="w-8 h-8 rounded-full bg-primary text-on-primary flex items-center justify-center font-label text-label-md shrink-0">
+<span data-design-text-token="label-md">TS</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-label text-label-lg text-on-sidebar truncate" data-design-text-token="label-lg">Tarang</span>
+<span class="font-body text-body-sm text-sidebar-muted truncate" data-design-text-token="body-sm">Administrator</span>
+</div>
+</div>
+</div>
+</aside>
+<!-- Main Area -->
+<div class="flex-1 min-w-0 flex flex-col">
+<!-- Top Header -->
+<header class="sticky top-0 z-20 bg-surface-card border-b border-border px-page-margin py-gutter-lg">
+<div class="max-w-[1440px] mx-auto flex flex-wrap items-center justify-between gap-gutter-lg">
+<div class="flex flex-col gap-gutter-xs">
+<nav aria-label="Breadcrumb" class="flex items-center gap-gutter-xs font-label text-label-md text-text-muted">
+<a class="hover:text-on-surface" data-design-text-token="label-md" href="../index.html">Home</a>
+<span aria-hidden="true">/</span>
+<span class="text-on-surface" data-design-text-token="label-md">Sales Orders</span>
+</nav>
+<h1 class="font-headline text-headline-lg text-on-surface" data-design-text-token="headline-lg">Sales Orders</h1>
+<p class="font-body text-body-md text-text-muted" data-design-text-token="body-md">Manage customer orders and product deliveries.</p>
+</div>
+<div class="flex items-center gap-gutter-sm shrink-0">
+<a class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-2 bg-primary text-on-primary rounded font-label text-label-lg border border-primary hover:opacity-95 whitespace-nowrap" href="salesordercreat.html">
+<span aria-hidden="true" class="material-symbols-outlined text-[18px]">add</span>
+<span data-design-text-token="label-lg">Create Sales Order</span>
+</a>
+</div>
+</div>
+</header>
+<!-- Main Content -->
+<main class="flex-1 px-page-margin py-gutter-xl">
+<div class="max-w-[1440px] mx-auto flex flex-col gap-section">
+<!-- 1. Sales Statistics (4 KPI Cards) -->
+<section aria-label="Sales Statistics" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+<article class="h-full bg-surface-card border border-border rounded-lg p-gutter-xl flex flex-col justify-between gap-gutter-md">
+<header class="flex items-center justify-between gap-gutter-sm">
+<h2 class="font-body text-body-sm text-text-muted whitespace-nowrap" data-design-text-token="body-sm">Total Sales Orders</h2>
+<span aria-hidden="true" class="w-8 h-8 rounded bg-surface-subtle text-on-surface-subtle inline-flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[18px]">receipt_long</span>
+</span>
+</header>
+<p class="font-kpi text-kpi-value text-on-surface-card tabular-nums" data-design-text-token="kpi-value">248</p>
+</article>
+<article class="h-full bg-surface-card border border-border rounded-lg p-gutter-xl flex flex-col justify-between gap-gutter-md">
+<header class="flex items-center justify-between gap-gutter-sm">
+<h2 class="font-body text-body-sm text-text-muted whitespace-nowrap" data-design-text-token="body-sm">Pending Orders</h2>
+<span aria-hidden="true" class="w-8 h-8 rounded bg-surface-subtle text-on-surface-subtle inline-flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[18px]">pending_actions</span>
+</span>
+</header>
+<p class="font-kpi text-kpi-value text-on-surface-card tabular-nums" data-design-text-token="kpi-value">16</p>
+</article>
+<article class="h-full bg-surface-card border border-border rounded-lg p-gutter-xl flex flex-col justify-between gap-gutter-md">
+<header class="flex items-center justify-between gap-gutter-sm">
+<h2 class="font-body text-body-sm text-text-muted whitespace-nowrap" data-design-text-token="body-sm">Delivered Orders</h2>
+<span aria-hidden="true" class="w-8 h-8 rounded bg-primary-tint text-on-primary-tint inline-flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[18px]">local_shipping</span>
+</span>
+</header>
+<p class="font-kpi text-kpi-value text-primary tabular-nums" data-design-text-token="kpi-value">210</p>
+</article>
+<article class="h-full bg-surface-card border border-border rounded-lg p-gutter-xl flex flex-col justify-between gap-gutter-md">
+<header class="flex items-center justify-between gap-gutter-sm">
+<h2 class="font-body text-body-sm text-text-muted whitespace-nowrap" data-design-text-token="body-sm">Total Sales Revenue</h2>
+<span aria-hidden="true" class="w-8 h-8 rounded bg-surface-subtle text-on-surface-subtle inline-flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[18px]">payments</span>
+</span>
+</header>
+<p class="font-kpi text-kpi-value text-on-surface-card tabular-nums" data-design-text-token="kpi-value">₹12,45,000</p>
+</article>
+</section>
+<!-- 2. Search & Filters -->
+<section class="flex flex-wrap items-center justify-between gap-gutter-md">
+<div class="flex flex-wrap items-center gap-gutter-sm">
+<label class="relative flex items-center w-72">
+<span aria-hidden="true" class="material-symbols-outlined text-[18px] text-text-secondary absolute left-3 pointer-events-none">search</span>
+<input aria-label="Search sales orders" class="w-full pl-9 pr-gutter-md py-2 bg-surface-card text-on-surface-card placeholder:text-text-secondary border border-border rounded font-body text-body-sm focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary" id="soSearch" placeholder="Search SO ID or customer..." type="search"/>
+</label>
+<select aria-label="Filter by customer" class="px-gutter-md py-2 bg-surface-card text-on-surface-card border border-border rounded font-body text-body-sm focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary" id="customerFilter">
+<option value="all">All Customers</option>
+<option value="Rahul Electronics">Rahul Electronics</option>
+<option value="Modern Office Store">Modern Office Store</option>
+<option value="Digital Solutions">Digital Solutions</option>
+<option value="Metro Peripherals">Metro Peripherals</option>
+</select>
+<select aria-label="Filter by order status" class="px-gutter-md py-2 bg-surface-card text-on-surface-card border border-border rounded font-body text-body-sm focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary" id="statusFilter">
+<option value="all">All Statuses</option>
+<option value="Draft">Draft</option>
+<option value="Confirmed">Confirmed</option>
+<option value="Processing">Processing</option>
+<option value="Ready for Delivery">Ready for Delivery</option>
+<option value="Delivered">Delivered</option>
+<option value="Cancelled">Cancelled</option>
+</select>
+<input aria-label="Filter by order date" class="px-gutter-md py-2 bg-surface-card text-on-surface-card border border-border rounded font-mono text-mono-sm focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary" id="dateFilter" type="date"/>
+</div>
+<button class="px-gutter-md py-2 bg-surface-card text-on-surface-card border border-border rounded font-label text-label-md hover:bg-surface-subtle whitespace-nowrap" id="clearFiltersBtn" type="button">Reset Filters</button>
+</section>
+<!-- 3. Sales Orders Table -->
+<section aria-label="Sales Orders Table" class="bg-surface-card border border-border rounded-lg overflow-hidden">
+<div class="w-full overflow-x-auto">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="border-b border-border bg-surface-subtle/60">
+<th class="py-gutter-md px-gutter-lg font-label text-label-md text-text-muted whitespace-nowrap" data-design-text-token="label-md">Sales Order ID</th>
+<th class="py-gutter-md px-gutter-lg font-label text-label-md text-text-muted whitespace-nowrap" data-design-text-token="label-md">Customer Name</th>
+<th class="py-gutter-md px-gutter-lg font-label text-label-md text-text-muted whitespace-nowrap" data-design-text-token="label-md">Order Date</th>
+<th class="py-gutter-md px-gutter-lg font-label text-label-md text-text-muted whitespace-nowrap" data-design-text-token="label-md">Delivery Date</th>
+<th class="py-gutter-md px-gutter-lg font-label text-label-md text-text-muted text-right whitespace-nowrap" data-design-text-token="label-md">Total Amount</th>
+<th class="py-gutter-md px-gutter-lg font-label text-label-md text-text-muted whitespace-nowrap" data-design-text-token="label-md">Payment Status</th>
+<th class="py-gutter-md px-gutter-lg font-label text-label-md text-text-muted whitespace-nowrap" data-design-text-token="label-md">Order Status</th>
+<th class="py-gutter-md px-gutter-lg font-label text-label-md text-text-muted text-right whitespace-nowrap" data-design-text-token="label-md">Actions</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-border" id="soTableBody">
+</tbody>
+</table>
+</div>
+<div class="hidden p-gutter-xl flex flex-col items-center text-center gap-gutter-sm" id="emptyState">
+<span aria-hidden="true" class="w-10 h-10 rounded-full bg-surface-subtle text-text-muted flex items-center justify-center">
+<span class="material-symbols-outlined text-[20px]">receipt_long</span>
+</span>
+<h2 class="font-headline text-headline-sm text-on-surface-card" data-design-text-token="headline-sm">No sales orders found</h2>
+<p class="font-body text-body-sm text-text-muted" data-design-text-token="body-sm">Adjust your customer, date, or status filters to view orders.</p>
+</div>
+</section>
+</div>
+</main>
+</div>
+</div>
+<!-- Cancel SO Confirmation Modal -->
+<div aria-labelledby="cancelModalTitle" aria-modal="true" class="hidden fixed inset-0 z-50 bg-on-surface/40 flex items-center justify-center p-gutter-lg" id="cancelModal" role="dialog">
+<div class="bg-surface-card border border-border rounded-lg max-w-md w-full p-gutter-xl flex flex-col gap-gutter-md">
+<div class="flex flex-col gap-gutter-xs">
+<h2 class="font-headline text-headline-sm text-on-surface-card" data-design-text-token="headline-sm" id="cancelModalTitle">Cancel Sales Order</h2>
+<p class="font-body text-body-sm text-text-muted" data-design-text-token="body-sm" id="cancelModalBody">Cancelling this order will release all reserved stock back to available inventory.</p>
+</div>
+<div class="flex items-center justify-end gap-gutter-sm">
+<button class="px-gutter-md py-2 bg-surface-card text-on-surface-card border border-border rounded font-label text-label-md whitespace-nowrap" id="dismissCancelBtn" type="button">Keep Order</button>
+<button class="px-gutter-md py-2 bg-status-warning text-on-primary rounded font-label text-label-md whitespace-nowrap" id="confirmCancelBtn" type="button">Cancel Order</button>
+</div>
+</div>
+</div>
+<!-- Page JavaScript moved to assets/js/operations/sales.js -->
+<script defer="" src="../assets/js/operations/sales.js"></script>
+</body></html>

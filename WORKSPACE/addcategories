@@ -1,0 +1,316 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Add / Edit Category — StockFlow ERP</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#26734D',
+        'on-primary': '#FFFFFF',
+        'primary-tint': '#E9F3E9',
+        'on-primary-tint': '#003921',
+        'surface': '#F5F6F4',
+        'on-surface': '#202522',
+        'surface-card': '#FFFFFF',
+        'on-surface-card': '#202522',
+        'surface-subtle': '#EEF2EC',
+        'on-surface-subtle': '#444844',
+        'text-secondary': '#777F79',
+        'text-muted': '#5B5F5B',
+        'border': '#E7EAE7',
+        'sidebar': '#202824',
+        'on-sidebar': '#FAFDF7',
+        'sidebar-muted': '#A8ACA7',
+        'sidebar-active': '#2B3B33',
+        'status-warning': '#591A23',
+        'status-warning-tint': '#FFECED',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '10px',
+        'lg': '12px',
+        'xl': '14px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '28px',
+        'page-margin': '24px',
+        'page-margin-mobile': '16px',
+      },
+      fontFamily: {
+        'headline': ['"Red Hat Text"', 'sans-serif'],
+        'kpi': ['"Red Hat Text"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'headline-lg-mobile': ['22px', { lineHeight: '28px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-sm': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'kpi-value': ['28px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'kpi-value-mobile': ['22px', { lineHeight: '28px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'title-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'mono-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Red+Hat+Mono:wght@400;500&amp;family=Red+Hat+Text:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-[1024px] flex bg-surface" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Left Sidebar Navigation (240px) -->
+    <aside class="w-[240px] shrink-0 bg-sidebar text-on-sidebar min-h-[1024px] flex flex-col justify-between border-r border-border" data-stitch-vh="min-h-[1024px]===min-h-screen">
+      <div class="flex flex-col">
+        <div class="px-gutter-lg py-5 flex items-center gap-gutter-md border-b border-sidebar-active">
+          <div class="w-8 h-8 rounded bg-primary flex items-center justify-center shrink-0">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M4 7L12 3L20 7V17L12 21L4 17V7Z" stroke="#FFFFFF" stroke-width="2" stroke-linejoin="round"></path>
+              <path d="M12 12L20 7M12 12V21M12 12L4 7" stroke="#FFFFFF" stroke-width="2" stroke-linejoin="round"></path>
+            </svg>
+          </div>
+          <div class="flex flex-col">
+            <span class="font-headline text-title-md text-on-sidebar leading-none" data-design-text-token="title-md">StockFlow</span>
+            <span class="font-label text-label-md text-sidebar-muted" data-design-text-token="label-md">ERP Workspace</span>
+          </div>
+        </div>
+
+        <nav aria-label="Primary Navigation" class="px-gutter-md py-gutter-lg flex flex-col gap-gutter-xl">
+          <div class="flex flex-col gap-gutter-xs">
+            <p class="px-gutter-md font-label text-label-sm text-sidebar-muted uppercase tracking-wider" data-design-text-token="label-sm">Workspace</p>
+            <a href="../home-dashboard-desktop/HomeDashboardDesktop.html" class="flex items-center gap-gutter-md px-gutter-md py-2 rounded text-sidebar-muted hover:bg-sidebar-active hover:text-on-sidebar transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">home</span>
+              <span class="font-label text-label-lg" data-design-text-token="label-lg">Home</span>
+            </a>
+            <a href="../product-list-desktop/ProductListDesktop.html" class="flex items-center gap-gutter-md px-gutter-md py-2 rounded text-sidebar-muted hover:bg-sidebar-active hover:text-on-sidebar transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">inventory_2</span>
+              <span class="font-label text-label-lg" data-design-text-token="label-lg">Products</span>
+            </a>
+            <a href="../category-list-desktop/CategoryListDesktop.html" aria-current="page" class="flex items-center gap-gutter-md px-gutter-md py-2 rounded bg-sidebar-active text-on-sidebar border border-primary/40">
+              <span class="material-symbols-outlined text-[18px] text-primary" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">category</span>
+              <span class="font-label text-label-lg" data-design-text-token="label-lg">Categories</span>
+            </a>
+            <a href="#warehouses" class="flex items-center gap-gutter-md px-gutter-md py-2 rounded text-sidebar-muted hover:bg-sidebar-active hover:text-on-sidebar transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">warehouse</span>
+              <span class="font-label text-label-lg" data-design-text-token="label-lg">Warehouses</span>
+            </a>
+          </div>
+          <div class="flex flex-col gap-gutter-xs">
+            <p class="px-gutter-md font-label text-label-sm text-sidebar-muted uppercase tracking-wider" data-design-text-token="label-sm">Operations</p>
+            <a href="#purchases" class="flex items-center gap-gutter-md px-gutter-md py-2 rounded text-sidebar-muted hover:bg-sidebar-active hover:text-on-sidebar">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">shopping_bag</span>
+              <span class="font-label text-label-lg" data-design-text-token="label-lg">Purchases</span>
+            </a>
+            <a href="#sales-orders" class="flex items-center gap-gutter-md px-gutter-md py-2 rounded text-sidebar-muted hover:bg-sidebar-active hover:text-on-sidebar">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">receipt_long</span>
+              <span class="font-label text-label-lg" data-design-text-token="label-lg">Sales Orders</span>
+            </a>
+          </div>
+        </nav>
+      </div>
+
+      <div class="px-gutter-md py-gutter-lg border-t border-sidebar-active flex flex-col gap-gutter-sm">
+        <div class="flex items-center gap-gutter-md px-gutter-md py-2 rounded bg-sidebar-active/60">
+          <div class="w-8 h-8 rounded-full bg-primary text-on-primary flex items-center justify-center font-label text-label-md shrink-0">
+            <span data-design-text-token="label-md">TS</span>
+          </div>
+          <div class="flex flex-col min-w-0">
+            <span class="font-label text-label-lg text-on-sidebar truncate" data-design-text-token="label-lg">Tarang</span>
+            <span class="font-body text-body-sm text-sidebar-muted truncate" data-design-text-token="body-sm">Administrator</span>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Area -->
+    <div class="flex-1 min-w-0 flex flex-col">
+      <header class="sticky top-0 z-20 bg-surface-card border-b border-border px-page-margin py-gutter-lg">
+        <div class="max-w-[1440px] mx-auto flex flex-wrap items-center justify-between gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-xs">
+            <nav aria-label="Breadcrumb" class="flex items-center gap-gutter-xs font-label text-label-md text-text-muted">
+              <a href="../home-dashboard-desktop/HomeDashboardDesktop.html" class="hover:text-on-surface" data-design-text-token="label-md">Home</a>
+              <span aria-hidden="true">/</span>
+              <a href="../product-list-desktop/ProductListDesktop.html" class="hover:text-on-surface" data-design-text-token="label-md">Products</a>
+              <span aria-hidden="true">/</span>
+              <a href="../category-list-desktop/CategoryListDesktop.html" class="hover:text-on-surface" data-design-text-token="label-md">Categories</a>
+              <span aria-hidden="true">/</span>
+              <span id="cat-form-crumb" class="text-on-surface" data-design-text-token="label-md">Add Category</span>
+            </nav>
+            <h1 id="cat-form-title" class="font-headline text-headline-lg text-on-surface" data-design-text-token="headline-lg">Add Category</h1>
+            <p class="font-body text-body-md text-text-muted" data-design-text-token="body-md">Define category hierarchy, code, and active status.</p>
+          </div>
+
+          <div class="flex items-center gap-gutter-sm shrink-0">
+            <div class="flex items-center bg-surface border border-border rounded p-0.5">
+              <button id="cat-mode-add" type="button" class="px-gutter-md py-1.5 rounded bg-surface-card text-on-surface-card font-label text-label-md border border-border">
+                <span data-design-text-token="label-md">Add Mode</span>
+              </button>
+              <button id="cat-mode-edit" type="button" class="px-gutter-md py-1.5 rounded text-text-muted font-label text-label-md hover:text-on-surface">
+                <span data-design-text-token="label-md">Edit Mode</span>
+              </button>
+            </div>
+            <div class="w-9 h-9 rounded-full bg-sidebar text-on-sidebar flex items-center justify-center font-label text-label-md border border-border shrink-0">
+              <span data-design-text-token="label-md">TS</span>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <main class="flex-1 px-page-margin py-gutter-xl">
+        <form id="cat-form" novalidate class="max-w-3xl mx-auto bg-surface-card border border-border rounded-lg p-gutter-xl flex flex-col gap-gutter-lg">
+          <header class="border-b border-border pb-gutter-md">
+            <h2 class="font-label text-label-sm text-text-muted uppercase tracking-wider" data-design-text-token="label-sm">Category Details</h2>
+          </header>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg">
+            <label class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-md text-on-surface-card" data-design-text-token="label-md">Category Name *</span>
+              <input id="cf-name" type="text" placeholder="e.g. Audio &amp; Conferencing" class="px-gutter-md py-2 bg-surface text-on-surface placeholder:text-text-secondary border border-border rounded font-body text-body-md focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary">
+              <span id="cf-err-dup" class="hidden font-body text-body-sm text-status-warning" data-design-text-token="body-sm">A category with this name already exists.</span>
+            </label>
+
+            <label class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-md text-on-surface-card" data-design-text-token="label-md">Category Code *</span>
+              <input id="cf-code" type="text" placeholder="e.g. CAT-AUD" class="px-gutter-md py-2 bg-surface text-on-surface placeholder:text-text-secondary border border-border rounded font-mono text-mono-sm focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary">
+            </label>
+
+            <label class="md:col-span-2 flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-md text-on-surface-card" data-design-text-token="label-md">Category Description</span>
+              <textarea id="cf-desc" rows="3" placeholder="Describe the types of products grouped under this category..." class="px-gutter-md py-2 bg-surface text-on-surface placeholder:text-text-secondary border border-border rounded font-body text-body-md focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary"></textarea>
+            </label>
+
+            <label class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-md text-on-surface-card" data-design-text-token="label-md">Parent Category</span>
+              <select id="cf-parent" class="px-gutter-md py-2 bg-surface text-on-surface border border-border rounded font-body text-body-md focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary">
+                <option value="none">None (Top-level category)</option>
+                <option value="Electronics">Electronics</option>
+                <option value="Office Equipment">Office Equipment</option>
+              </select>
+            </label>
+
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-md text-on-surface-card" data-design-text-token="label-md">Category Status</span>
+              <div class="flex items-center gap-gutter-lg pt-2">
+                <label class="inline-flex items-center gap-gutter-sm cursor-pointer">
+                  <input type="radio" name="cat-status" value="Active" checked class="text-primary focus:ring-primary">
+                  <span class="font-body text-body-md text-on-surface-card" data-design-text-token="body-md">Active</span>
+                </label>
+                <label class="inline-flex items-center gap-gutter-sm cursor-pointer">
+                  <input type="radio" name="cat-status" value="Inactive" class="text-primary focus:ring-primary">
+                  <span class="font-body text-body-md text-on-surface-card" data-design-text-token="body-md">Inactive</span>
+                </label>
+              </div>
+            </div>
+          </div>
+
+          <div class="pt-gutter-md border-t border-border flex items-center justify-between gap-gutter-md">
+            <span id="cf-feedback" class="font-label text-label-md text-primary" data-design-text-token="label-md"></span>
+            <div class="flex items-center gap-gutter-sm">
+              <a href="../category-list-desktop/CategoryListDesktop.html" class="px-gutter-lg py-2 bg-surface-card text-on-surface-card border border-border rounded font-label text-label-lg hover:bg-surface-subtle">
+                <span data-design-text-token="label-lg">Cancel</span>
+              </a>
+              <button type="submit" class="px-gutter-lg py-2 bg-primary text-on-primary border border-primary rounded font-label text-label-lg hover:opacity-95">
+                <span data-design-text-token="label-lg">Save Category</span>
+              </button>
+            </div>
+          </div>
+        </form>
+      </main>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const form = document.getElementById('cat-form');
+      const nameInput = document.getElementById('cf-name');
+      const codeInput = document.getElementById('cf-code');
+      const descInput = document.getElementById('cf-desc');
+      const errDup = document.getElementById('cf-err-dup');
+      const feedback = document.getElementById('cf-feedback');
+      const modeAdd = document.getElementById('cat-mode-add');
+      const modeEdit = document.getElementById('cat-mode-edit');
+      const title = document.getElementById('cat-form-title');
+      const crumb = document.getElementById('cat-form-crumb');
+      const existing = ['electronics', 'computer accessories', 'office equipment', 'networking', 'storage devices', 'furniture'];
+      let isEdit = false;
+
+      modeAdd.addEventListener('click', function () {
+        isEdit = false;
+        title.textContent = 'Add Category';
+        crumb.textContent = 'Add Category';
+        form.reset();
+        errDup.classList.add('hidden');
+        feedback.textContent = '';
+      });
+
+      modeEdit.addEventListener('click', function () {
+        isEdit = true;
+        title.textContent = 'Edit Category';
+        crumb.textContent = 'Edit Electronics';
+        nameInput.value = 'Electronics';
+        codeInput.value = 'CAT-ELEC';
+        descInput.value = 'Monitors, displays, power systems, and core commercial hardware.';
+        errDup.classList.add('hidden');
+        feedback.textContent = '';
+      });
+
+      form.addEventListener('submit', function (e) {
+        e.preventDefault();
+        const val = nameInput.value.trim().toLowerCase();
+        const dup = !isEdit && existing.includes(val);
+        errDup.classList.toggle('hidden', !dup);
+        feedback.textContent = (!dup && val) ? 'Category saved.' : '';
+      });
+    })();
+  </script>
+
+
+</body></html>

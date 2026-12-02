@@ -1,0 +1,8 @@
+// Lightweight chat UI for the StockFlow demo. Live AI requires an API/backend connection.
+const form=document.getElementById('chatForm');
+const input=document.getElementById('chatInput');
+const messages=document.getElementById('chatMessages');
+function addMessage(text,role){const item=document.createElement('div');item.className=`message ${role}`;const p=document.createElement('p');p.textContent=text;item.appendChild(p);messages.appendChild(item);messages.scrollTop=messages.scrollHeight;}
+function replyFor(question){const q=question.toLowerCase();if(q.includes('low stock'))return 'To see low-stock items, open Products and review the stock quantity against each product’s minimum stock level.';if(q.includes('sales'))return 'Open Sales Orders for order details, or Reports for sales summaries. Live totals will be available when shared transaction data is connected.';if(q.includes('overdue')||q.includes('invoice'))return 'Open Invoices to review due dates, payment status, and outstanding balances.';if(q.includes('purchase'))return 'Open Purchases to review draft, confirmed, and received purchase orders.';return 'I can help you navigate StockFlow. Try asking about products, stock, purchases, sales, invoices, or payments. Live data answers require connecting the assistant to your ERP data.';}
+function send(text){const value=(text||'').trim();if(!value)return;addMessage(value,'user');input.value='';window.setTimeout(()=>addMessage(replyFor(value),'assistant'),180);}
+form.addEventListener('submit',e=>{e.preventDefault();send(input.value);});document.querySelectorAll('[data-question]').forEach(button=>button.addEventListener('click',()=>send(button.dataset.question)));

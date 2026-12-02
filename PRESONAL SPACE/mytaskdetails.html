@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Task Details — StockFlow ERP</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script src="../assets/js/tailwind-config.js"></script>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Red+Hat+Mono:wght@400;500&amp;family=Red+Hat+Text:wght@500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet"/>
+<link href="../assets/css/presonal_space/mytaskdetails.css" rel="stylesheet"/>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+<div class="min-h-[1024px] flex bg-surface" data-stitch-vh="min-h-[1024px]===min-h-screen">
+<aside class="w-[240px] shrink-0 bg-sidebar text-on-sidebar min-h-[1024px] flex flex-col justify-between border-r border-border" data-stitch-vh="min-h-[1024px]===min-h-screen">
+<div class="flex flex-col">
+<div class="px-gutter-lg py-5 flex items-center gap-gutter-md border-b border-sidebar-active">
+<div class="w-8 h-8 rounded bg-primary flex items-center justify-center shrink-0">
+<svg aria-hidden="true" fill="none" height="18" viewbox="0 0 24 24" width="18"><path d="M4 7L12 3L20 7V17L12 21L4 17V7Z" stroke="#FFFFFF" stroke-linejoin="round" stroke-width="2"></path><path d="M12 12L20 7M12 12V21M12 12L4 7" stroke="#FFFFFF" stroke-linejoin="round" stroke-width="2"></path></svg>
+</div>
+<div class="flex flex-col"><span class="font-headline text-title-md text-on-sidebar leading-none" data-design-text-token="title-md">StockFlow</span><span class="font-label text-label-md text-sidebar-muted" data-design-text-token="label-md">ERP Workspace</span></div>
+</div>
+<nav aria-label="Primary Navigation" class="px-gutter-md py-gutter-lg flex flex-col gap-gutter-xl">
+<div class="flex flex-col gap-gutter-xs">
+<p class="px-gutter-md font-label text-label-sm text-sidebar-muted uppercase tracking-wider" data-design-text-token="label-sm">Workspace</p>
+<a class="flex items-center gap-gutter-md px-gutter-md py-2 rounded text-sidebar-muted hover:bg-sidebar-active hover:text-on-sidebar" href="../index.html"><span aria-hidden="true" class="material-symbols-outlined text-[18px]">home</span><span class="font-label text-label-lg" data-design-text-token="label-lg">Home</span></a>
+<a class="flex items-center gap-gutter-md px-gutter-md py-2 rounded text-sidebar-muted hover:bg-sidebar-active hover:text-on-sidebar" href="../WORKSPACE/product.html"><span aria-hidden="true" class="material-symbols-outlined text-[18px]">inventory_2</span><span class="font-label text-label-lg" data-design-text-token="label-lg">Products</span></a>
+<a class="flex items-center gap-gutter-md px-gutter-md py-2 rounded text-sidebar-muted hover:bg-sidebar-active hover:text-on-sidebar" href="../WORKSPACE/categories.html"><span aria-hidden="true" class="material-symbols-outlined text-[18px]">category</span><span class="font-label text-label-lg" data-design-text-token="label-lg">Categories</span></a>
+<a class="flex items-center gap-gutter-md px-gutter-md py-2 rounded text-sidebar-muted hover:bg-sidebar-active hover:text-on-sidebar" href="../WORKSPACE/warehouse.html"><span aria-hidden="true" class="material-symbols-outlined text-[18px]">warehouse</span><span class="font-label text-label-lg" data-design-text-token="label-lg">Warehouses</span></a>
+</div>
+<div class="flex flex-col gap-gutter-xs">
+<p class="px-gutter-md font-label text-label-sm text-sidebar-muted uppercase tracking-wider" data-design-text-token="label-sm">Operations</p>
+<a class="flex items-center gap-gutter-md px-gutter-md py-2 rounded text-sidebar-muted hover:bg-sidebar-active hover:text-on-sidebar" href="../OPERATIONS/purchases.html"><span aria-hidden="true" class="material-symbols-outlined text-[18px]">shopping_bag</span><span class="font-label text-label-lg" data-design-text-token="label-lg">Purchases</span></a>
+<a class="flex items-center gap-gutter-md px-gutter-md py-2 rounded text-sidebar-muted hover:bg-sidebar-active hover:text-on-sidebar" href="../OPERATIONS/sales.html"><span aria-hidden="true" class="material-symbols-outlined text-[18px]">receipt_long</span><span class="font-label text-label-lg" data-design-text-token="label-lg">Sales Orders</span></a>
+<a class="flex items-center gap-gutter-md px-gutter-md py-2 rounded text-sidebar-muted hover:bg-sidebar-active hover:text-on-sidebar" href="../WORKSPACE/suppliers.html"><span aria-hidden="true" class="material-symbols-outlined text-[18px]">local_shipping</span><span class="font-label text-label-lg" data-design-text-token="label-lg">Suppliers</span></a>
+<a class="flex items-center gap-gutter-md px-gutter-md py-2 rounded text-sidebar-muted hover:bg-sidebar-active hover:text-on-sidebar" href="../WORKSPACE/customer.html"><span aria-hidden="true" class="material-symbols-outlined text-[18px]">group</span><span class="font-label text-label-lg" data-design-text-token="label-lg">Customers</span></a>
+</div>
+<div class="flex flex-col gap-gutter-xs">
+<p class="px-gutter-md font-label text-label-sm text-sidebar-muted uppercase tracking-wider" data-design-text-token="label-sm">Finance</p>
+<a class="flex items-center gap-gutter-md px-gutter-md py-2 rounded text-sidebar-muted hover:bg-sidebar-active hover:text-on-sidebar" href="../FINANCE/invoices.html"><span aria-hidden="true" class="material-symbols-outlined text-[18px]">description</span><span class="font-label text-label-lg" data-design-text-token="label-lg">Invoices</span></a>
+<a class="flex items-center gap-gutter-md px-gutter-md py-2 rounded text-sidebar-muted hover:bg-sidebar-active hover:text-on-sidebar" href="../FINANCE/payment.html"><span aria-hidden="true" class="material-symbols-outlined text-[18px]">payments</span><span class="font-label text-label-lg" data-design-text-token="label-lg">Payments</span></a>
+<a class="flex items-center gap-gutter-md px-gutter-md py-2 rounded text-sidebar-muted hover:bg-sidebar-active hover:text-on-sidebar" href="../FINANCE/reports.html"><span aria-hidden="true" class="material-symbols-outlined text-[18px]">bar_chart</span><span class="font-label text-label-lg" data-design-text-token="label-lg">Reports</span></a>
+</div>
+<div class="flex flex-col gap-gutter-xs">
+<p class="px-gutter-md font-label text-label-sm text-sidebar-muted uppercase tracking-wider" data-design-text-token="label-sm">Personal Space</p>
+<a class="flex items-center gap-gutter-md px-gutter-md py-2 rounded text-sidebar-muted hover:bg-sidebar-active hover:text-on-sidebar" href="../ai-assistant.html"><span aria-hidden="true" class="material-symbols-outlined text-[18px]">smart_toy</span><span class="font-label text-label-lg" data-design-text-token="label-lg">AI Assistant</span></a>
+<a aria-current="page" class="flex items-center gap-gutter-md px-gutter-md py-2 rounded bg-sidebar-active text-on-sidebar border border-primary/40" href="mytask.html"><span aria-hidden="true" class="material-symbols-outlined text-[18px] text-primary" style="font-variation-settings: 'FILL' 1;">check_box</span><span class="font-label text-label-lg" data-design-text-token="label-lg">My Tasks</span></a>
+</div>
+</nav>
+</div>
+<div class="px-gutter-md py-gutter-lg border-t border-sidebar-active flex flex-col gap-gutter-sm">
+<a class="flex items-center gap-gutter-md px-gutter-md py-2 rounded text-sidebar-muted hover:bg-sidebar-active hover:text-on-sidebar" href="../SETTINGS/settings.html"><span aria-hidden="true" class="material-symbols-outlined text-[18px]">settings</span><span class="font-label text-label-lg" data-design-text-token="label-lg">Settings</span></a>
+<div class="flex items-center gap-gutter-md px-gutter-md py-2 rounded bg-sidebar-active/60">
+<div class="w-8 h-8 rounded-full bg-primary text-on-primary flex items-center justify-center font-label text-label-md shrink-0"><span data-design-text-token="label-md">TS</span></div>
+<div class="flex flex-col min-w-0"><span class="font-label text-label-lg text-on-sidebar truncate" data-design-text-token="label-lg">Tarang</span><span class="font-body text-body-sm text-sidebar-muted truncate" data-design-text-token="body-sm">Administrator</span></div>
+</div>
+</div>
+</aside>
+<div class="flex-1 min-w-0 flex flex-col">
+<header class="sticky top-0 z-20 bg-surface-card border-b border-border px-page-margin py-gutter-lg">
+<div class="max-w-[1440px] mx-auto flex flex-wrap items-center justify-between gap-gutter-lg">
+<div class="flex flex-col gap-gutter-xs">
+<nav aria-label="Breadcrumb" class="flex items-center gap-gutter-xs font-label text-label-md text-text-muted">
+<a class="hover:text-on-surface" data-design-text-token="label-md" href="../index.html">Home</a>
+<span aria-hidden="true">/</span>
+<a class="hover:text-on-surface" data-design-text-token="label-md" href="mytask.html">My Tasks</a>
+<span aria-hidden="true">/</span>
+<span class="font-mono text-mono-sm text-on-surface" data-design-text-token="mono-sm">TSK-1042</span>
+</nav>
+<h1 class="font-headline text-headline-lg text-on-surface" data-design-text-token="headline-lg">Restock Mechanical Keyboard (SKU-1088)</h1>
+</div>
+<div class="flex items-center gap-gutter-sm shrink-0">
+<a class="px-gutter-md py-2 bg-surface-card border border-border rounded font-label text-label-lg text-on-surface-card hover:bg-surface-subtle whitespace-nowrap" href="mytaskcreat.html">Edit</a>
+<button class="px-gutter-md py-2 bg-primary text-on-primary border border-primary rounded font-label text-label-lg hover:opacity-95 whitespace-nowrap" id="completeBtn" type="button">Mark Complete</button>
+<button class="px-gutter-md py-2 bg-status-warning-tint text-status-warning border border-status-warning/30 rounded font-label text-label-lg whitespace-nowrap" id="deleteBtn" type="button">Delete</button>
+</div>
+</div>
+</header>
+<main class="flex-1 px-page-margin py-gutter-xl">
+<div class="max-w-[1440px] mx-auto grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-start">
+<div class="lg:col-span-8 flex flex-col gap-gutter-lg">
+<section class="bg-surface-card border border-border rounded-lg p-gutter-xl flex flex-col gap-gutter-md">
+<h2 class="font-headline text-headline-sm text-on-surface-card" data-design-text-token="headline-sm">Description &amp; Checklist</h2>
+<p class="font-body text-body-md text-text-muted" data-design-text-token="body-md">Create a purchase order for 50 units of Mechanical Keyboard (SKU-1088) from TechWorld Supplies before Ahmedabad Main drops below 10 units.</p>
+<div class="w-full h-2 bg-surface-subtle rounded overflow-hidden"><div class="h-full bg-primary w-[67%]" id="chkBar"></div></div>
+<span class="font-label text-label-md text-text-muted" data-design-text-token="label-md" id="chkText">2 of 3 steps completed</span>
+<div class="flex flex-col gap-gutter-xs">
+<label class="flex items-center gap-gutter-sm font-body text-body-md"><input checked="" class="chk-item rounded text-primary focus:ring-primary" type="checkbox"/>Verify current stock in Ahmedabad Main (12 units)</label>
+<label class="flex items-center gap-gutter-sm font-body text-body-md"><input checked="" class="chk-item rounded text-primary focus:ring-primary" type="checkbox"/>Confirm unit price with TechWorld Supplies</label>
+<label class="flex items-center gap-gutter-sm font-body text-body-md"><input class="chk-item rounded text-primary focus:ring-primary" type="checkbox"/>Submit Purchase Order for approval</label>
+</div>
+</section>
+<section class="bg-surface-card border border-border rounded-lg p-gutter-xl flex flex-col gap-gutter-md">
+<h2 class="font-headline text-headline-sm text-on-surface-card" data-design-text-token="headline-sm">Activity History &amp; Comments</h2>
+<div class="flex flex-col divide-y divide-border">
+<div class="py-gutter-sm flex justify-between"><span class="font-body text-body-md" data-design-text-token="body-md">Ananya updated checklist item 2</span><span class="font-mono text-mono-sm text-text-muted" data-design-text-token="mono-sm">01 Dec, 18:40</span></div>
+<div class="py-gutter-sm flex justify-between"><span class="font-body text-body-md" data-design-text-token="body-md">Tarang created task and linked SKU-1088</span><span class="font-mono text-mono-sm text-text-muted" data-design-text-token="mono-sm">28 Nov, 11:15</span></div>
+</div>
+</section>
+</div>
+<aside class="lg:col-span-4 bg-surface-card border border-border rounded-lg p-gutter-xl flex flex-col gap-gutter-md">
+<h2 class="font-headline text-headline-sm text-on-surface-card" data-design-text-token="headline-sm">Task Metadata</h2>
+<div class="flex flex-col gap-gutter-sm">
+<div class="flex justify-between"><span class="font-body text-body-sm text-text-muted" data-design-text-token="body-sm">Status</span><span class="px-2 py-0.5 rounded bg-primary-tint text-on-primary-tint font-label text-label-md" data-design-text-token="label-md" id="statusBadge">In Progress</span></div>
+<div class="flex justify-between"><span class="font-body text-body-sm text-text-muted" data-design-text-token="body-sm">Priority</span><span class="px-2 py-0.5 rounded bg-status-warning-tint text-status-warning font-label text-label-md" data-design-text-token="label-md">Urgent</span></div>
+<div class="flex justify-between"><span class="font-body text-body-sm text-text-muted" data-design-text-token="body-sm">Assigned To</span><span class="font-label text-label-md" data-design-text-token="label-md">Ananya</span></div>
+<div class="flex justify-between"><span class="font-body text-body-sm text-text-muted" data-design-text-token="body-sm">Created By</span><span class="font-label text-label-md" data-design-text-token="label-md">Tarang</span></div>
+<div class="flex justify-between"><span class="font-body text-body-sm text-text-muted" data-design-text-token="body-sm">Created Date</span><span class="font-mono text-mono-sm" data-design-text-token="mono-sm">28 Nov 2026</span></div>
+<div class="flex justify-between"><span class="font-body text-body-sm text-text-muted" data-design-text-token="body-sm">Due Date</span><span class="font-mono text-mono-sm" data-design-text-token="mono-sm">02 Dec 2026</span></div>
+<div class="flex justify-between"><span class="font-body text-body-sm text-text-muted" data-design-text-token="body-sm">Related Record</span><a class="font-mono text-mono-sm text-primary hover:underline" data-design-text-token="mono-sm" href="../WORKSPACE/productdetails.html">Inventory · SKU-1088</a></div>
+</div>
+</aside>
+</div>
+</main>
+</div>
+</div>
+<!-- Delete Confirmation Dialog -->
+<div aria-modal="true" class="hidden fixed inset-0 z-50 bg-on-surface/40 flex items-center justify-center p-gutter-lg" id="delModal" role="dialog">
+<div class="bg-surface-card border border-border rounded-lg max-w-md w-full p-gutter-xl flex flex-col gap-gutter-md">
+<h2 class="font-headline text-headline-sm text-on-surface-card" data-design-text-token="headline-sm">Delete Task TSK-1042?</h2>
+<p class="font-body text-body-md text-text-muted" data-design-text-token="body-md">This action permanently removes the task and its checklist history.</p>
+<div class="flex justify-end gap-gutter-sm">
+<button class="px-gutter-md py-2 bg-surface-card border border-border rounded font-label text-label-lg" id="cancelDel" type="button">Cancel</button>
+<a class="px-gutter-md py-2 bg-status-warning text-on-primary rounded font-label text-label-lg" href="mytask.html">Confirm Delete</a>
+</div>
+</div>
+</div>
+<!-- Page JavaScript moved to assets/js/presonal_space/mytaskdetails.js -->
+<script defer="" src="../assets/js/presonal_space/mytaskdetails.js"></script>
+</body></html>

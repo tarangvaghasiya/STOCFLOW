@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Create / Edit Invoice — StockFlow ERP</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script src="../assets/js/tailwind-config.js"></script>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Red+Hat+Mono:wght@400;500&amp;family=Red+Hat+Text:wght@500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet"/>
+<link href="../assets/css/finance/invoicecreat.css" rel="stylesheet"/>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+<div class="min-h-[1024px] flex bg-surface" data-stitch-vh="min-h-[1024px]===min-h-screen">
+<!-- Left Sidebar Navigation (240px) -->
+<aside class="w-[240px] shrink-0 bg-sidebar text-on-sidebar min-h-[1024px] flex flex-col justify-between border-r border-border" data-stitch-vh="min-h-[1024px]===min-h-screen">
+<div class="flex flex-col">
+<div class="px-gutter-lg py-5 flex items-center gap-gutter-md border-b border-sidebar-active">
+<div class="w-8 h-8 rounded bg-primary flex items-center justify-center shrink-0">
+<svg aria-hidden="true" fill="none" height="18" viewbox="0 0 24 24" width="18">
+<path d="M4 7L12 3L20 7V17L12 21L4 17V7Z" stroke="#FFFFFF" stroke-linejoin="round" stroke-width="2"></path>
+<path d="M12 12L20 7M12 12V21M12 12L4 7" stroke="#FFFFFF" stroke-linejoin="round" stroke-width="2"></path>
+</svg>
+</div>
+<div class="flex flex-col">
+<span class="font-headline text-title-md text-on-sidebar leading-none" data-design-text-token="title-md">StockFlow</span>
+<span class="font-label text-label-md text-sidebar-muted" data-design-text-token="label-md">ERP Workspace</span>
+</div>
+</div>
+<nav aria-label="Primary Navigation" class="px-gutter-md py-gutter-lg flex flex-col gap-gutter-xl">
+<div class="flex flex-col gap-gutter-xs">
+<p class="px-gutter-md font-label text-label-sm text-sidebar-muted uppercase tracking-wider" data-design-text-token="label-sm">Workspace</p>
+<a class="flex items-center gap-gutter-md px-gutter-md py-2 rounded text-sidebar-muted hover:bg-sidebar-active hover:text-on-sidebar transition-colors duration-state-change" href="../index.html">
+<span aria-hidden="true" class="material-symbols-outlined text-[18px]">home</span>
+<span class="font-label text-label-lg" data-design-text-token="label-lg">Home</span>
+</a>
+<a class="flex items-center gap-gutter-md px-gutter-md py-2 rounded text-sidebar-muted hover:bg-sidebar-active hover:text-on-sidebar transition-colors duration-state-change" href="../WORKSPACE/product.html">
+<span aria-hidden="true" class="material-symbols-outlined text-[18px]">inventory_2</span>
+<span class="font-label text-label-lg" data-design-text-token="label-lg">Products</span>
+</a>
+<a class="flex items-center gap-gutter-md px-gutter-md py-2 rounded text-sidebar-muted hover:bg-sidebar-active hover:text-on-sidebar transition-colors duration-state-change" href="../WORKSPACE/categories.html">
+<span aria-hidden="true" class="material-symbols-outlined text-[18px]">category</span>
+<span class="font-label text-label-lg" data-design-text-token="label-lg">Categories</span>
+</a>
+<a class="flex items-center gap-gutter-md px-gutter-md py-2 rounded text-sidebar-muted hover:bg-sidebar-active hover:text-on-sidebar transition-colors duration-state-change" href="../WORKSPACE/warehouse.html">
+<span aria-hidden="true" class="material-symbols-outlined text-[18px]">warehouse</span>
+<span class="font-label text-label-lg" data-design-text-token="label-lg">Warehouses</span>
+</a>
+</div>
+<div class="flex flex-col gap-gutter-xs">
+<p class="px-gutter-md font-label text-label-sm text-sidebar-muted uppercase tracking-wider" data-design-text-token="label-sm">Operations</p>
+<a class="flex items-center gap-gutter-md px-gutter-md py-2 rounded text-sidebar-muted hover:bg-sidebar-active hover:text-on-sidebar transition-colors duration-state-change" href="../OPERATIONS/purchases.html">
+<span aria-hidden="true" class="material-symbols-outlined text-[18px]">shopping_bag</span>
+<span class="font-label text-label-lg" data-design-text-token="label-lg">Purchases</span>
+</a>
+<a class="flex items-center gap-gutter-md px-gutter-md py-2 rounded text-sidebar-muted hover:bg-sidebar-active hover:text-on-sidebar transition-colors duration-state-change" href="../OPERATIONS/sales.html">
+<span aria-hidden="true" class="material-symbols-outlined text-[18px]">receipt_long</span>
+<span class="font-label text-label-lg" data-design-text-token="label-lg">Sales Orders</span>
+</a>
+<a class="flex items-center gap-gutter-md px-gutter-md py-2 rounded text-sidebar-muted hover:bg-sidebar-active hover:text-on-sidebar transition-colors duration-state-change" href="../WORKSPACE/suppliers.html">
+<span aria-hidden="true" class="material-symbols-outlined text-[18px]">local_shipping</span>
+<span class="font-label text-label-lg" data-design-text-token="label-lg">Suppliers</span>
+</a>
+<a class="flex items-center gap-gutter-md px-gutter-md py-2 rounded text-sidebar-muted hover:bg-sidebar-active hover:text-on-sidebar transition-colors duration-state-change" href="../WORKSPACE/customer.html">
+<span aria-hidden="true" class="material-symbols-outlined text-[18px]">group</span>
+<span class="font-label text-label-lg" data-design-text-token="label-lg">Customers</span>
+</a>
+</div>
+<div class="flex flex-col gap-gutter-xs">
+<p class="px-gutter-md font-label text-label-sm text-sidebar-muted uppercase tracking-wider" data-design-text-token="label-sm">Finance</p>
+<a aria-current="page" class="flex items-center gap-gutter-md px-gutter-md py-2 rounded bg-sidebar-active text-on-sidebar border border-primary/40" href="invoices.html">
+<span aria-hidden="true" class="material-symbols-outlined text-[18px] text-primary" style="font-variation-settings: 'FILL' 1;">description</span>
+<span class="font-label text-label-lg" data-design-text-token="label-lg">Invoices</span>
+</a>
+<a class="flex items-center gap-gutter-md px-gutter-md py-2 rounded text-sidebar-muted hover:bg-sidebar-active hover:text-on-sidebar" href="payment.html">
+<span aria-hidden="true" class="material-symbols-outlined text-[18px]">payments</span>
+<span class="font-label text-label-lg" data-design-text-token="label-lg">Payments</span>
+</a>
+<a class="flex items-center gap-gutter-md px-gutter-md py-2 rounded text-sidebar-muted hover:bg-sidebar-active hover:text-on-sidebar" href="reports.html">
+<span aria-hidden="true" class="material-symbols-outlined text-[18px]">bar_chart</span>
+<span class="font-label text-label-lg" data-design-text-token="label-lg">Reports</span>
+</a>
+</div>
+<div class="flex flex-col gap-gutter-xs">
+<p class="px-gutter-md font-label text-label-sm text-sidebar-muted uppercase tracking-wider" data-design-text-token="label-sm">Personal Space</p>
+<a class="flex items-center gap-gutter-md px-gutter-md py-2 rounded text-sidebar-muted hover:bg-sidebar-active hover:text-on-sidebar" href="../ai-assistant.html">
+<span aria-hidden="true" class="material-symbols-outlined text-[18px]">smart_toy</span>
+<span class="font-label text-label-lg" data-design-text-token="label-lg">AI Assistant</span>
+</a>
+<a class="flex items-center gap-gutter-md px-gutter-md py-2 rounded text-sidebar-muted hover:bg-sidebar-active hover:text-on-sidebar" href="../PRESONAL SPACE/mytask.html">
+<span aria-hidden="true" class="material-symbols-outlined text-[18px]">check_box</span>
+<span class="font-label text-label-lg" data-design-text-token="label-lg">My Tasks</span>
+</a>
+</div>
+</nav>
+</div>
+<div class="px-gutter-md py-gutter-lg border-t border-sidebar-active flex flex-col gap-gutter-sm">
+<a class="flex items-center gap-gutter-md px-gutter-md py-2 rounded text-sidebar-muted hover:bg-sidebar-active hover:text-on-sidebar" href="../SETTINGS/settings.html">
+<span aria-hidden="true" class="material-symbols-outlined text-[18px]">settings</span>
+<span class="font-label text-label-lg" data-design-text-token="label-lg">Settings</span>
+</a>
+<div class="flex items-center gap-gutter-md px-gutter-md py-2 rounded bg-sidebar-active/60">
+<div class="w-8 h-8 rounded-full bg-primary text-on-primary flex items-center justify-center font-label text-label-md shrink-0">
+<span data-design-text-token="label-md">TS</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-label text-label-lg text-on-sidebar truncate" data-design-text-token="label-lg">Tarang</span>
+<span class="font-body text-body-sm text-sidebar-muted truncate" data-design-text-token="body-sm">Administrator</span>
+</div>
+</div>
+</div>
+</aside>
+<!-- Main Area -->
+<div class="flex-1 min-w-0 flex flex-col">
+<!-- Top Header -->
+<header class="sticky top-0 z-20 bg-surface-card border-b border-border px-page-margin py-gutter-lg">
+<div class="max-w-[1440px] mx-auto flex flex-wrap items-center justify-between gap-gutter-lg">
+<div class="flex flex-col gap-gutter-xs">
+<nav aria-label="Breadcrumb" class="flex items-center gap-gutter-xs font-label text-label-md text-text-muted">
+<a class="hover:text-on-surface" data-design-text-token="label-md" href="../index.html">Home</a>
+<span aria-hidden="true">/</span>
+<a class="hover:text-on-surface" data-design-text-token="label-md" href="invoices.html">Invoices</a>
+<span aria-hidden="true">/</span>
+<span class="text-on-surface" data-design-text-token="label-md">Create Invoice</span>
+</nav>
+<h1 class="font-headline text-headline-lg text-on-surface" data-design-text-token="headline-lg">Create / Edit Invoice</h1>
+<p class="font-body text-body-md text-text-muted" data-design-text-token="body-md">Generate a GST invoice linked to a sales order with automatic tax and total calculation.</p>
+</div>
+</div>
+</header>
+<!-- Main Content -->
+<main class="flex-1 px-page-margin py-gutter-xl">
+<form class="max-w-[1200px] mx-auto flex flex-col gap-gutter-xl" id="invoiceForm" novalidate="">
+<div class="hidden rounded-lg p-gutter-md border font-body text-body-sm" id="formAlert"></div>
+<!-- 1. Invoice & Order Metadata -->
+<section class="bg-surface-card border border-border rounded-lg p-gutter-xl flex flex-col gap-gutter-lg">
+<h2 class="font-headline text-headline-sm text-on-surface-card" data-design-text-token="headline-sm">Invoice Information</h2>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg">
+<div class="flex flex-col gap-gutter-xs">
+<label class="font-label text-label-md text-on-surface-card" data-design-text-token="label-md" for="customerSelect">Customer *</label>
+<select class="w-full px-gutter-md py-2 bg-surface-card text-on-surface-card border border-border rounded font-body text-body-sm focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary" id="customerSelect">
+<option value="Rahul Electronics">Rahul Electronics (CUS001)</option>
+<option value="Modern Office Store">Modern Office Store (CUS002)</option>
+<option value="Digital Solutions">Digital Solutions (CUS004)</option>
+</select>
+</div>
+<div class="flex flex-col gap-gutter-xs">
+<label class="font-label text-label-md text-on-surface-card" data-design-text-token="label-md" for="soSelect">Linked Sales Order *</label>
+<select class="w-full px-gutter-md py-2 bg-surface-card text-on-surface-card border border-border rounded font-mono text-mono-sm focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary" id="soSelect">
+<option value="SO-1001">SO-1001 (01 Dec 2026)</option>
+<option value="SO-0996">SO-0996 (28 Nov 2026)</option>
+<option value="SO-0990">SO-0990 (15 Nov 2026)</option>
+</select>
+</div>
+<div class="flex flex-col gap-gutter-xs">
+<label class="font-label text-label-md text-on-surface-card" data-design-text-token="label-md" for="invoiceNo">Invoice Number (Auto-generated)</label>
+<input class="w-full px-gutter-md py-2 bg-surface-subtle text-text-muted border border-border rounded font-mono text-mono-sm" id="invoiceNo" readonly="" type="text" value="INV-2045"/>
+</div>
+<div class="flex flex-col gap-gutter-xs">
+<label class="font-label text-label-md text-on-surface-card" data-design-text-token="label-md" for="invoiceDate">Invoice Date</label>
+<input class="w-full px-gutter-md py-2 bg-surface-card text-on-surface-card border border-border rounded font-mono text-mono-sm focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary" id="invoiceDate" type="date" value="2026-12-01"/>
+</div>
+<div class="flex flex-col gap-gutter-xs">
+<label class="font-label text-label-md text-on-surface-card" data-design-text-token="label-md" for="dueDate">Due Date</label>
+<input class="w-full px-gutter-md py-2 bg-surface-card text-on-surface-card border border-border rounded font-mono text-mono-sm focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary" id="dueDate" type="date" value="2026-12-31"/>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg">
+<div class="flex flex-col gap-gutter-xs">
+<label class="font-label text-label-md text-on-surface-card" data-design-text-token="label-md" for="billingAddr">Billing Address</label>
+<input class="w-full px-gutter-md py-2 bg-surface-card text-on-surface-card border border-border rounded font-body text-body-sm focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary" id="billingAddr" type="text" value="302, Shapath Complex, SG Highway, Ahmedabad 380054"/>
+</div>
+<div class="flex flex-col gap-gutter-xs">
+<label class="font-label text-label-md text-on-surface-card" data-design-text-token="label-md" for="shippingAddr">Shipping Address</label>
+<input class="w-full px-gutter-md py-2 bg-surface-card text-on-surface-card border border-border rounded font-body text-body-sm focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary" id="shippingAddr" type="text" value="Warehouse 4, Naroda Industrial Estate, Ahmedabad 382330"/>
+</div>
+</div>
+</section>
+<!-- 2. Product Line Items -->
+<section class="bg-surface-card border border-border rounded-lg overflow-hidden flex flex-col">
+<div class="px-gutter-xl py-gutter-lg border-b border-border flex items-center justify-between gap-gutter-md">
+<h2 class="font-headline text-headline-sm text-on-surface-card" data-design-text-token="headline-sm">Product Line Items</h2>
+<button class="inline-flex items-center gap-gutter-xs px-gutter-md py-1.5 bg-surface-card text-primary border border-primary/40 rounded font-label text-label-md hover:bg-primary-tint whitespace-nowrap" id="addRowBtn" type="button">
+<span aria-hidden="true" class="material-symbols-outlined text-[16px]">add</span>
+<span data-design-text-token="label-md">Add Product Row</span>
+</button>
+</div>
+<div class="w-full overflow-x-auto">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="border-b border-border bg-surface-subtle/60">
+<th class="py-gutter-md px-gutter-md font-label text-label-md text-text-muted whitespace-nowrap" data-design-text-token="label-md">Product</th>
+<th class="py-gutter-md px-gutter-md font-label text-label-md text-text-muted whitespace-nowrap" data-design-text-token="label-md">SKU</th>
+<th class="py-gutter-md px-gutter-md font-label text-label-md text-text-muted text-right whitespace-nowrap" data-design-text-token="label-md">Qty</th>
+<th class="py-gutter-md px-gutter-md font-label text-label-md text-text-muted text-right whitespace-nowrap" data-design-text-token="label-md">Unit Price (₹)</th>
+<th class="py-gutter-md px-gutter-md font-label text-label-md text-text-muted text-right whitespace-nowrap" data-design-text-token="label-md">Discount (₹)</th>
+<th class="py-gutter-md px-gutter-md font-label text-label-md text-text-muted text-right whitespace-nowrap" data-design-text-token="label-md">GST %</th>
+<th class="py-gutter-md px-gutter-md font-label text-label-md text-text-muted text-right whitespace-nowrap" data-design-text-token="label-md">Tax (₹)</th>
+<th class="py-gutter-md px-gutter-md font-label text-label-md text-text-muted text-right whitespace-nowrap" data-design-text-token="label-md">Line Total</th>
+<th class="py-gutter-md px-gutter-md font-label text-label-md text-text-muted text-right whitespace-nowrap" data-design-text-token="label-md">Remove</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-border" id="lineItemsBody">
+</tbody>
+</table>
+</div>
+</section>
+<!-- 3. Notes & Calculation Summary -->
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-gutter-xl">
+<section class="bg-surface-card border border-border rounded-lg p-gutter-xl flex flex-col gap-gutter-md">
+<h2 class="font-headline text-headline-sm text-on-surface-card" data-design-text-token="headline-sm">Notes &amp; Terms</h2>
+<div class="flex flex-col gap-gutter-xs">
+<label class="font-label text-label-md text-on-surface-card" data-design-text-token="label-md" for="notes">Customer Notes</label>
+<textarea class="w-full px-gutter-md py-2 bg-surface-card text-on-surface-card border border-border rounded font-body text-body-sm focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary" id="notes" rows="2">Thank you for your business. Please quote INV-2045 on remittance.</textarea>
+</div>
+<div class="flex flex-col gap-gutter-xs">
+<label class="font-label text-label-md text-on-surface-card" data-design-text-token="label-md" for="terms">Payment Terms</label>
+<textarea class="w-full px-gutter-md py-2 bg-surface-card text-on-surface-card border border-border rounded font-body text-body-sm focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary" id="terms" rows="2">Payment due within 30 days via NEFT/RTGS. Late balances incur standard 1.5% monthly fee.</textarea>
+</div>
+</section>
+<section class="bg-surface-card border border-border rounded-lg p-gutter-xl flex flex-col justify-between gap-gutter-md">
+<h2 class="font-headline text-headline-sm text-on-surface-card" data-design-text-token="headline-sm">Invoice Totals</h2>
+<div class="flex flex-col gap-gutter-sm">
+<div class="flex items-center justify-between">
+<span class="font-body text-body-md text-text-muted" data-design-text-token="body-md">Subtotal</span>
+<span class="font-mono text-mono-sm text-on-surface-card tabular-nums" data-design-text-token="mono-sm" id="subtotalVal">₹0</span>
+</div>
+<div class="flex items-center justify-between">
+<span class="font-body text-body-md text-text-muted" data-design-text-token="body-md">Total Discount</span>
+<span class="font-mono text-mono-sm text-on-surface-card tabular-nums" data-design-text-token="mono-sm" id="discountVal">-₹0</span>
+</div>
+<div class="flex items-center justify-between">
+<span class="font-body text-body-md text-text-muted" data-design-text-token="body-md">GST Total</span>
+<span class="font-mono text-mono-sm text-on-surface-card tabular-nums" data-design-text-token="mono-sm" id="gstVal">₹0</span>
+</div>
+<div class="pt-gutter-md border-t border-border flex items-center justify-between">
+<span class="font-headline text-headline-sm text-on-surface-card" data-design-text-token="headline-sm">Grand Total</span>
+<span class="font-kpi text-kpi-value text-primary tabular-nums" data-design-text-token="kpi-value" id="grandTotalVal">₹0</span>
+</div>
+</div>
+</section>
+</div>
+<!-- Footer Actions -->
+<div class="flex items-center justify-end gap-gutter-sm">
+<a class="px-gutter-lg py-2 bg-surface-card text-on-surface-card border border-border rounded font-label text-label-lg hover:bg-surface-subtle" href="invoices.html">Cancel</a>
+<button class="px-gutter-lg py-2 bg-surface-card text-on-surface-card border border-border rounded font-label text-label-lg hover:bg-surface-subtle" id="saveDraftBtn" type="button">Save as Draft</button>
+<button class="px-gutter-lg py-2 bg-primary text-on-primary border border-primary rounded font-label text-label-lg hover:opacity-95" type="submit">Issue Invoice</button>
+</div>
+</form>
+</main>
+</div>
+</div>
+<!-- Page JavaScript moved to assets/js/finance/invoicecreat.js -->
+<script defer="" src="../assets/js/finance/invoicecreat.js"></script>
+</body></html>
